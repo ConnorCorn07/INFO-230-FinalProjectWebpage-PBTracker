@@ -1,0 +1,18 @@
+:root {
+	/* Primary */
+	--purple: #5B2A86;
+	--midnight: #1B2A4A;
+	--deep-red: #9B1B30;
+	--black: #111111;
+	--violet: #3D1A5C;
+	/* Secondary */
+	--lavender: #B79CD9;
+	--steel: #3E5C8A;
+	--crimson: #C8102E;
+	--graphite: #2E2E33;
+	--soft-white: #F4F2F7;
+
+	--radius: 0.75rem;
+	--pill: 999px;
+	--max-width: 70rem;
+}
