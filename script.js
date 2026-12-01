@@ -1,3 +1,51 @@
+//HomeScript
+
 "use strict";
 
 const STORAGE_KEY = "pbtracker-home-counts";
+
+// Read saved counts. Storage can be blocked (private windows),
+// so fall back to an empty object if it fails.
+function loadCounts() {
+	try {
+		return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+	} catch (error) {
+		return {};
+	}
+}
+
+function saveCounts(counts) {
+	try {
+		localStorage.setItem(STORAGE_KEY, JSON.stringify(counts));
+	} catch (error) {
+		// Saving is optional; the page still works without it.
+	}
+}
+
+const counts = loadCounts();
+
+document.querySelectorAll(".card").forEach(function (card) {
+	const id = card.dataset.card;
+	const output = card.querySelector(".count");
+	const plus = card.querySelector(".plus");
+	const minus = card.querySelector(".minus");
+
+	function show() {
+		output.textContent = counts[id] || 0;
+	}
+
+	plus.addEventListener("click", function () {
+		counts[id] = (counts[id] || 0) + 1;
+		saveCounts(counts);
+		show();
+	});
+
+	minus.addEventListener("click", function () {
+		// You can't own fewer than zero copies.
+		counts[id] = Math.max(0, (counts[id] || 0) - 1);
+		saveCounts(counts);
+		show();
+	});
+
+	show();
+});

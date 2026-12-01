@@ -1,2 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
+
+	<head>
+		<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="PBTracker is a free, open source Pokémon card collection tracker by Corn Systems.">
+		<title>PBTracker - Your Personal Best</title>
+
+		<link rel="stylesheet" href="style.css">
+		<script src="script.js" defer></script>
+
+	</head>
+
+	<body>
+		<header class="site-header">
+
+			<a class="skip-link" href="#content">Skip to main content</a>
+
+			<nav class="main-nav" aria-label="Main">
+
+				<ul class="nav-group">
+					<li><a class="pill pill-logo" href="index.html" aria-current="page" aria-label="PBTracker home">PBT</a></li>
+					<li><a class="pill" href="collection.html">Collection</a></li>
+					<li><a class="pill" href="contact.html#donate" aria-label="Donate to support PBTracker">Donate</a></li>
+				</ul>
+
+				<ul class="nav-group">
+					<li><a class="pill" href="help.html#install" aria-label="How to install PBTracker">Install</a></li>
+					<li><a class="pill" href="https://github.com/Corn-Systems" aria-label="Corn Systems on GitHub">GitHub</a></li>
+					<li><a class="pill" href="contact.html">Contact</a></li>
+				</ul>
+
+			</nav>
+
+		</header>
+
+		<main id="content" tabindex="-1">
+			<h1>PBTracker - Your Personal Best</h1>
+
+			<section class="intro" aria-label="About PBTracker">
+				<p>PBTracker is a free, open source app for tracking your Pok&eacute;mon card collection. Log every card you own, see how close you are to finishing each set, and keep a wishlist of the cards you are still hunting for.</p>
+				<p>It runs right in your browser and can be installed on your phone or computer like a regular app. Your collection is saved on your own device, so it works even when you are offline.</p>
+				<p>Try it below: use the plus and minus buttons to change how many copies of each card you own, or <a href="collection.html">open your full card collection</a>.</p>
+			</section>
+
+			<section aria-labelledby="cards-heading">
+				<h2 id="cards-heading" class="visually-hidden">Featured cards</h2>
+
+				<ul class="card-grid">
+					<li class="card" data-card="turtwig">
+						<figure>
+							<img src="card-placeholder.svg" alt="Placeholder image for the Turtwig card" role="img" width="630" height="880">
+							<figcaption>Turtwig</figcaption>
+						</figure>
+
+						<div class="qty" role="group" aria-label="Copies of Turtwig owned">
+							<button type="button" class="plus" aria-label="Add one Turtwig">+</button>
+							<output class="count" aria-live="polite">0</output>
+							<button type="button" class="minus" aria-label="Remove one Turtwig">&minus;</button>
+						</div>
+					</li>
+
+					<li class="card" data-card="grotle">
+						<figure>
+							<img src="card-placeholder.svg" alt="Placeholder image for the Grotle card" role="img" width="630" height="880">
+							<figcaption>Grotle</figcaption>
+						</figure>
+						<div class="qty" role="group" aria-label="Copies of Grotle owned">
+							<button type="button" class="plus" aria-label="Add one Grotle">+</button>
+							<output class="count" aria-live="polite">0</output>
+							<button type="button" class="minus" aria-label="Remove one Grotle">&minus;</button>
+						</div>
+					</li>
+
+					<li class="card" data-card="torterra">
+						<figure>
+							<img src="card-placeholder.svg" alt="Placeholder image for the Torterra card" role="img" width="630" height="880">
+							<figcaption>Torterra</figcaption>
+						</figure>
+						<div class="qty" role="group" aria-label="Copies of Torterra owned">
+							<button type="button" class="plus" aria-label="Add one Torterra">+</button>
+							<output class="count" aria-live="polite">0</output>
+							<button type="button" class="minus" aria-label="Remove one Torterra">&minus;</button>
+						</div>
+					</li>
+
+				</ul>
+
+				<noscript>
+					<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+				</noscript>
+
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<nav aria-label="Footer">
+
+				<ul class="footer-links">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="collection.html">Collection</a></li>
+					<li><a href="wishlist.html">Wishlist</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="help.html">Help / FAQ</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+
+			</nav>
+			<p>&copy; 2026 Corn Systems. PBTracker is a fan-made project and is not affiliated with Nintendo, Creatures, Game Freak or The Pokemon Company.</p>
+
+		</footer>
+	</body>
+</html>
