@@ -13,6 +13,13 @@
 	--crimson: #C8102E;
 	--graphite: #2E2E33;
 	--soft-white: #F4F2F7;
+	--mid-red: #B03A3A;
+	--cream: #F1EAD8;
+	/* dark mode */
+	--dark-red: #5E1F16;
+	--dark-red-panel: #3A130D;
+	--dark-red-nav: #26100B;
+	--sun: #F2B233;
 
 	--radius: 0.75rem;
 	--pill: 999px;
@@ -28,16 +35,16 @@
 }
 
 html {
-	font-size: 100%; /* respects the reader's own browser text size */
+	font-size: 100%;
 }
 
 body {
 	margin: 0;
-	font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-	font-size: 1rem;
-	line-height: 1.6;
+	font-family: "Times New Roman", Times, serif;
+	font-size: 1.125rem;
+	line-height: 1.5;
 	color: var(--graphite);
-	background-color: var(--soft-white);
+	background-color: var(--mid-red);
 }
 
 img {
@@ -49,11 +56,12 @@ img {
 h1,
 h2 {
 	color: var(--violet);
-	line-height: 1.25;
+	font-weight: normal;
+	line-height: 1.2;
 }
 
 h1 {
-	font-size: 2.25rem;
+	font-size: 2.5rem;
 	margin: 0 0 1rem;
 }
 
@@ -67,7 +75,7 @@ a:hover {
 	color: var(--crimson);
 }
 
-/* Clear keyboard focus on every link and button */
+/* focus outline */
 :focus-visible {
 	outline: 0.2rem solid var(--crimson);
 	outline-offset: 0.2rem;
@@ -110,7 +118,83 @@ main:focus {
 
 .site-header {
 	position: relative;
-	padding: 1rem 1.25rem 0;
+	padding: 5rem 1.25rem 0;
+}
+
+/* sun / moon switch, sits above the nav in the top right */
+.theme-switch {
+	position: absolute;
+	top: 1.25rem;
+	right: 2rem;
+	display: inline-flex;
+	align-items: center;
+	width: 5rem;
+	height: 2.75rem;
+	padding: 0.2rem;
+	border: 2px solid var(--midnight);
+	border-radius: var(--pill);
+	background-color: var(--cream);
+	cursor: pointer;
+}
+
+.theme-switch[hidden] {
+	display: none;
+}
+
+.switch-knob {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 2.1rem;
+	height: 2.1rem;
+	border-radius: 50%;
+	color: var(--sun);
+	background-color: var(--midnight);
+	transition: transform 0.2s ease;
+}
+
+.switch-knob svg {
+	width: 1.3rem;
+	height: 1.3rem;
+}
+
+.sun-icon circle,
+.moon-icon path {
+	fill: currentColor;
+}
+
+.sun-icon path {
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+}
+
+.moon-icon {
+	display: none;
+}
+
+.theme-switch[aria-checked="true"] {
+	border-color: var(--lavender);
+	background-color: var(--dark-red-nav);
+}
+
+.theme-switch[aria-checked="true"] .switch-knob {
+	transform: translateX(2.25rem);
+	color: var(--violet);
+	background-color: var(--cream);
+}
+
+.theme-switch[aria-checked="true"] .sun-icon {
+	display: none;
+}
+
+.theme-switch[aria-checked="true"] .moon-icon {
+	display: block;
+}
+
+.theme-switch:focus-visible {
+	outline-color: var(--cream);
 }
 
 .main-nav {
@@ -123,8 +207,7 @@ main:focus {
 	gap: 0.75rem;
 	padding: 0.75rem 1rem;
 	background-color: var(--midnight);
-	border-radius: 2.5rem;
-	box-shadow: 0 0.25rem 0.9rem rgba(17, 17, 17, 0.25);
+	border-radius: 1rem;
 }
 
 .nav-group {
@@ -143,6 +226,7 @@ main:focus {
 	border-radius: var(--pill);
 	color: #ffffff;
 	background-color: var(--purple);
+	font-family: Arial, Helvetica, sans-serif;
 	font-weight: 600;
 	text-decoration: none;
 	white-space: nowrap;
@@ -157,7 +241,7 @@ main:focus {
 	outline-color: var(--soft-white);
 }
 
-/* The current page is shown with a color change AND an underline, so it does not rely on color alone. */
+/* current page */
 .pill[aria-current="page"] {
 	background-color: var(--deep-red);
 	border-color: var(--crimson);
@@ -175,8 +259,11 @@ main:focus {
 main {
 	display: block;
 	max-width: var(--max-width);
-	margin: 0 auto;
-	padding: 2rem 1.25rem 3rem;
+	width: calc(100% - 2.5rem);
+	margin: 1.25rem auto 2rem;
+	padding: 2rem 2rem 3rem;
+	background-color: var(--cream);
+	border-radius: 1rem;
 }
 
 .intro {
@@ -229,10 +316,11 @@ main {
 }
 
 .qty button {
-	width: 2.75rem; /* at least 44px */
+	width: 2.75rem;
 	height: 2.75rem;
 	border: none;
 	border-radius: 50%;
+	font-family: Arial, Helvetica, sans-serif;
 	font-size: 1.4rem;
 	font-weight: 700;
 	line-height: 1;
@@ -264,41 +352,42 @@ main {
 	font-weight: 600;
 }
 
-/* Footer */
+/* Dark mode */
 
-.site-footer {
-	padding: 1.5rem 1.25rem;
-	color: var(--soft-white);
-	background-color: var(--black);
-	text-align: center;
+html[data-theme="dark"] {
+	color-scheme: dark;
 }
 
-.footer-links {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
-	gap: 0.5rem 1.25rem;
-	margin: 0 0 0.75rem;
-	padding: 0;
-	list-style: none;
+html[data-theme="dark"] body {
+	color: var(--cream);
+	background-color: var(--dark-red);
 }
 
-.footer-links a {
+html[data-theme="dark"] .main-nav {
+	background-color: var(--dark-red-nav);
+}
+
+html[data-theme="dark"] main {
+	background-color: var(--dark-red-panel);
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] main a {
 	color: var(--lavender);
 }
 
-.footer-links a:hover {
+html[data-theme="dark"] main a:hover {
 	color: #ffffff;
 }
 
-.site-footer :focus-visible {
-	outline-color: var(--soft-white);
+html[data-theme="dark"] .card figcaption,
+html[data-theme="dark"] .count {
+	color: var(--cream);
 }
 
-.site-footer p {
-	max-width: 65ch;
-	margin: 0 auto;
-	font-size: 0.9rem;
+html[data-theme="dark"] :focus-visible {
+	outline-color: var(--lavender);
 }
 
 /*Acsessability, based on mozzilla tips */
@@ -314,6 +403,10 @@ main {
 
 	.nav-group {
 		justify-content: center;
+	}
+
+	main {
+		padding: 1.5rem 1.25rem 2rem;
 	}
 
 	.card-grid {

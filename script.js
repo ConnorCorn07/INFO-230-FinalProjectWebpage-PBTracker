@@ -49,3 +49,36 @@ document.querySelectorAll(".card").forEach(function (card) {
 
 	show();
 });
+// Dark mode switch
+
+const THEME_KEY = "pbtracker-theme";
+const themeButton = document.querySelector(".theme-switch");
+
+function setTheme(dark) {
+	if (dark) {
+		document.documentElement.dataset.theme = "dark";
+	} else {
+		delete document.documentElement.dataset.theme;
+	}
+	themeButton.setAttribute("aria-checked", dark ? "true" : "false");
+}
+
+let savedTheme = null;
+try {
+	savedTheme = localStorage.getItem(THEME_KEY);
+} catch (error) {
+	// no saved theme
+}
+
+setTheme(savedTheme !== "light"); // dark unless light was picked
+themeButton.hidden = false; // only show the button when JavaScript works
+
+themeButton.addEventListener("click", function () {
+	const dark = themeButton.getAttribute("aria-checked") !== "true";
+	setTheme(dark);
+	try {
+		localStorage.setItem(THEME_KEY, dark ? "dark" : "light");
+	} catch (error) {
+		// saving is optional
+	}
+});
