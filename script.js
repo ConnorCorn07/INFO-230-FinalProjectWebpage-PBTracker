@@ -1,99 +1,67 @@
-//HomeScript
+// PBTracker script, shared by every page
 
 "use strict";
 
-const STORAGE_KEY = "pbtracker-home-counts";
+const COUNTS_KEY = "pbtracker-home-counts";
+const THEME_KEY = "pbtracker-theme";
 
-// Read saved counts. Storage can be blocked (private windows),
-// so fall back to an empty object if it fails.
-function loadCounts() {
+// Storage can be blocked (private windows), so reading and saving never throw.
+function load(key) {
 	try {
-		return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+		return JSON.parse(localStorage.getItem(key));
 	} catch (error) {
-		return {};
+		return null;
 	}
 }
 
-function saveCounts(counts) {
+function save(key, value) {
 	try {
-		localStorage.setItem(STORAGE_KEY, JSON.stringify(counts));
+		localStorage.setItem(key, JSON.stringify(value));
 	} catch (error) {
 		// Saving is optional; the page still works without it.
 	}
 }
 
-const counts = loadCounts();
+// Card counters (home page)
+
+const counts = load(COUNTS_KEY) || {};
 
 document.querySelectorAll(".card").forEach(function (card) {
 	const id = card.dataset.card;
 	const output = card.querySelector(".count");
-	const plus = card.querySelector(".plus");
-	const minus = card.querySelector(".minus");
 
-	function show() {
-		output.textContent = counts[id] || 0;
+	function change(amount) {
+		// You can't own fewer than zero copies.
+		counts[id] = Math.max(0, (counts[id] || 0) + amount);
+		save(COUNTS_KEY, counts);
+		output.textContent = counts[id];
 	}
 
-	plus.addEventListener("click", function () {
-		counts[id] = (counts[id] || 0) + 1;
-		saveCounts(counts);
-		show();
+	card.querySelector(".plus").addEventListener("click", function () {
+		change(1);
 	});
 
-	minus.addEventListener("click", function () {
-		// You can't own fewer than zero copies.
-		counts[id] = Math.max(0, (counts[id] || 0) - 1);
-		saveCounts(counts);
-		show();
+	card.querySelector(".minus").addEventListener("click", function () {
+		change(-1);
 	});
 
-	show();
+	output.textContent = counts[id] || 0;
 });
-// Dark mode switch
 
-const THEME_KEY = "pbtracker-theme";
+// Dark mode switch (every page)
+
 const themeButton = document.querySelector(".theme-switch");
 
 function setTheme(dark) {
-	if (dark) {
-		document.documentElement.dataset.theme = "dark";
-	} else {
-		delete document.documentElement.dataset.theme;
-	}
-	themeButton.setAttribute("aria-checked", dark ? "true" : "false");
+	document.documentElement.dataset.theme = dark ? "dark" : "light";
+	themeButton.setAttribute("aria-checked", dark);
 }
 
-let savedTheme = null;
-try {
-	savedTheme = localStorage.getItem(THEME_KEY);
-} catch (error) {
-	// no saved theme
-}
-
-setTheme(savedTheme !== "light"); // dark unless light was picked
-themeButton.hidden = false; // only show the button when JavaScript works
+setTheme(load(THEME_KEY) !== "light"); // dark unless light was picked
+themeButton.hidden = false; // only show the switch when JavaScript works
 
 themeButton.addEventListener("click", function () {
 	const dark = themeButton.getAttribute("aria-checked") !== "true";
 	setTheme(dark);
-	try {
-		localStorage.setItem(THEME_KEY, dark ? "dark" : "light");
-	} catch (error) {
-		// saving is optional
-	}
+	save(THEME_KEY, dark ? "dark" : "light");
 });
-
-// FAQs: open the question a link points to, like faqs.html#install
-
-function openFaqFromHash() {
-	if (!location.hash) {
-		return;
-	}
-	const target = document.getElementById(location.hash.slice(1));
-	if (target && target.tagName === "DETAILS") {
-		target.open = true;
-	}
-}
-
-openFaqFromHash();
-window.addEventListener("hashchange", openFaqFromHash);

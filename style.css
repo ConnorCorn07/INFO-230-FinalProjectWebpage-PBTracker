@@ -1,4 +1,4 @@
-/* HomeStyle */
+/* PBTracker styles, shared by every page */
 
 :root {
 	/* Primary */
@@ -9,7 +9,6 @@
 	--violet: #3D1A5C;
 	/* Secondary */
 	--lavender: #B79CD9;
-	--steel: #3E5C8A;
 	--crimson: #C8102E;
 	--graphite: #2E2E33;
 	--soft-white: #F4F2F7;
@@ -26,16 +25,12 @@
 	--max-width: 70rem;
 }
 
-/*base */
+/* Base */
 
 *,
 *::before,
 *::after {
 	box-sizing: border-box;
-}
-
-html {
-	font-size: 100%;
 }
 
 body {
@@ -114,7 +109,7 @@ main:focus {
 	transform: translateY(0);
 }
 
-/* Rounded Bar */
+/* Header and nav */
 
 .site-header {
 	position: relative;
@@ -254,10 +249,9 @@ main:focus {
 	letter-spacing: 0.08em;
 }
 
-/*main */
+/* Main */
 
 main {
-	display: block;
 	max-width: var(--max-width);
 	width: calc(100% - 2.5rem);
 	margin: 1.25rem auto 2rem;
@@ -268,11 +262,10 @@ main {
 
 .intro {
 	max-width: 65ch;
-	font-size: 1.125rem;
 	margin-bottom: 2.5rem;
 }
 
-/*Card Based things*/
+/* Cards */
 
 .card-grid {
 	display: grid;
@@ -534,7 +527,7 @@ html[data-theme="dark"] :focus-visible {
 	outline-color: var(--lavender);
 }
 
-/*Acsessability, based on mozzilla tips */
+/* Smaller screens */
 @media (max-width: 48rem) {
 	h1 {
 		font-size: 1.75rem;
