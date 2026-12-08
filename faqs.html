@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Answers to common questions about PBTracker, the free Pokémon card collection tracker by Corn Systems.">
+		<title>FAQs - PBTracker</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
+		<link rel="stylesheet" href="style.css">
+		<script src="script.js" defer></script>
+
+	</head>
+
+	<body>
+		<header class="site-header">
+
+			<a class="skip-link" href="#content">Skip to main content</a>
+
+			<button type="button" class="theme-switch" role="switch" aria-checked="true" aria-label="Dark mode" hidden>
+				<span class="switch-knob">
+					<svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+						<circle cx="12" cy="12" r="4.5"/>
+						<path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/>
+					</svg>
+					<svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+						<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>
+					</svg>
+				</span>
+			</button>
+
+			<nav class="main-nav" aria-label="Main">
+
+				<ul class="nav-group">
+					<li><a class="pill pill-logo" href="index.html" aria-label="PBTracker home">PBT</a></li>
+					<li><a class="pill" href="collection.html">Collection</a></li>
+					<li><a class="pill" href="about.html#donate" aria-label="Donate to support PBTracker">Donate</a></li>
+				</ul>
+
+				<ul class="nav-group">
+					<li><a class="pill" href="faqs.html#install" aria-label="How to install PBTracker">Install</a></li>
+					<li><a class="pill" href="https://github.com/Corn-Systems" aria-label="Corn Systems on GitHub">GitHub</a></li>
+					<li><a class="pill" href="about.html">About</a></li>
+					<li><a class="pill" href="faqs.html" aria-current="page">FAQs</a></li>
+				</ul>
+
+			</nav>
+
+		</header>
+
+		<main id="content" tabindex="-1">
+			<h1>Frequently Asked Questions</h1>
+
+			<section class="intro" aria-label="Introduction">
+				<p>Answers to the questions people ask most about PBTracker. Select a question to show its answer.</p>
+			</section>
+
+			<section class="page-section" aria-labelledby="basics-heading">
+				<h2 id="basics-heading">The basics</h2>
+
+				<details class="faq">
+					<summary>What is PBTracker?</summary>
+					<div class="faq-answer">
+						<p>PBTracker is a free app for tracking your Pok&eacute;mon card collection. You can log the cards you own, see your progress on each set, and keep a wishlist. Read more on the <a href="about.html">About page</a>.</p>
+					</div>
+				</details>
+
+				<details class="faq">
+					<summary>Is PBTracker really free?</summary>
+					<div class="faq-answer">
+						<p>Yes. There are no ads, no paid upgrades, and no subscriptions. PBTracker is open source under the MIT License.</p>
+					</div>
+				</details>
+
+				<details class="faq">
+					<summary>Do I need to make an account?</summary>
+					<div class="faq-answer">
+						<p>No. Open the site and start adding cards. There is nothing to sign up for.</p>
+					</div>
+				</details>
+			</section>
+
+			<section class="page-section" aria-labelledby="using-heading">
+				<h2 id="using-heading">Using PBTracker</h2>
+
+				<details class="faq">
+					<summary>How do I change how many copies of a card I own?</summary>
+					<div class="faq-answer">
+						<p>Use the plus button to add a copy and the minus button to remove one. The number between them is how many you own. It never goes below zero.</p>
+					</div>
+				</details>
+
+				<details class="faq">
+					<summary>Where is my collection saved?</summary>
+					<div class="faq-answer">
+						<p>Your collection is saved in your browser, on your own device. It is never sent to a server, so nobody else can see it.</p>
+						<p>Because it lives in your browser, clearing your browsing data or using a private window will erase it, and it will not show up on your other devices.</p>
+					</div>
+				</details>
+
+				<details class="faq">
+					<summary>Can I use dark mode?</summary>
+					<div class="faq-answer">
+						<p>Yes. Dark mode is on by default. Use the sun and moon switch in the top right corner to change it, and PBTracker will remember your choice.</p>
+					</div>
+				</details>
+			</section>
+
+			<section class="page-section" aria-labelledby="install-heading">
+				<h2 id="install-heading">Installing and offline use</h2>
+
+				<details class="faq" id="install">
+					<summary>How do I install PBTracker?</summary>
+					<div class="faq-answer">
+						<ul class="feature-list">
+							<li><strong>Computer (Chrome or Edge):</strong> select the install icon at the right end of the address bar, then select Install.</li>
+							<li><strong>Android (Chrome):</strong> open the menu, then select Add to Home screen or Install app.</li>
+							<li><strong>iPhone or iPad (Safari):</strong> select the Share button, then Add to Home Screen.</li>
+						</ul>
+					</div>
+				</details>
+
+				<details class="faq">
+					<summary>Does PBTracker work offline?</summary>
+					<div class="faq-answer">
+						<p>Yes. Once it is installed, PBTracker opens and saves your changes without an internet connection.</p>
+					</div>
+				</details>
+			</section>
+
+			<section class="page-section" aria-labelledby="other-heading">
+				<h2 id="other-heading">Other questions</h2>
+
+				<details class="faq">
+					<summary>Is PBTracker an official Pok&eacute;mon app?</summary>
+					<div class="faq-answer">
+						<p>No. PBTracker is a fan project and is not affiliated with Nintendo, Creatures Inc., or GAME FREAK Inc.</p>
+					</div>
+				</details>
+
+				<details class="faq">
+					<summary>How can I report a bug or help out?</summary>
+					<div class="faq-answer">
+						<p>Open an issue on the <a href="https://github.com/Corn-Systems">Corn Systems GitHub page</a>. Bug reports, feature ideas, and code contributions are all welcome.</p>
+					</div>
+				</details>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+
+			<nav class="footer-nav" aria-label="Footer">
+				<ul class="nav-group">
+					<li><a class="pill" href="collection.html">Collection</a></li>
+					<li><a class="pill" href="faqs.html#install">Install</a></li>
+					<li><a class="pill" href="about.html">About</a></li>
+					<li><a class="pill" href="faqs.html" aria-current="page">FAQs</a></li>
+					<li><a class="pill" href="https://github.com/Corn-Systems" aria-label="Corn Systems on GitHub">GitHub</a></li>
+				</ul>
+			</nav>
+
+			<p>&copy; 2026 Corn Systems. PBTracker is free and open source under the MIT License.</p>
+			<p class="footer-note">Pok&eacute;mon and Pok&eacute;mon card images are &copy; Nintendo, Creatures Inc., and GAME FREAK Inc. PBTracker is a fan project and is not affiliated with them.</p>
+
+		</footer>
+	</body>
+</html>

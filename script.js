@@ -82,3 +82,18 @@ themeButton.addEventListener("click", function () {
 		// saving is optional
 	}
 });
+
+// FAQs: open the question a link points to, like faqs.html#install
+
+function openFaqFromHash() {
+	if (!location.hash) {
+		return;
+	}
+	const target = document.getElementById(location.hash.slice(1));
+	if (target && target.tagName === "DETAILS") {
+		target.open = true;
+	}
+}
+
+openFaqFromHash();
+window.addEventListener("hashchange", openFaqFromHash);

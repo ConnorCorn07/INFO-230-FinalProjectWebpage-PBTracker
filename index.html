@@ -6,6 +6,9 @@
 		<meta name="description" content="PBTracker is a free, open source Pokémon card collection tracker by Corn Systems.">
 		<title>PBTracker - Your Personal Best</title>
 
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="style.css">
 		<script src="script.js" defer></script>
 
@@ -18,11 +21,11 @@
 
 			<button type="button" class="theme-switch" role="switch" aria-checked="true" aria-label="Dark mode" hidden>
 				<span class="switch-knob">
-					<svg class="sun-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+					<svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
 						<circle cx="12" cy="12" r="4.5"/>
-						<path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/>
+						<path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/>
 					</svg>
-					<svg class="moon-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+					<svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
 						<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>
 					</svg>
 				</span>
@@ -33,13 +36,14 @@
 				<ul class="nav-group">
 					<li><a class="pill pill-logo" href="index.html" aria-current="page" aria-label="PBTracker home">PBT</a></li>
 					<li><a class="pill" href="collection.html">Collection</a></li>
-					<li><a class="pill" href="contact.html#donate" aria-label="Donate to support PBTracker">Donate</a></li>
+					<li><a class="pill" href="about.html#donate" aria-label="Donate to support PBTracker">Donate</a></li>
 				</ul>
 
 				<ul class="nav-group">
-					<li><a class="pill" href="help.html#install" aria-label="How to install PBTracker">Install</a></li>
+					<li><a class="pill" href="faqs.html#install" aria-label="How to install PBTracker">Install</a></li>
 					<li><a class="pill" href="https://github.com/Corn-Systems" aria-label="Corn Systems on GitHub">GitHub</a></li>
-					<li><a class="pill" href="contact.html">Contact</a></li>
+					<li><a class="pill" href="about.html">About</a></li>
+					<li><a class="pill" href="faqs.html">FAQs</a></li>
 				</ul>
 
 			</nav>
@@ -61,7 +65,7 @@
 				<ul class="card-grid">
 					<li class="card" data-card="turtwig">
 						<figure>
-							<img src="card-placeholder.svg" alt="Placeholder image for the Turtwig card" role="img" width="630" height="880">
+							<img src="images/turtwig.jpg" alt="Placeholder image for the Turtwig card" role="img" width="600" height="825">
 							<figcaption>Turtwig</figcaption>
 						</figure>
 
@@ -74,7 +78,7 @@
 
 					<li class="card" data-card="grotle">
 						<figure>
-							<img src="card-placeholder.svg" alt="Placeholder image for the Grotle card" role="img" width="630" height="880">
+							<img src="images/grotle.jpg" alt="Placeholder image for the Grotle card" role="img" width="600" height="825">
 							<figcaption>Grotle</figcaption>
 						</figure>
 						<div class="qty" role="group" aria-label="Copies of Grotle owned">
@@ -86,7 +90,7 @@
 
 					<li class="card" data-card="torterra">
 						<figure>
-							<img src="card-placeholder.svg" alt="Placeholder image for the Torterra card" role="img" width="630" height="880">
+							<img src="images/torterra.jpg" alt="Placeholder image for the Torterra card" role="img" width="600" height="825">
 							<figcaption>Torterra</figcaption>
 						</figure>
 						<div class="qty" role="group" aria-label="Copies of Torterra owned">
@@ -104,5 +108,22 @@
 
 			</section>
 		</main>
+
+		<footer class="site-footer">
+
+			<nav class="footer-nav" aria-label="Footer">
+				<ul class="nav-group">
+					<li><a class="pill" href="collection.html">Collection</a></li>
+					<li><a class="pill" href="faqs.html#install">Install</a></li>
+					<li><a class="pill" href="about.html">About</a></li>
+					<li><a class="pill" href="faqs.html">FAQs</a></li>
+					<li><a class="pill" href="https://github.com/Corn-Systems" aria-label="Corn Systems on GitHub">GitHub</a></li>
+				</ul>
+			</nav>
+
+			<p>&copy; 2026 Corn Systems. PBTracker is free and open source under the MIT License.</p>
+			<p class="footer-note">Pok&eacute;mon and Pok&eacute;mon card images are &copy; Nintendo, Creatures Inc., and GAME FREAK Inc. PBTracker is a fan project and is not affiliated with them.</p>
+
+		</footer>
 	</body>
 </html>
