@@ -216,13 +216,9 @@ main {
 	list-style: none;
 }
 
-.card, .set-tile { text-align: center; }
-.card figure, .card-info { margin: 0; }
-.card figcaption, .set-name { display: block; margin-top: 0.5rem; font-family: var(--font-ui); font-weight: 600; }
-.card-info span, .set-note { display: block; }
-.card-number { font-family: var(--font-ui); font-weight: 700; }
-.set-name { font-size: 1.1rem; font-weight: 700; }
-.source-note { font-style: italic; }
+.card { text-align: center; }
+.card figure { margin: 0; }
+.card figcaption { margin-top: 0.5rem; font-family: var(--font-ui); font-weight: 600; }
 
 .card img {
 	aspect-ratio: 63 / 88;
@@ -258,28 +254,7 @@ main {
 .qty button:hover { background-color: var(--crimson); }
 .count { min-width: 2ch; font: 700 1.25rem/1.5 var(--font-ui); }
 
-.set-tile {
-	display: block;
-	height: 100%;
-	padding: 0.75rem;
-	border: 3px solid var(--line);
-	border-radius: var(--radius);
-	color: var(--box-text);
-	background-color: var(--box);
-	text-decoration: none;
-	transition: transform 0.2s;
-}
-
-/* set tiles lift up when hovered or focused */
-.set-tile:hover, .set-tile:focus-visible { color: var(--box-text); transform: translateY(-0.3rem); }
-
-/* the collection page gets wider on big screens so more sets fit in a row */
-@media (width > 48rem) {
-	.wide { max-width: 120rem; }
-	.wide .card-grid { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1.25rem; }
-}
-
-/* Sort, filter, and progress (collection and set pages) */
+/* Sort and filter menus (collection and set pages) */
 
 .sort-bar, .filter-bar {
 	display: flex;
@@ -290,15 +265,8 @@ main {
 }
 
 .sort-bar, .tracker-tools { font-family: var(--font-ui); font-weight: 700; }
-.progress-text { margin: 0 0 0.5rem; }
-.section-links { margin-bottom: 2.5rem; }
-.set-progress { display: block; width: 100%; max-width: 30rem; margin-bottom: 1.25rem; accent-color: var(--owned); }
-.tracker-section .card-grid { margin-top: 1.5rem; }
-.heading-count, .source-note, .card-variant, .set-note, .to-top, .field-hint, .char-count, .form-note { font-size: 0.95rem; }
 
-/* Form controls: sort and filter menus, and the contact form */
-
-select, .field input:not([type="checkbox"]), .field textarea {
+select {
 	max-width: 100%;
 	padding: 0.4rem 0.9rem;
 	border: 2px solid var(--line);
@@ -309,66 +277,12 @@ select, .field input:not([type="checkbox"]), .field textarea {
 }
 
 /* no outline ring, the border and a soft glow show focus instead */
-select:focus-visible, .field :focus-visible { outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px var(--glow); }
+select:focus-visible { outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px var(--glow); }
 
-/* About and FAQs pages */
+/* About page */
 
 .feature-list { margin: 0; padding-left: 1.25rem; }
 .feature-list li { margin-bottom: 0.5rem; }
-
-.faq, .error-summary, .form-success {
-	margin-bottom: 0.75rem;
-	border: 2px solid var(--line);
-	border-radius: var(--radius);
-	background-color: var(--box);
-}
-
-.faq summary {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	padding: 0.9rem 1.1rem;
-	font-weight: 700;
-	list-style: none;
-	cursor: pointer;
-}
-
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font: 700 1.4rem/1 var(--font-ui); }
-.faq[open] summary::after { content: "\2212"; }
-.faq summary:hover { color: var(--black); background-color: var(--lavender); border-radius: 0.6rem; }
-.faq[open] summary { border-bottom: 2px solid var(--line); border-radius: 0.6rem 0.6rem 0 0; }
-.faq-answer { padding: 0.9rem 1.1rem 0.25rem; }
-.faq-answer p { margin: 0 0 0.75rem; }
-
-/* Contact page */
-
-.field { margin-bottom: 1.5rem; }
-.field label { display: block; margin-bottom: 0.4rem; font-family: var(--font-ui); font-weight: 700; }
-.field input:not([type="checkbox"]), .field select, .field textarea { display: block; width: 100%; padding: 0.6rem 0.9rem; border-radius: var(--radius); }
-.field textarea { min-height: 9rem; resize: vertical; }
-.field-hint { margin: -0.2rem 0 0.4rem; }
-.field-error, .char-count { margin: 0.4rem 0 0; }
-.field-error, .error-summary-title, .required-star, .count-ok { font-weight: 700; color: var(--warn); }
-.count-ok { color: var(--link); }
-.field :is(input, select, textarea)[aria-invalid="true"], .error-summary { border-color: var(--warn); }
-
-/* checkbox sits beside its label */
-.field-check { display: flex; align-items: center; gap: 0.6rem; }
-.field-check input { flex-shrink: 0; width: 1.3rem; height: 1.3rem; margin: 0; accent-color: var(--owned); }
-.field-check label { margin: 0; font: inherit; }
-
-.form-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.form-button-plain { color: inherit; border-color: var(--line); background-color: transparent; }
-
-.error-summary, .form-success { margin-bottom: 1.5rem; padding: 1rem 1.25rem; }
-.error-summary-title { margin: 0 0 0.5rem; }
-.error-summary ul { margin: 0; }
-
-/* label on the left, answer on the right */
-.success-summary { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1rem; }
-.success-summary dt { font-weight: 700; }
-.success-summary dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
 
 .noscript { margin-top: 1.5rem; font-weight: 600; }
 

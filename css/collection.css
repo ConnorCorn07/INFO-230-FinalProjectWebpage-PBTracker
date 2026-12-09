@@ -1,0 +1,26 @@
+/* Collection page: set tiles */
+
+.set-tile {
+	display: block;
+	height: 100%;
+	padding: 0.75rem;
+	border: 3px solid var(--line);
+	border-radius: var(--radius);
+	color: var(--box-text);
+	background-color: var(--box);
+	text-align: center;
+	text-decoration: none;
+	transition: transform 0.2s;
+}
+
+/* set tiles lift up when hovered or focused */
+.set-tile:hover, .set-tile:focus-visible { color: var(--box-text); transform: translateY(-0.3rem); }
+
+.set-name { display: block; margin-top: 0.5rem; font-family: var(--font-ui); font-size: 1.1rem; font-weight: 700; }
+.set-note { display: block; font-size: 0.95rem; }
+
+/* the page gets wider on big screens so more sets fit in a row */
+@media (width > 48rem) {
+	.wide { max-width: 120rem; }
+	.wide .card-grid { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1.25rem; }
+}

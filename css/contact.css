@@ -1,0 +1,48 @@
+/* Contact page: the contact form */
+
+.field { margin-bottom: 1.5rem; }
+.field label { display: block; margin-bottom: 0.4rem; font-family: var(--font-ui); font-weight: 700; }
+
+.field input:not([type="checkbox"]), .field select, .field textarea {
+	display: block;
+	width: 100%;
+	padding: 0.6rem 0.9rem;
+	border: 2px solid var(--line);
+	border-radius: var(--radius);
+	font: inherit;
+	color: var(--box-text);
+	background-color: var(--box);
+}
+
+.field :focus-visible { outline: none; border-color: var(--focus); box-shadow: 0 0 0 3px var(--glow); }
+.field textarea { min-height: 9rem; resize: vertical; }
+.field-hint { margin: -0.2rem 0 0.4rem; }
+.field-error, .char-count { margin: 0.4rem 0 0; }
+.field-hint, .char-count, .form-note { font-size: 0.95rem; }
+.field-error, .error-summary-title, .required-star, .count-ok { font-weight: 700; color: var(--warn); }
+.count-ok { color: var(--link); }
+
+/* checkbox sits beside its label */
+.field-check { display: flex; align-items: center; gap: 0.6rem; }
+.field-check input { flex-shrink: 0; width: 1.3rem; height: 1.3rem; margin: 0; accent-color: var(--owned); }
+.field-check label { margin: 0; font: inherit; }
+
+.form-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.form-button-plain { color: inherit; border-color: var(--line); background-color: transparent; }
+
+.error-summary, .form-success {
+	margin-bottom: 1.5rem;
+	padding: 1rem 1.25rem;
+	border: 2px solid var(--line);
+	border-radius: var(--radius);
+	background-color: var(--box);
+}
+
+.field :is(input, select, textarea)[aria-invalid="true"], .error-summary { border-color: var(--warn); }
+.error-summary-title { margin: 0 0 0.5rem; }
+.error-summary ul { margin: 0; }
+
+/* label on the left, answer on the right */
+.success-summary { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1rem; }
+.success-summary dt { font-weight: 700; }
+.success-summary dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
