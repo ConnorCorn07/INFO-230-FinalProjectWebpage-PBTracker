@@ -13,6 +13,7 @@
 		<link rel="stylesheet" href="style.css">
 		<script src="layout.js" defer></script>
 		<script src="script.js" defer></script>
+		<script src="collection.js" defer></script>
 	</head>
 
 	<body>
@@ -40,484 +41,87 @@
 				</select>
 			</div>
 
+			<!-- Each set is one line: its release date and its name. The page builds the tiles and sorts them, so new sets can go anywhere in their series. -->
+			<!-- data-pages is the folder of checklist pages for a series. Leave it off and that series shows tiles without links. -->
 			<div class="series-list">
-				<section class="series" data-name="Mega Evolution" data-release="2025-09-26" aria-labelledby="series-1-heading">
-					<h2 id="series-1-heading">Mega Evolution</h2>
-
-					<ul class="card-grid">
-						<li data-name="Delta Reign" data-release="2026-11-06">
-							<a class="set-tile" href="sets/mega-evolution/delta-reign.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Delta Reign</span>
-								<span class="set-note">Released <time datetime="2026-11-06">Nov 6, 2026</time></span>
-							</a>
-						</li>
-
-						<li data-name="30th Celebration" data-release="2026-09-16">
-							<a class="set-tile" href="sets/mega-evolution/30th-celebration.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">30th Celebration</span>
-								<span class="set-note">Released <time datetime="2026-09-16">Sep 16, 2026</time></span>
-							</a>
-						</li>
-
-						<li data-name="Pitch Black" data-release="2026-07-17">
-							<a class="set-tile" href="sets/mega-evolution/pitch-black.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Pitch Black</span>
-								<span class="set-note">Released <time datetime="2026-07-17">Jul 17, 2026</time></span>
-							</a>
-						</li>
-
-						<li data-name="Chaos Rising" data-release="2026-05-22">
-							<a class="set-tile" href="sets/mega-evolution/chaos-rising.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Chaos Rising</span>
-								<span class="set-note">Released <time datetime="2026-05-22">May 22, 2026</time></span>
-							</a>
-						</li>
-
-						<li data-name="Perfect Order" data-release="2026-03-27">
-							<a class="set-tile" href="sets/mega-evolution/perfect-order.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Perfect Order</span>
-								<span class="set-note">Released <time datetime="2026-03-27">Mar 27, 2026</time></span>
-							</a>
-						</li>
-
-						<li data-name="Ascended Heroes" data-release="2026-01-30">
-							<a class="set-tile" href="sets/mega-evolution/ascended-heroes.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Ascended Heroes</span>
-								<span class="set-note">Released <time datetime="2026-01-30">Jan 30, 2026</time></span>
-							</a>
-						</li>
-
-						<li data-name="Phantasmal Flames" data-release="2025-11-14">
-							<a class="set-tile" href="sets/mega-evolution/phantasmal-flames.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Phantasmal Flames</span>
-								<span class="set-note">Released <time datetime="2025-11-14">Nov 14, 2025</time></span>
-							</a>
-						</li>
-
-						<li data-name="Mega Evolution" data-release="2025-09-26">
-							<a class="set-tile" href="sets/mega-evolution/mega-evolution.html">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Mega Evolution</span>
-								<span class="set-note">Released <time datetime="2025-09-26">Sep 26, 2025</time></span>
-							</a>
-						</li>
+				<section class="series">
+					<h2>Mega Evolution</h2>
+					<ul class="card-grid" data-pages="sets/mega-evolution/">
+						<li data-release="2026-11-06">Delta Reign</li>
+						<li data-release="2026-09-16">30th Celebration</li>
+						<li data-release="2026-07-17">Pitch Black</li>
+						<li data-release="2026-05-22">Chaos Rising</li>
+						<li data-release="2026-03-27">Perfect Order</li>
+						<li data-release="2026-01-30">Ascended Heroes</li>
+						<li data-release="2025-11-14">Phantasmal Flames</li>
+						<li data-release="2025-09-26">Mega Evolution</li>
 					</ul>
 				</section>
 
-				<section class="series" data-name="Scarlet & Violet" data-release="2023-03-31" aria-labelledby="series-2-heading">
-					<h2 id="series-2-heading">Scarlet & Violet</h2>
-
+				<section class="series">
+					<h2>Scarlet & Violet</h2>
 					<ul class="card-grid">
-						<li data-name="White Flare" data-release="2025-07-18">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">White Flare</span>
-								<span class="set-note">Released <time datetime="2025-07-18">Jul 18, 2025</time></span>
-							</div>
-						</li>
-
-						<li data-name="Black Bolt" data-release="2025-07-18">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Black Bolt</span>
-								<span class="set-note">Released <time datetime="2025-07-18">Jul 18, 2025</time></span>
-							</div>
-						</li>
-
-						<li data-name="Destined Rivals" data-release="2025-05-30">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Destined Rivals</span>
-								<span class="set-note">Released <time datetime="2025-05-30">May 30, 2025</time></span>
-							</div>
-						</li>
-
-						<li data-name="Journey Together" data-release="2025-03-28">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Journey Together</span>
-								<span class="set-note">Released <time datetime="2025-03-28">Mar 28, 2025</time></span>
-							</div>
-						</li>
-
-						<li data-name="Prismatic Evolutions" data-release="2025-01-17">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Prismatic Evolutions</span>
-								<span class="set-note">Released <time datetime="2025-01-17">Jan 17, 2025</time></span>
-							</div>
-						</li>
-
-						<li data-name="Surging Sparks" data-release="2024-11-08">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Surging Sparks</span>
-								<span class="set-note">Released <time datetime="2024-11-08">Nov 8, 2024</time></span>
-							</div>
-						</li>
-
-						<li data-name="Stellar Crown" data-release="2024-09-13">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Stellar Crown</span>
-								<span class="set-note">Released <time datetime="2024-09-13">Sep 13, 2024</time></span>
-							</div>
-						</li>
-
-						<li data-name="Shrouded Fable" data-release="2024-08-02">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Shrouded Fable</span>
-								<span class="set-note">Released <time datetime="2024-08-02">Aug 2, 2024</time></span>
-							</div>
-						</li>
-
-						<li data-name="Twilight Masquerade" data-release="2024-05-24">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Twilight Masquerade</span>
-								<span class="set-note">Released <time datetime="2024-05-24">May 24, 2024</time></span>
-							</div>
-						</li>
-
-						<li data-name="Temporal Forces" data-release="2024-03-22">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Temporal Forces</span>
-								<span class="set-note">Released <time datetime="2024-03-22">Mar 22, 2024</time></span>
-							</div>
-						</li>
-
-						<li data-name="Paldean Fates" data-release="2024-01-26">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Paldean Fates</span>
-								<span class="set-note">Released <time datetime="2024-01-26">Jan 26, 2024</time></span>
-							</div>
-						</li>
-
-						<li data-name="Paradox Rift" data-release="2023-11-03">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Paradox Rift</span>
-								<span class="set-note">Released <time datetime="2023-11-03">Nov 3, 2023</time></span>
-							</div>
-						</li>
-
-						<li data-name="151" data-release="2023-09-22">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">151</span>
-								<span class="set-note">Released <time datetime="2023-09-22">Sep 22, 2023</time></span>
-							</div>
-						</li>
-
-						<li data-name="Obsidian Flames" data-release="2023-08-11">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Obsidian Flames</span>
-								<span class="set-note">Released <time datetime="2023-08-11">Aug 11, 2023</time></span>
-							</div>
-						</li>
-
-						<li data-name="Paldea Evolved" data-release="2023-06-09">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Paldea Evolved</span>
-								<span class="set-note">Released <time datetime="2023-06-09">Jun 9, 2023</time></span>
-							</div>
-						</li>
-
-						<li data-name="Scarlet & Violet" data-release="2023-03-31">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Scarlet & Violet</span>
-								<span class="set-note">Released <time datetime="2023-03-31">Mar 31, 2023</time></span>
-							</div>
-						</li>
+						<li data-release="2025-07-18">White Flare</li>
+						<li data-release="2025-07-18">Black Bolt</li>
+						<li data-release="2025-05-30">Destined Rivals</li>
+						<li data-release="2025-03-28">Journey Together</li>
+						<li data-release="2025-01-17">Prismatic Evolutions</li>
+						<li data-release="2024-11-08">Surging Sparks</li>
+						<li data-release="2024-09-13">Stellar Crown</li>
+						<li data-release="2024-08-02">Shrouded Fable</li>
+						<li data-release="2024-05-24">Twilight Masquerade</li>
+						<li data-release="2024-03-22">Temporal Forces</li>
+						<li data-release="2024-01-26">Paldean Fates</li>
+						<li data-release="2023-11-03">Paradox Rift</li>
+						<li data-release="2023-09-22">151</li>
+						<li data-release="2023-08-11">Obsidian Flames</li>
+						<li data-release="2023-06-09">Paldea Evolved</li>
+						<li data-release="2023-03-31">Scarlet & Violet</li>
 					</ul>
 				</section>
 
-				<section class="series" data-name="Sword & Shield" data-release="2020-02-07" aria-labelledby="series-3-heading">
-					<h2 id="series-3-heading">Sword & Shield</h2>
-
+				<section class="series">
+					<h2>Sword & Shield</h2>
 					<ul class="card-grid">
-						<li data-name="Crown Zenith" data-release="2023-01-20">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Crown Zenith</span>
-								<span class="set-note">Released <time datetime="2023-01-20">Jan 20, 2023</time></span>
-							</div>
-						</li>
-
-						<li data-name="Silver Tempest" data-release="2022-11-11">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Silver Tempest</span>
-								<span class="set-note">Released <time datetime="2022-11-11">Nov 11, 2022</time></span>
-							</div>
-						</li>
-
-						<li data-name="Lost Origin" data-release="2022-09-09">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Lost Origin</span>
-								<span class="set-note">Released <time datetime="2022-09-09">Sep 9, 2022</time></span>
-							</div>
-						</li>
-
-						<li data-name="Pokémon GO" data-release="2022-07-01">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Pokémon GO</span>
-								<span class="set-note">Released <time datetime="2022-07-01">Jul 1, 2022</time></span>
-							</div>
-						</li>
-
-						<li data-name="Astral Radiance" data-release="2022-05-27">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Astral Radiance</span>
-								<span class="set-note">Released <time datetime="2022-05-27">May 27, 2022</time></span>
-							</div>
-						</li>
-
-						<li data-name="Brilliant Stars" data-release="2022-02-25">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Brilliant Stars</span>
-								<span class="set-note">Released <time datetime="2022-02-25">Feb 25, 2022</time></span>
-							</div>
-						</li>
-
-						<li data-name="Fusion Strike" data-release="2021-11-12">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Fusion Strike</span>
-								<span class="set-note">Released <time datetime="2021-11-12">Nov 12, 2021</time></span>
-							</div>
-						</li>
-
-						<li data-name="Celebrations" data-release="2021-10-08">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Celebrations</span>
-								<span class="set-note">Released <time datetime="2021-10-08">Oct 8, 2021</time></span>
-							</div>
-						</li>
-
-						<li data-name="Evolving Skies" data-release="2021-08-27">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Evolving Skies</span>
-								<span class="set-note">Released <time datetime="2021-08-27">Aug 27, 2021</time></span>
-							</div>
-						</li>
-
-						<li data-name="Chilling Reign" data-release="2021-06-18">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Chilling Reign</span>
-								<span class="set-note">Released <time datetime="2021-06-18">Jun 18, 2021</time></span>
-							</div>
-						</li>
-
-						<li data-name="Battle Styles" data-release="2021-03-19">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Battle Styles</span>
-								<span class="set-note">Released <time datetime="2021-03-19">Mar 19, 2021</time></span>
-							</div>
-						</li>
-
-						<li data-name="Shining Fates" data-release="2021-02-19">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Shining Fates</span>
-								<span class="set-note">Released <time datetime="2021-02-19">Feb 19, 2021</time></span>
-							</div>
-						</li>
-
-						<li data-name="Vivid Voltage" data-release="2020-11-13">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Vivid Voltage</span>
-								<span class="set-note">Released <time datetime="2020-11-13">Nov 13, 2020</time></span>
-							</div>
-						</li>
-
-						<li data-name="Champion's Path" data-release="2020-09-25">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Champion's Path</span>
-								<span class="set-note">Released <time datetime="2020-09-25">Sep 25, 2020</time></span>
-							</div>
-						</li>
-
-						<li data-name="Darkness Ablaze" data-release="2020-08-14">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Darkness Ablaze</span>
-								<span class="set-note">Released <time datetime="2020-08-14">Aug 14, 2020</time></span>
-							</div>
-						</li>
-
-						<li data-name="Rebel Clash" data-release="2020-05-01">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Rebel Clash</span>
-								<span class="set-note">Released <time datetime="2020-05-01">May 1, 2020</time></span>
-							</div>
-						</li>
-
-						<li data-name="Sword & Shield" data-release="2020-02-07">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Sword & Shield</span>
-								<span class="set-note">Released <time datetime="2020-02-07">Feb 7, 2020</time></span>
-							</div>
-						</li>
+						<li data-release="2023-01-20">Crown Zenith</li>
+						<li data-release="2022-11-11">Silver Tempest</li>
+						<li data-release="2022-09-09">Lost Origin</li>
+						<li data-release="2022-07-01">Pokémon GO</li>
+						<li data-release="2022-05-27">Astral Radiance</li>
+						<li data-release="2022-02-25">Brilliant Stars</li>
+						<li data-release="2021-11-12">Fusion Strike</li>
+						<li data-release="2021-10-08">Celebrations</li>
+						<li data-release="2021-08-27">Evolving Skies</li>
+						<li data-release="2021-06-18">Chilling Reign</li>
+						<li data-release="2021-03-19">Battle Styles</li>
+						<li data-release="2021-02-19">Shining Fates</li>
+						<li data-release="2020-11-13">Vivid Voltage</li>
+						<li data-release="2020-09-25">Champion's Path</li>
+						<li data-release="2020-08-14">Darkness Ablaze</li>
+						<li data-release="2020-05-01">Rebel Clash</li>
+						<li data-release="2020-02-07">Sword & Shield</li>
 					</ul>
 				</section>
 
-				<section class="series" data-name="Sun & Moon" data-release="2017-02-03" aria-labelledby="series-4-heading">
-					<h2 id="series-4-heading">Sun & Moon</h2>
-
+				<section class="series">
+					<h2>Sun & Moon</h2>
 					<ul class="card-grid">
-						<li data-name="Cosmic Eclipse" data-release="2019-11-01">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Cosmic Eclipse</span>
-								<span class="set-note">Released <time datetime="2019-11-01">Nov 1, 2019</time></span>
-							</div>
-						</li>
-
-						<li data-name="Hidden Fates" data-release="2019-08-23">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Hidden Fates</span>
-								<span class="set-note">Released <time datetime="2019-08-23">Aug 23, 2019</time></span>
-							</div>
-						</li>
-
-						<li data-name="Unified Minds" data-release="2019-08-02">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Unified Minds</span>
-								<span class="set-note">Released <time datetime="2019-08-02">Aug 2, 2019</time></span>
-							</div>
-						</li>
-
-						<li data-name="Unbroken Bonds" data-release="2019-05-03">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Unbroken Bonds</span>
-								<span class="set-note">Released <time datetime="2019-05-03">May 3, 2019</time></span>
-							</div>
-						</li>
-
-						<li data-name="Detective Pikachu" data-release="2019-04-05">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Detective Pikachu</span>
-								<span class="set-note">Released <time datetime="2019-04-05">Apr 5, 2019</time></span>
-							</div>
-						</li>
-
-						<li data-name="Team Up" data-release="2019-02-01">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Team Up</span>
-								<span class="set-note">Released <time datetime="2019-02-01">Feb 1, 2019</time></span>
-							</div>
-						</li>
-
-						<li data-name="Lost Thunder" data-release="2018-11-02">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Lost Thunder</span>
-								<span class="set-note">Released <time datetime="2018-11-02">Nov 2, 2018</time></span>
-							</div>
-						</li>
-
-						<li data-name="Dragon Majesty" data-release="2018-09-07">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Dragon Majesty</span>
-								<span class="set-note">Released <time datetime="2018-09-07">Sep 7, 2018</time></span>
-							</div>
-						</li>
-
-						<li data-name="Celestial Storm" data-release="2018-08-03">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Celestial Storm</span>
-								<span class="set-note">Released <time datetime="2018-08-03">Aug 3, 2018</time></span>
-							</div>
-						</li>
-
-						<li data-name="Forbidden Light" data-release="2018-05-04">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Forbidden Light</span>
-								<span class="set-note">Released <time datetime="2018-05-04">May 4, 2018</time></span>
-							</div>
-						</li>
-
-						<li data-name="Ultra Prism" data-release="2018-02-02">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Ultra Prism</span>
-								<span class="set-note">Released <time datetime="2018-02-02">Feb 2, 2018</time></span>
-							</div>
-						</li>
-
-						<li data-name="Crimson Invasion" data-release="2017-11-03">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Crimson Invasion</span>
-								<span class="set-note">Released <time datetime="2017-11-03">Nov 3, 2017</time></span>
-							</div>
-						</li>
-
-						<li data-name="Shining Legends" data-release="2017-10-06">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Shining Legends</span>
-								<span class="set-note">Released <time datetime="2017-10-06">Oct 6, 2017</time></span>
-							</div>
-						</li>
-
-						<li data-name="Burning Shadows" data-release="2017-08-04">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Burning Shadows</span>
-								<span class="set-note">Released <time datetime="2017-08-04">Aug 4, 2017</time></span>
-							</div>
-						</li>
-
-						<li data-name="Guardians Rising" data-release="2017-05-05">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Guardians Rising</span>
-								<span class="set-note">Released <time datetime="2017-05-05">May 5, 2017</time></span>
-							</div>
-						</li>
-
-						<li data-name="Sun & Moon" data-release="2017-02-03">
-							<div class="set-tile">
-								<img src="images/set-placeholder.webp" alt="" width="600" height="400">
-								<span class="set-name">Sun & Moon</span>
-								<span class="set-note">Released <time datetime="2017-02-03">Feb 3, 2017</time></span>
-							</div>
-						</li>
+						<li data-release="2019-11-01">Cosmic Eclipse</li>
+						<li data-release="2019-08-23">Hidden Fates</li>
+						<li data-release="2019-08-02">Unified Minds</li>
+						<li data-release="2019-05-03">Unbroken Bonds</li>
+						<li data-release="2019-04-05">Detective Pikachu</li>
+						<li data-release="2019-02-01">Team Up</li>
+						<li data-release="2018-11-02">Lost Thunder</li>
+						<li data-release="2018-09-07">Dragon Majesty</li>
+						<li data-release="2018-08-03">Celestial Storm</li>
+						<li data-release="2018-05-04">Forbidden Light</li>
+						<li data-release="2018-02-02">Ultra Prism</li>
+						<li data-release="2017-11-03">Crimson Invasion</li>
+						<li data-release="2017-10-06">Shining Legends</li>
+						<li data-release="2017-08-04">Burning Shadows</li>
+						<li data-release="2017-05-05">Guardians Rising</li>
+						<li data-release="2017-02-03">Sun & Moon</li>
 					</ul>
 				</section>
 			</div>
