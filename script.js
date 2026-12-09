@@ -9,7 +9,7 @@ const THEME_KEY = "pbtracker-theme";
 function load(key) {
 	try {
 		return JSON.parse(localStorage.getItem(key));
-	} catch (error) {
+	} catch {
 		return null;
 	}
 }
@@ -17,7 +17,7 @@ function load(key) {
 function save(key, value) {
 	try {
 		localStorage.setItem(key, JSON.stringify(value));
-	} catch (error) {
+	} catch {
 		// Saving is optional; the page still works without it.
 	}
 }
@@ -26,25 +26,19 @@ function save(key, value) {
 
 const counts = load(COUNTS_KEY) || {};
 
-document.querySelectorAll(".card").forEach(function (card) {
+document.querySelectorAll(".card").forEach((card) => {
 	const id = card.dataset.card;
 	const output = card.querySelector(".count");
 
+	// You can't own fewer than zero copies.
 	function change(amount) {
-		// You can't own fewer than zero copies.
 		counts[id] = Math.max(0, (counts[id] || 0) + amount);
-		save(COUNTS_KEY, counts);
 		output.textContent = counts[id];
+		save(COUNTS_KEY, counts);
 	}
 
-	card.querySelector(".plus").addEventListener("click", function () {
-		change(1);
-	});
-
-	card.querySelector(".minus").addEventListener("click", function () {
-		change(-1);
-	});
-
+	card.querySelector(".plus").addEventListener("click", () => change(1));
+	card.querySelector(".minus").addEventListener("click", () => change(-1));
 	output.textContent = counts[id] || 0;
 });
 
@@ -60,7 +54,7 @@ function setTheme(dark) {
 setTheme(load(THEME_KEY) !== "light"); // dark unless light was picked
 themeButton.hidden = false; // only show the switch when JavaScript works
 
-themeButton.addEventListener("click", function () {
+themeButton.addEventListener("click", () => {
 	const dark = themeButton.getAttribute("aria-checked") !== "true";
 	setTheme(dark);
 	save(THEME_KEY, dark ? "dark" : "light");

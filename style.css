@@ -20,6 +20,8 @@
 	--dark-red-nav: #26100B;
 	--sun: #F2B233;
 
+	--font-ui: "Nunito", Arial, Helvetica, sans-serif;
+
 	--radius: 0.75rem;
 	--pill: 999px;
 	--max-width: 70rem;
@@ -99,7 +101,7 @@ main:focus {
 	z-index: 10;
 	padding: 0.6rem 1rem;
 	border-radius: var(--radius);
-	color: #ffffff;
+	color: #fff;
 	background-color: var(--black);
 	font-weight: 700;
 	transform: translateY(-200%);
@@ -109,12 +111,19 @@ main:focus {
 	transform: translateY(0);
 }
 
+/* Header, main, and footer share the same width */
+
+.site-header,
+main,
+.site-footer {
+	max-width: var(--max-width);
+	width: calc(100% - 2.5rem);
+}
+
 /* Header and nav */
 
 .site-header {
 	position: relative;
-	max-width: var(--max-width);
-	width: calc(100% - 2.5rem);
 	margin: 0 auto;
 	padding-top: 1.25rem;
 }
@@ -222,9 +231,9 @@ main:focus {
 	padding: 0.5rem 1.1rem;
 	border: 2px solid var(--lavender);
 	border-radius: var(--pill);
-	color: #ffffff;
+	color: #fff;
 	background-color: var(--purple);
-	font-family: "Nunito", Arial, Helvetica, sans-serif;
+	font-family: var(--font-ui);
 	font-weight: 600;
 	text-decoration: none;
 	white-space: nowrap;
@@ -235,7 +244,8 @@ main:focus {
 	background-color: var(--lavender);
 }
 
-.main-nav :focus-visible {
+.main-nav :focus-visible,
+.site-footer :focus-visible {
 	outline-color: var(--soft-white);
 }
 
@@ -255,15 +265,14 @@ main:focus {
 /* Main */
 
 main {
-	max-width: var(--max-width);
-	width: calc(100% - 2.5rem);
 	margin: 1.25rem auto 2rem;
 	padding: 2rem 2rem 3rem;
 	background-color: var(--cream);
 	border-radius: 1rem;
 }
 
-.intro {
+.intro,
+.page-section {
 	max-width: 65ch;
 	margin-bottom: 2.5rem;
 }
@@ -298,7 +307,7 @@ main {
 
 .card figcaption {
 	margin-top: 0.5rem;
-	font-family: "Nunito", Arial, Helvetica, sans-serif;
+	font-family: var(--font-ui);
 	font-size: 1.125rem;
 	font-weight: 600;
 	color: var(--black);
@@ -317,11 +326,11 @@ main {
 	height: 2.75rem;
 	border: none;
 	border-radius: 50%;
-	font-family: "Nunito", Arial, Helvetica, sans-serif;
+	font-family: var(--font-ui);
 	font-size: 1.4rem;
 	font-weight: 700;
 	line-height: 1;
-	color: #ffffff;
+	color: #fff;
 	cursor: pointer;
 }
 
@@ -339,7 +348,7 @@ main {
 
 .count {
 	min-width: 2ch;
-	font-family: "Nunito", Arial, Helvetica, sans-serif;
+	font-family: var(--font-ui);
 	font-size: 1.25rem;
 	font-weight: 700;
 	color: var(--black);
@@ -353,8 +362,6 @@ main {
 /* Footer, same rounded bar as the nav */
 
 .site-footer {
-	max-width: var(--max-width);
-	width: calc(100% - 2.5rem);
 	margin: 0 auto 2rem;
 	padding: 1.25rem 1rem;
 	text-align: center;
@@ -376,16 +383,54 @@ main {
 	color: var(--lavender);
 }
 
-.site-footer :focus-visible {
-	outline-color: var(--soft-white);
+/* Collection and set pages */
+
+.set-link {
+	display: block;
+	height: 100%;
+	padding: 0.75rem;
+	border: 3px solid var(--violet);
+	border-radius: var(--radius);
+	color: var(--black);
+	background-color: var(--soft-white);
+	text-align: center;
+	text-decoration: none;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* tile lifts up when hovered or focused */
+.set-link:hover,
+.set-link:focus-visible {
+	color: var(--black);
+	transform: translateY(-0.3rem);
+	box-shadow: 0 0.6rem 1.2rem rgb(0 0 0 / 0.3);
+}
+
+.set-link img,
+.set-banner {
+	width: 100%;
+	border-radius: calc(var(--radius) - 3px);
+}
+
+.set-banner {
+	max-width: 24rem;
+	margin-bottom: 1.5rem;
+}
+
+.set-name {
+	display: block;
+	margin-top: 0.6rem;
+	font-family: var(--font-ui);
+	font-size: 1.25rem;
+	font-weight: 700;
+}
+
+.set-note {
+	display: block;
+	font-size: 1rem;
 }
 
 /* About and FAQs pages */
-
-.page-section {
-	max-width: 65ch;
-	margin-bottom: 2.5rem;
-}
 
 .page-section h2 {
 	margin: 0 0 0.75rem;
@@ -427,7 +472,7 @@ main {
 .faq summary::after {
 	content: "+";
 	flex-shrink: 0;
-	font-family: "Nunito", Arial, Helvetica, sans-serif;
+	font-family: var(--font-ui);
 	font-size: 1.4rem;
 	font-weight: 700;
 	line-height: 1;
@@ -464,70 +509,78 @@ main {
 
 /* Dark mode */
 
-html[data-theme="dark"] {
+[data-theme="dark"] {
 	color-scheme: dark;
 }
 
-html[data-theme="dark"] body {
+[data-theme="dark"] body {
 	color: var(--cream);
 	background-color: var(--dark-red);
 }
 
-html[data-theme="dark"] .main-nav,
-html[data-theme="dark"] .site-footer {
+[data-theme="dark"] .main-nav,
+[data-theme="dark"] .site-footer {
+	color: var(--cream);
 	background-color: var(--dark-red-nav);
 }
 
-html[data-theme="dark"] .site-footer {
-	color: var(--cream);
-}
-
-html[data-theme="dark"] main {
+[data-theme="dark"] main {
 	background-color: var(--dark-red-panel);
 }
 
-html[data-theme="dark"] h1,
-html[data-theme="dark"] h2,
-html[data-theme="dark"] main a {
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] main a {
 	color: var(--lavender);
 }
 
-html[data-theme="dark"] main a:hover {
-	color: #ffffff;
+[data-theme="dark"] main a:hover {
+	color: #fff;
 }
 
-html[data-theme="dark"] .card figcaption,
-html[data-theme="dark"] .count {
+[data-theme="dark"] .card figcaption,
+[data-theme="dark"] .count {
 	color: var(--cream);
 }
 
-html[data-theme="dark"] .faq {
+[data-theme="dark"] .set-link {
+	border-color: var(--lavender);
+	color: var(--cream);
+	background-color: var(--dark-red-nav);
+}
+
+[data-theme="dark"] .set-link:hover,
+[data-theme="dark"] .set-link:focus-visible {
+	color: var(--cream);
+}
+
+[data-theme="dark"] .faq {
 	border-color: var(--lavender);
 	background-color: var(--dark-red-nav);
 }
 
-html[data-theme="dark"] .faq summary {
+[data-theme="dark"] .faq summary {
 	color: var(--cream);
 }
 
-html[data-theme="dark"] .faq summary::after {
+[data-theme="dark"] .faq summary::after {
 	color: var(--lavender);
 }
 
-html[data-theme="dark"] .faq summary:hover {
+[data-theme="dark"] .faq summary:hover {
 	color: var(--black);
 	background-color: var(--lavender);
 }
 
-html[data-theme="dark"] .faq summary:hover::after {
+[data-theme="dark"] .faq summary:hover::after {
 	color: var(--violet);
 }
 
-html[data-theme="dark"] .faq[open] summary {
+[data-theme="dark"] .faq[open] summary {
 	border-bottom-color: var(--lavender);
 }
 
-html[data-theme="dark"] :focus-visible {
+[data-theme="dark"] :focus-visible {
 	outline-color: var(--lavender);
 }
 
