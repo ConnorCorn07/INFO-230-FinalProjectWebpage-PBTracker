@@ -3,6 +3,7 @@
 "use strict";
 
 const COUNTS_KEY = "pbtracker-home-counts";
+const SORT_KEY = "pbtracker-sort";
 const THEME_KEY = "pbtracker-theme";
 
 // Storage can be blocked (private windows), so reading and saving never throw.
@@ -42,9 +43,8 @@ document.querySelectorAll(".card").forEach((card) => {
 	output.textContent = counts[id] || 0;
 });
 
-// Sort sets (collection page)
+// Sort sets (collection and series pages)
 
-const SORT_KEY = "pbtracker-sort";
 const sortBar = document.querySelector(".sort-bar");
 
 if (sortBar) {
