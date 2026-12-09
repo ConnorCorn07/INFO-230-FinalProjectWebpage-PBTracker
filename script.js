@@ -42,6 +42,41 @@ document.querySelectorAll(".card").forEach((card) => {
 	output.textContent = counts[id] || 0;
 });
 
+// Sort sets (collection page)
+
+const SORT_KEY = "pbtracker-sort";
+const sortBar = document.querySelector(".sort-bar");
+
+if (sortBar) {
+	const select = sortBar.querySelector("select");
+	const seriesList = document.querySelector(".series-list");
+
+	// Each option is "key-order", like "release-asc" or "name-desc".
+	// The series are sorted first, then the sets inside each series.
+	function sortSets() {
+		const [key, order] = select.value.split("-");
+		const flip = order === "desc" ? -1 : 1;
+		// Name breaks ties, like two sets released on the same day.
+		const value = (el) => el.dataset[key] + el.dataset.name;
+		const compare = (a, b) => value(a).localeCompare(value(b)) * flip;
+
+		[...seriesList.children].sort(compare).forEach((series) => {
+			seriesList.append(series);
+			const grid = series.querySelector(".card-grid");
+			[...grid.children].sort(compare).forEach((set) => grid.append(set));
+		});
+
+		save(SORT_KEY, select.value);
+	}
+
+	select.value = load(SORT_KEY);
+	if (select.selectedIndex < 0) select.selectedIndex = 0; // nothing saved yet
+
+	select.addEventListener("change", sortSets);
+	sortSets();
+	sortBar.hidden = false; // only show sorting when JavaScript works
+}
+
 // Dark mode switch (every page)
 
 const themeButton = document.querySelector(".theme-switch");
