@@ -380,6 +380,26 @@ main {
 	color: var(--lavender);
 }
 
+/* The header and footer are filled in by layout.js.
+   Without JavaScript, the header shows a short note instead and the empty footer is hidden. */
+.noscript-nav {
+	margin: 0;
+	padding: 0.75rem 1rem;
+	border-radius: 1rem;
+	font-family: var(--font-ui);
+	font-weight: 700;
+	color: var(--soft-white);
+	background-color: var(--midnight);
+}
+
+.noscript-nav a {
+	color: var(--lavender);
+}
+
+.site-footer:empty {
+	display: none;
+}
+
 /* Collection page */
 
 .sort-bar {
@@ -536,6 +556,189 @@ a.set-tile:focus-visible {
 	margin-bottom: 0;
 }
 
+/* Contact page */
+
+.required-star {
+	color: var(--deep-red);
+	font-weight: 700;
+}
+
+.field {
+	margin-bottom: 1.5rem;
+}
+
+.field label {
+	display: block;
+	margin-bottom: 0.4rem;
+	font-family: var(--font-ui);
+	font-weight: 700;
+}
+
+.field-hint {
+	margin: -0.2rem 0 0.4rem;
+	font-size: 0.95rem;
+}
+
+/* same rounded box look as the FAQ questions */
+.field input[type="text"],
+.field input[type="email"],
+.field select,
+.field textarea {
+	display: block;
+	width: 100%;
+	padding: 0.6rem 0.9rem;
+	border: 2px solid var(--violet);
+	border-radius: var(--radius);
+	font: inherit;
+	color: var(--black);
+	background-color: var(--soft-white);
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field select {
+	cursor: pointer;
+}
+
+.field textarea {
+	min-height: 9rem;
+	resize: vertical;
+}
+
+/* no outline ring, the border and a soft glow show focus instead */
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+	outline: none;
+	border-color: var(--purple);
+	box-shadow: 0 0 0 3px var(--lavender);
+}
+
+.field :is(input, select, textarea)[aria-invalid="true"] {
+	border-color: var(--crimson);
+	box-shadow: 0 0 0 3px rgb(200 16 46 / 0.25);
+}
+
+.field-error {
+	margin: 0.4rem 0 0;
+	font-weight: 700;
+	color: var(--deep-red);
+}
+
+.field-error::before {
+	content: "! ";
+	font-family: var(--font-ui);
+}
+
+.char-count {
+	margin: 0.4rem 0 0;
+	font-size: 0.95rem;
+}
+
+.char-count.count-ok {
+	color: var(--purple);
+	font-weight: 700;
+}
+
+/* checkbox sits beside its label */
+.field-check {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+
+.field-check input {
+	width: 1.3rem;
+	height: 1.3rem;
+	margin: 0;
+	flex-shrink: 0;
+	accent-color: var(--purple);
+	cursor: pointer;
+}
+
+.field-check label {
+	margin: 0;
+	font-family: inherit;
+	font-weight: normal;
+	cursor: pointer;
+}
+
+.form-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+}
+
+.form-button {
+	font-size: 1.05rem;
+	cursor: pointer;
+}
+
+.form-button-plain {
+	color: var(--violet);
+	background-color: transparent;
+	border-color: var(--violet);
+}
+
+.error-summary,
+.form-success {
+	margin-bottom: 1.5rem;
+	padding: 1rem 1.25rem;
+	border: 2px solid var(--crimson);
+	border-radius: var(--radius);
+	background-color: var(--soft-white);
+}
+
+.error-summary:focus,
+.form-success:focus {
+	outline: none;
+}
+
+.error-summary-title {
+	margin: 0 0 0.5rem;
+	font-family: var(--font-ui);
+	font-weight: 700;
+	color: var(--deep-red);
+}
+
+.error-summary ul {
+	margin: 0;
+	padding-left: 1.25rem;
+}
+
+.form-success {
+	border-color: var(--purple);
+}
+
+.form-success h3 {
+	margin: 0 0 0.75rem;
+	font-family: var(--font-ui);
+	font-size: 1.4rem;
+	color: var(--violet);
+}
+
+/* label on the left, answer on the right */
+.success-summary {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: 0.4rem 1rem;
+	margin: 0 0 1rem;
+}
+
+.success-summary dt {
+	font-family: var(--font-ui);
+	font-weight: 700;
+}
+
+.success-summary dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+	white-space: pre-line; /* keeps line breaks from the message */
+}
+
+.form-note {
+	font-size: 0.95rem;
+}
+
 /* Dark mode */
 
 [data-theme="dark"] {
@@ -607,6 +810,53 @@ a.set-tile:focus-visible {
 
 [data-theme="dark"] :focus-visible {
 	outline-color: var(--lavender);
+}
+
+[data-theme="dark"] .field input[type="text"],
+[data-theme="dark"] .field input[type="email"],
+[data-theme="dark"] .field select,
+[data-theme="dark"] .field textarea,
+[data-theme="dark"] .error-summary,
+[data-theme="dark"] .form-success {
+	border-color: var(--lavender);
+	color: var(--cream);
+	background-color: var(--dark-red-nav);
+}
+
+[data-theme="dark"] .field input:focus-visible,
+[data-theme="dark"] .field select:focus-visible,
+[data-theme="dark"] .field textarea:focus-visible {
+	border-color: var(--cream);
+	box-shadow: 0 0 0 3px var(--purple);
+}
+
+[data-theme="dark"] .field :is(input, select, textarea)[aria-invalid="true"],
+[data-theme="dark"] .error-summary {
+	border-color: var(--sun);
+}
+
+[data-theme="dark"] .field-error,
+[data-theme="dark"] .error-summary-title,
+[data-theme="dark"] .required-star {
+	color: var(--sun);
+}
+
+[data-theme="dark"] .char-count.count-ok,
+[data-theme="dark"] .form-success h3 {
+	color: var(--lavender);
+}
+
+[data-theme="dark"] .field-check input {
+	accent-color: var(--lavender);
+}
+
+[data-theme="dark"] .form-button-plain {
+	color: var(--cream);
+	border-color: var(--lavender);
+}
+
+[data-theme="dark"] .form-button-plain:hover {
+	color: var(--black);
 }
 
 /* Smaller screens */

@@ -11,62 +11,28 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<script src="../../layout.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
 	<body>
 		<header class="site-header">
-			<a class="skip-link" href="#content">Skip to main content</a>
-
-			<button type="button" class="theme-switch" role="switch" aria-checked="true" aria-label="Dark mode" hidden>
-				<span class="switch-knob">
-					<svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
-						<circle cx="12" cy="12" r="4.5"/>
-						<path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/>
-					</svg>
-					<svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
-						<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>
-					</svg>
-				</span>
-			</button>
-
-			<nav class="main-nav" aria-label="Main">
-				<ul class="nav-group">
-					<li><a class="pill pill-logo" href="../../index.html" aria-label="PBTracker home">PBT</a></li>
-					<li><a class="pill" href="../../collection.html">Collection</a></li>
-					<li><a class="pill" href="../../about.html#donate" aria-label="Donate to support PBTracker">Donate</a></li>
-				</ul>
-
-				<ul class="nav-group">
-					<li><a class="pill" href="https://github.com/ConnorCorn07/INFO-230-FinalProjectWebpage-PBTracker" aria-label="PBTracker on GitHub">GitHub</a></li>
-					<li><a class="pill" href="../../about.html">About</a></li>
-					<li><a class="pill" href="../../faqs.html">FAQs</a></li>
-				</ul>
-			</nav>
+			<!-- the menu is filled in by layout.js -->
+			<noscript>
+				<p class="noscript-nav">Turn on JavaScript to see the menu. <a href="../../index.html">Go to the home page</a></p>
+			</noscript>
 		</header>
 
 		<main id="content" tabindex="-1">
 			<h1>Phantasmal Flames</h1>
 
 			<section class="intro" aria-label="About this page">
-				<p>Phantasmal Flames is a set in the Mega Evolution series, released November 14, 2025. The card checklist for this set is coming soon.</p>
+				<p>Phantasmal Flames is a set in the Mega Evolution series, released November 14, 2025. I am still working on the card checklist for this set.</p>
 				<p>Until then, you can track every card in <a href="pitch-black.html">Pitch Black</a>, <a href="30th-celebration.html">30th Celebration</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
 		</main>
 
-		<footer class="site-footer">
-			<nav aria-label="Footer">
-				<ul class="nav-group">
-					<li><a class="pill" href="../../collection.html">Collection</a></li>
-					<li><a class="pill" href="../../about.html">About</a></li>
-					<li><a class="pill" href="../../faqs.html">FAQs</a></li>
-					<li><a class="pill" href="https://github.com/ConnorCorn07/INFO-230-FinalProjectWebpage-PBTracker" aria-label="PBTracker on GitHub">GitHub</a></li>
-				</ul>
-			</nav>
-
-			<p>© 2026 Corn Systems. PBTracker is free and open source under the MIT License.</p>
-			<p class="footer-note">Pokémon and Pokémon card images are © Nintendo, Creatures Inc., and GAME FREAK Inc. PBTracker is a fan project and is not affiliated with them.</p>
-		</footer>
+		<footer class="site-footer"></footer>
 	</body>
 </html>
