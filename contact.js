@@ -1,6 +1,3 @@
-// PBTracker contact form: checks each field and shows a thank you note.
-// Only contact.html loads this file.
-
 "use strict";
 
 const contactForm = document.querySelector(".contact-form");
@@ -53,9 +50,6 @@ function checkField(id) {
 	input.setAttribute("aria-invalid", problem !== "");
 	return problem === "";
 }
-
-// Pressing a button blurs the field first. If that showed an error right then,
-// the page would shift and the click could miss the button, so wait for the click.
 let pressingButton = false;
 contactForm.querySelector(".form-buttons").addEventListener("pointerdown", () => {
 	pressingButton = true;
@@ -98,7 +92,7 @@ contactForm.addEventListener("submit", (event) => {
 	const bad = Object.keys(checks).filter((id) => !checkField(id));
 
 	if (bad.length > 0) {
-		// List every problem at the top, each one linking to its field.
+		// list every problem at the top, each one linking to its field.
 		const list = errorSummary.querySelector("ul");
 		list.replaceChildren();
 		bad.forEach((id) => {
@@ -122,7 +116,7 @@ contactForm.addEventListener("submit", (event) => {
 	showSuccess();
 });
 
-// Swap the form for a thank you note that repeats back what was written.
+// wwap the form for a thank you note that repeats back what was written.
 function showSuccess() {
 	const topicText = topic.options[topic.selectedIndex].text;
 	const rows = [
@@ -134,7 +128,7 @@ function showSuccess() {
 	rows.push(["Message", message.value.trim()]);
 	rows.push(["Set updates", contactForm.querySelector("#updates").checked ? "Yes, please" : "No thanks"]);
 
-	// textContent keeps anything typed from being read as HTML.
+	// textContent keeps anything typd  from being read as HTML.
 	const summary = success.querySelector(".success-summary");
 	summary.replaceChildren();
 	rows.forEach(([label, value]) => {
