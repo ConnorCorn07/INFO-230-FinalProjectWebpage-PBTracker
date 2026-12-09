@@ -383,7 +383,7 @@ main {
 	color: var(--lavender);
 }
 
-/* Collection and set pages */
+/* Collection and series pages */
 
 .sort-bar {
 	display: flex;
@@ -408,6 +408,12 @@ main {
 	color: var(--black);
 	background-color: var(--soft-white);
 	cursor: pointer;
+}
+
+/* no outline ring, the border changes color instead so keyboard users still see focus */
+.sort-bar select:focus-visible {
+	outline: none;
+	border-color: var(--crimson);
 }
 
 .series {
@@ -439,15 +445,19 @@ a.set-tile:focus-visible {
 	box-shadow: 0 0.6rem 1.2rem rgb(0 0 0 / 0.3);
 }
 
-.set-tile img,
-.set-banner {
+.set-tile img {
 	width: 100%;
 	border-radius: calc(var(--radius) - 3px);
 }
 
-.set-banner {
-	max-width: 24rem;
-	margin-bottom: 1.5rem;
+/* the set picked on the collection page gets a red outline */
+.series li {
+	scroll-margin-top: 1.5rem;
+}
+
+.series li:target .set-tile {
+	border-color: var(--crimson);
+	box-shadow: 0 0 0 3px var(--crimson);
 }
 
 .set-name {
@@ -461,11 +471,6 @@ a.set-tile:focus-visible {
 .set-note {
 	display: block;
 	font-size: 1rem;
-}
-
-/* sets without a page yet */
-.set-soon {
-	border-style: dashed;
 }
 
 /* The collection page is wider on bigger screens so more sets fit in a row.
@@ -607,6 +612,10 @@ a.set-tile:focus-visible {
 	border-color: var(--lavender);
 	color: var(--cream);
 	background-color: var(--dark-red-nav);
+}
+
+[data-theme="dark"] .sort-bar select:focus-visible {
+	border-color: var(--cream);
 }
 
 [data-theme="dark"] a.set-tile:hover,
