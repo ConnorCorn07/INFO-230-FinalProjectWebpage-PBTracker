@@ -380,7 +380,7 @@ main {
 	color: var(--lavender);
 }
 
-/* Collection and series pages */
+/* Collection page */
 
 .sort-bar {
 	display: flex;
@@ -438,16 +438,6 @@ a.set-tile:focus-visible {
 	border-radius: calc(var(--radius) - 3px);
 }
 
-/* the set picked on the collection page gets a red outline */
-.series li {
-	scroll-margin-top: 1.5rem;
-}
-
-.series li:target .set-tile {
-	border-color: var(--crimson);
-	box-shadow: 0 0 0 3px var(--crimson);
-}
-
 .set-name {
 	display: block;
 	margin-top: 0.6rem;
@@ -461,7 +451,7 @@ a.set-tile:focus-visible {
 	font-size: 0.95rem;
 }
 
-/* Collection and series pages are wider on bigger screens so more sets fit in a row.
+/* The collection page is wider on bigger screens so more sets fit in a row.
    Phones keep the normal layout. */
 @media (width > 48rem) {
 	.wide {
@@ -740,31 +730,17 @@ a.set-tile:focus-visible {
 	white-space: nowrap;
 }
 
-.tracker {
-	display: grid;
-	gap: 0.6rem;
-	margin: 1.25rem 0 0;
-	padding: 0;
-	list-style: none;
+.tracker-section .card-grid {
+	margin-top: 1.5rem;
 }
 
-/* one row per card: number, name, version, then the buttons */
-.tracker-card {
-	display: grid;
-	grid-template-columns: 6.5rem minmax(0, 1fr) minmax(0, 1fr) auto;
-	align-items: center;
-	gap: 0.25rem 1rem;
-	padding: 0.4rem 0.6rem 0.4rem 1rem;
-	border: 2px solid var(--violet);
-	border-radius: var(--radius);
-	color: var(--black);
-	background-color: var(--soft-white);
+/* number and version under the card name */
+.card-info {
+	margin: 0.15rem 0 0;
 }
 
-/* cards you own get a stripe down the left side */
-.tracker-card.owned {
-	border-color: var(--purple);
-	box-shadow: inset 0.45rem 0 0 var(--purple);
+.card-info span {
+	display: block;
 }
 
 .card-number {
@@ -773,69 +749,30 @@ a.set-tile:focus-visible {
 	font-variant-numeric: tabular-nums;
 }
 
-.card-name {
-	font-weight: 700;
-}
-
 .card-variant {
 	font-size: 0.95rem;
 }
 
-.tracker-card .qty {
-	margin-top: 0;
+/* cards you own get a colored outline around the picture */
+.card.owned img {
+	border-color: var(--purple);
+	box-shadow: 0 0 0 3px var(--purple);
 }
 
 .to-top {
-	margin: 1rem 0 0;
+	margin: 1.5rem 0 0;
 	font-size: 0.95rem;
 }
 
-/* two columns of cards on wide screens */
-@media (width > 70rem) {
-	.wide .tracker {
-		grid-template-columns: repeat(auto-fill, minmax(36rem, 1fr));
-	}
-}
-
-/* phones: name and version stack under the number, buttons stay on the right */
-@media (max-width: 48rem) {
-	.tracker-card {
-		grid-template-columns: minmax(0, 1fr) auto;
-		grid-template-areas:
-			"number qty"
-			"name qty"
-			"variant qty";
-		padding-left: 0.9rem;
-	}
-
-	.card-number {
-		grid-area: number;
-	}
-
-	.card-name {
-		grid-area: name;
-	}
-
-	.card-variant {
-		grid-area: variant;
-	}
-
-	.tracker-card .qty {
-		grid-area: qty;
-		gap: 0.5rem;
-	}
-}
-
-[data-theme="dark"] .tracker-card,
 [data-theme="dark"] .filter-bar select {
 	border-color: var(--lavender);
 	color: var(--cream);
 	background-color: var(--dark-red-nav);
 }
 
-[data-theme="dark"] .tracker-card.owned {
+[data-theme="dark"] .card.owned img {
 	border-color: var(--sun);
-	box-shadow: inset 0.45rem 0 0 var(--sun);
+	box-shadow: 0 0 0 3px var(--sun);
 }
 
 [data-theme="dark"] .filter-bar select:focus-visible {

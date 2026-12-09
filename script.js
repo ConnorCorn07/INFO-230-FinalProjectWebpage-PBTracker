@@ -79,7 +79,7 @@ if (tools) {
 		// Hide a whole section when none of its cards are showing.
 		let anyShowing = false;
 		sections.forEach((section) => {
-			const showing = section.querySelector(".tracker-card:not([hidden])") !== null;
+			const showing = section.querySelector("[data-card]:not([hidden])") !== null;
 			section.hidden = !showing;
 			document.querySelector(`a[href="#${section.id}"]`).parentElement.hidden = !showing;
 			anyShowing = anyShowing || showing;
@@ -92,7 +92,7 @@ if (tools) {
 	tools.hidden = false; // only show progress and the filter when JavaScript works
 }
 
-// Sort sets (collection and series pages)
+// Sort sets (collection page)
 
 const sortBar = document.querySelector(".sort-bar");
 
