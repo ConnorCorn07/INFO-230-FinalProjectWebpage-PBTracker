@@ -1,11 +1,4 @@
-// PBTracker layout: the header and footer for every page live here.
-// To change the menu or footer, edit the lists and HTML in this file only.
-// Every page loads this file before script.js, so the theme switch exists by the time script.js looks for it.
-
 "use strict";
-
-// Pages in sets/ folders need "../../" in front of every link.
-// The path this script was loaded from shows how many folders deep the page is,
 // so "../../layout.js" gives "../../" and "layout.js" gives "".
 const ROOT = document.currentScript.getAttribute("src").replace("layout.js", "");
 
@@ -55,7 +48,6 @@ const THEME_SWITCH = `
 	</button>
 `;
 
-// Links to other websites (like GitHub) are left alone. Links to pages on this site get ROOT in front.
 function fullHref(href) {
 	return href.startsWith("http") ? href : ROOT + href;
 }
@@ -87,8 +79,6 @@ document.querySelector(".site-footer").innerHTML = `
 	${FOOTER_TEXT}
 `;
 
-// Mark the link for the page you are on, so it gets the red "current page" pill.
-// Links with a # (like Donate) only point to part of a page, so they are never the current page.
 const here = location.href.split("#")[0].split("?")[0].replace(/\/$/, "/index.html");
 
 document.querySelectorAll(".site-header a.pill, .site-footer a.pill").forEach((link) => {

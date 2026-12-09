@@ -1,12 +1,10 @@
-// PBTracker script, shared by every page
-
 "use strict";
 
 const COUNTS_KEY = "pbtracker-home-counts";
 const SORT_KEY = "pbtracker-sort";
 const THEME_KEY = "pbtracker-theme";
 
-// Storage can be blocked (private windows), so reading and saving never throw.
+// Storage can be blocked so reading and saving never throw.
 function load(key) {
 	try {
 		return JSON.parse(localStorage.getItem(key));
@@ -23,7 +21,7 @@ function save(key, value) {
 	}
 }
 
-// Card counters (home page and set checklist pages)
+// Card counters 
 
 const counts = load(COUNTS_KEY) || {};
 const cards = document.querySelectorAll("[data-card]");
@@ -100,7 +98,6 @@ if (sortBar) {
 	const select = sortBar.querySelector("select");
 	const seriesList = document.querySelector(".series-list");
 
-	// Each option is "key-order", like "release-asc" or "name-desc".
 	// The series are sorted first, then the sets inside each series.
 	function sortSets() {
 		const [key, order] = select.value.split("-");
