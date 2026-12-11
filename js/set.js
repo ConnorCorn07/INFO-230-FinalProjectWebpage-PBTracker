@@ -10,6 +10,7 @@ function idPart(text) {
 
 const setCode = document.querySelector("main").dataset.set;
 // A page with data-images has a folder of card pictures, each named after its card number, like "001-015.webp". Pages without it show the placeholder.
+// Two different cards with the same number (from two sets) can name their own picture with data-image on the <li>.
 const imageFolder = document.querySelector("main").dataset.images;
 const placeholder = "../../images/card-placeholder.webp";
 const sectionLinks = document.querySelector(".section-links .nav-group");
@@ -22,7 +23,7 @@ document.querySelectorAll(".tracker-section").forEach((section) => {
 		const [number, name, version] = card.textContent.split("|").map((part) => part.trim());
 		const label = `${name}, ${number}, ${version}`;
 
-		const picture = imageFolder ? imageFolder + idPart(number) + ".webp" : placeholder;
+		const picture = imageFolder ? imageFolder + (card.dataset.image || idPart(number)) + ".webp" : placeholder;
 
 		card.className = "card";
 		card.dataset.card = [setCode, number, name, version].map(idPart).join("-");

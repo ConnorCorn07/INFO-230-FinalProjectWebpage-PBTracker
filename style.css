@@ -20,8 +20,8 @@
 	--line: var(--violet);
 	--link: var(--purple);
 	--link-hover: var(--crimson);
-	--owned: var(--purple);
-	--progress: var(--owned);
+	--owned: var(--nav); /* the header's blue */
+	--progress: var(--purple);
 	--focus: var(--purple);
 	--glow: var(--lavender);
 	--warn: var(--deep-red);
@@ -42,7 +42,7 @@
 	--line: var(--lavender);
 	--link: var(--lavender);
 	--link-hover: #fff;
-	--owned: var(--sun);
+	--owned: var(--nav);
 	--progress: var(--lavender);
 	--focus: var(--cream);
 	--glow: var(--purple);
@@ -229,12 +229,17 @@ main {
 	aspect-ratio: 63 / 88;
 	object-fit: cover;
 	border: 3px solid var(--violet);
-	border-radius: var(--radius);
+	/* rounded like a real card at any size: the card's corner (4.3% of its width, 3.1% of its height) plus the 3px border */
+	border-radius: calc(4.3% + 3px) / calc(3.1% + 3px);
 	background-color: var(--midnight);
 }
 
 /* cards you own get a colored outline */
 .card.owned img { border-color: var(--owned); box-shadow: 0 0 0 3px var(--owned); }
+
+/* cards you don't own yet are black and white and darker */
+.card img { transition: filter 0.2s ease; }
+.card:not(.owned) img { filter: grayscale(1) brightness(0.6); }
 
 .qty {
 	display: flex;
