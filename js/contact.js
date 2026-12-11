@@ -53,8 +53,6 @@ function checkField(id) {
 	return problem === "";
 }
 
-// Clicking Send or Clear makes the field lose focus first. Skipping that check stops
-// a new error message from pushing the button down before the click lands.
 let pressingButton = false;
 contactForm.querySelector(".form-buttons").addEventListener("pointerdown", () => (pressingButton = true));
 document.addEventListener("pointerup", () => setTimeout(() => (pressingButton = false)));
@@ -86,7 +84,7 @@ function updateCount() {
 message.addEventListener("input", updateCount);
 
 contactForm.addEventListener("submit", (event) => {
-	event.preventDefault(); // there is no server yet, so the page handles it
+	event.preventDefault(); // there is no server, so the page handles it
 
 	const bad = FIELDS.filter((id) => !checkField(id));
 	errorSummary.hidden = bad.length === 0;

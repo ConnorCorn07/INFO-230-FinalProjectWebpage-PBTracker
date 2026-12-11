@@ -1,13 +1,9 @@
-// PBTracker set checklist pages: turns each card line into a full card with plus and minus buttons.
 // Each card is written as "number | name | version", like <li>001/084 | Tropius | Standard</li>.
-// Set pages load this file before script.js, so script.js finds the finished cards.
-
 "use strict";
 
 // Every card gets an ID that its saved count is stored under, like "me5-001-084-tropius-standard".
-// Changing how this is made would lose saved counts, so leave it as is.
 function idPart(text) {
-	return text.replace(/&/g, " and ").replace(/♀/g, " f").replace(/♂/g, " m")
+	return text.replace(/&/g, " and ").replace(/♀/g, " f").replace(/♂/g, " m") //bc of nidoran
 		.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
 		.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
