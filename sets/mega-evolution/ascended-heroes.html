@@ -4,14 +4,16 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The Ascended Heroes card checklist is coming soon to PBTracker.">
+		<meta name="description" content="Master set checklist for Ascended Heroes in the Mega Evolution series. Track every card you own with PBTracker.">
 		<title>Ascended Heroes - PBTracker</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<link rel="stylesheet" href="../../css/set.css">
 		<script src="../../js/layout.js" defer></script>
+		<script src="../../js/set.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
@@ -23,14 +25,737 @@
 			</noscript>
 		</header>
 
-		<main id="content" tabindex="-1">
+		<main id="content" tabindex="-1" data-set="me25">
 			<h1>Ascended Heroes</h1>
 
-			<section class="intro" aria-label="About this page">
-				<p>Ascended Heroes is a set in the Mega Evolution series, released January 30, 2026. I am still working on the card checklist for this set.</p>
-				<p>Until then, you can track every card in <a href="pitch-black.html">Pitch Black</a>, <a href="30th-celebration.html">30th Celebration</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
+			<section class="intro" aria-label="About this set">
+				<p>Ascended Heroes is a set in the Mega Evolution series, released January 30, 2026. This checklist covers the whole master set: <span class="total-count">659</span> cards, counting every version of each card.</p>
+				<p>Use the plus and minus buttons to change how many copies of each card you own. Cards you own get a colored outline.</p>
+				<p class="source-note">Card list from the PokeCottage master set binder placeholders.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
+
+			<div class="tracker-tools" hidden>
+				<p class="progress-text">You own <output class="owned-count">0</output> of <span class="total-count">659</span> cards (<output class="owned-percent">0%</output>).</p>
+				<progress class="set-progress" max="659" value="0" aria-label="Ascended Heroes progress"></progress>
+
+				<div class="filter-bar">
+					<label for="show">Show</label>
+					<select id="show">
+						<option value="all">All cards</option>
+						<option value="need">Cards I still need</option>
+						<option value="own">Cards I own</option>
+					</select>
+				</div>
+			</div>
+
+			<noscript>
+				<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+			</noscript>
+
+			<nav class="section-links" aria-label="Parts of this set">
+				<ul class="nav-group"></ul>
+			</nav>
+
+			<section class="tracker-section" id="main-cards">
+				<h2>Main set</h2>
+				<p>Every card numbered inside the set, with each version listed on its own. Ascended Heroes has extra reverse holo patterns: Poké Ball, Energy, and Team Rocket.</p>
+
+				<ul class="card-grid">
+					<li>001/217 | Erika's Oddish | Standard</li>
+					<li>001/217 | Erika's Oddish | Energy Reverse Holo</li>
+					<li>001/217 | Erika's Oddish | Poké Ball Reverse Holo</li>
+					<li>002/217 | Erika's Gloom | Standard</li>
+					<li>002/217 | Erika's Gloom | Energy Reverse Holo</li>
+					<li>002/217 | Erika's Gloom | Poké Ball Reverse Holo</li>
+					<li>003/217 | Erika's Vileplume ex | Holo</li>
+					<li>004/217 | Erika's Bellsprout | Standard</li>
+					<li>004/217 | Erika's Bellsprout | Energy Reverse Holo</li>
+					<li>004/217 | Erika's Bellsprout | Poké Ball Reverse Holo</li>
+					<li>005/217 | Erika's Weepinbell | Standard</li>
+					<li>005/217 | Erika's Weepinbell | Energy Reverse Holo</li>
+					<li>005/217 | Erika's Weepinbell | Poké Ball Reverse Holo</li>
+					<li>006/217 | Erika's Victreebel | Holo</li>
+					<li>006/217 | Erika's Victreebel | Energy Reverse Holo</li>
+					<li>006/217 | Erika's Victreebel | Poké Ball Reverse Holo</li>
+					<li>007/217 | Erika's Tangela | Standard</li>
+					<li>007/217 | Erika's Tangela | Energy Reverse Holo</li>
+					<li>007/217 | Erika's Tangela | Poké Ball Reverse Holo</li>
+					<li>008/217 | Chikorita | Poké Ball Reverse Holo</li>
+					<li>008/217 | Chikorita | Standard</li>
+					<li>008/217 | Chikorita | Energy Reverse Holo</li>
+					<li>009/217 | Bayleef | Poké Ball Reverse Holo</li>
+					<li>009/217 | Bayleef | Standard</li>
+					<li>009/217 | Bayleef | Energy Reverse Holo</li>
+					<li>010/217 | Mega Meganium ex | Holo</li>
+					<li>011/217 | Wurmple | Poké Ball Reverse Holo</li>
+					<li>011/217 | Wurmple | Standard</li>
+					<li>011/217 | Wurmple | Energy Reverse Holo</li>
+					<li>012/217 | Silcoon | Poké Ball Reverse Holo</li>
+					<li>012/217 | Silcoon | Standard</li>
+					<li>012/217 | Silcoon | Energy Reverse Holo</li>
+					<li>013/217 | Beautifly | Poké Ball Reverse Holo</li>
+					<li>013/217 | Beautifly | Standard</li>
+					<li>013/217 | Beautifly | Energy Reverse Holo</li>
+					<li>014/217 | Cascoon | Poké Ball Reverse Holo</li>
+					<li>014/217 | Cascoon | Standard</li>
+					<li>014/217 | Cascoon | Energy Reverse Holo</li>
+					<li>015/217 | Dustox | Poké Ball Reverse Holo</li>
+					<li>015/217 | Dustox | Standard</li>
+					<li>015/217 | Dustox | Energy Reverse Holo</li>
+					<li>016/217 | Budew | Poké Ball Reverse Holo</li>
+					<li>016/217 | Budew | Standard</li>
+					<li>016/217 | Budew | Energy Reverse Holo</li>
+					<li>017/217 | Grubbin | Poké Ball Reverse Holo</li>
+					<li>017/217 | Grubbin | Standard</li>
+					<li>017/217 | Grubbin | Energy Reverse Holo</li>
+					<li>018/217 | Team Rocket's Tarountula | Standard</li>
+					<li>018/217 | Team Rocket's Tarountula | Team Rocket Reverse Holo</li>
+					<li>018/217 | Team Rocket's Tarountula | Energy Reverse Holo</li>
+					<li>019/217 | Team Rocket's Spidops | Holo</li>
+					<li>019/217 | Team Rocket's Spidops | Team Rocket Reverse Holo</li>
+					<li>019/217 | Team Rocket's Spidops | Energy Reverse Holo</li>
+					<li>020/217 | Charmander | Poké Ball Reverse Holo</li>
+					<li>020/217 | Charmander | Standard</li>
+					<li>020/217 | Charmander | Energy Reverse Holo</li>
+					<li>021/217 | Charmeleon | Poké Ball Reverse Holo</li>
+					<li>021/217 | Charmeleon | Standard</li>
+					<li>021/217 | Charmeleon | Energy Reverse Holo</li>
+					<li>022/217 | Mega Charizard Y ex | Holo</li>
+					<li>023/217 | Ethan's Slugma | Standard</li>
+					<li>023/217 | Ethan's Slugma | Energy Reverse Holo</li>
+					<li>023/217 | Ethan's Slugma | Poké Ball Reverse Holo</li>
+					<li>024/217 | Ethan's Magcargo | Holo</li>
+					<li>024/217 | Ethan's Magcargo | Energy Reverse Holo</li>
+					<li>024/217 | Ethan's Magcargo | Poké Ball Reverse Holo</li>
+					<li>025/217 | Entei | Holo</li>
+					<li>025/217 | Entei | Poké Ball Reverse Holo</li>
+					<li>025/217 | Entei | Energy Reverse Holo</li>
+					<li>026/217 | Ethan's Ho-Oh ex | Holo</li>
+					<li>027/217 | Numel | Poké Ball Reverse Holo</li>
+					<li>027/217 | Numel | Standard</li>
+					<li>027/217 | Numel | Energy Reverse Holo</li>
+					<li>028/217 | Camerupt | Poké Ball Reverse Holo</li>
+					<li>028/217 | Camerupt | Standard</li>
+					<li>028/217 | Camerupt | Energy Reverse Holo</li>
+					<li>029/217 | Tepig | Poké Ball Reverse Holo</li>
+					<li>029/217 | Tepig | Standard</li>
+					<li>029/217 | Tepig | Energy Reverse Holo</li>
+					<li>030/217 | Pignite | Poké Ball Reverse Holo</li>
+					<li>030/217 | Pignite | Standard</li>
+					<li>030/217 | Pignite | Energy Reverse Holo</li>
+					<li>031/217 | Mega Emboar ex | Holo</li>
+					<li>032/217 | N's Darumaka | Standard</li>
+					<li>032/217 | N's Darumaka | Energy Reverse Holo</li>
+					<li>032/217 | N's Darumaka | Poké Ball Reverse Holo</li>
+					<li>033/217 | N's Darmanitan | Standard</li>
+					<li>033/217 | N's Darmanitan | Energy Reverse Holo</li>
+					<li>033/217 | N's Darmanitan | Poké Ball Reverse Holo</li>
+					<li>034/217 | Salandit | Poké Ball Reverse Holo</li>
+					<li>034/217 | Salandit | Standard</li>
+					<li>034/217 | Salandit | Energy Reverse Holo</li>
+					<li>035/217 | Salazzle | Poké Ball Reverse Holo</li>
+					<li>035/217 | Salazzle | Standard</li>
+					<li>035/217 | Salazzle | Energy Reverse Holo</li>
+					<li>036/217 | Scorbunny | Poké Ball Reverse Holo</li>
+					<li>036/217 | Scorbunny | Standard</li>
+					<li>036/217 | Scorbunny | Energy Reverse Holo</li>
+					<li>037/217 | Raboot | Poké Ball Reverse Holo</li>
+					<li>037/217 | Raboot | Standard</li>
+					<li>037/217 | Raboot | Energy Reverse Holo</li>
+					<li>038/217 | Cinderace ex | Holo</li>
+					<li>039/217 | Psyduck | Poké Ball Reverse Holo</li>
+					<li>039/217 | Psyduck | Standard</li>
+					<li>039/217 | Psyduck | Energy Reverse Holo</li>
+					<li>040/217 | Golduck | Poké Ball Reverse Holo</li>
+					<li>040/217 | Golduck | Standard</li>
+					<li>040/217 | Golduck | Energy Reverse Holo</li>
+					<li>041/217 | Totodile | Poké Ball Reverse Holo</li>
+					<li>041/217 | Totodile | Standard</li>
+					<li>041/217 | Totodile | Energy Reverse Holo</li>
+					<li>042/217 | Croconaw | Poké Ball Reverse Holo</li>
+					<li>042/217 | Croconaw | Standard</li>
+					<li>042/217 | Croconaw | Energy Reverse Holo</li>
+					<li>043/217 | Mega Feraligatr ex | Holo</li>
+					<li>044/217 | Sneasel | Poké Ball Reverse Holo</li>
+					<li>044/217 | Sneasel | Standard</li>
+					<li>044/217 | Sneasel | Energy Reverse Holo</li>
+					<li>045/217 | Weavile | Poké Ball Reverse Holo</li>
+					<li>045/217 | Weavile | Standard</li>
+					<li>045/217 | Weavile | Energy Reverse Holo</li>
+					<li>046/217 | Snorunt | Poké Ball Reverse Holo</li>
+					<li>046/217 | Snorunt | Standard</li>
+					<li>046/217 | Snorunt | Energy Reverse Holo</li>
+					<li>047/217 | Mega Froslass ex | Holo</li>
+					<li>048/217 | Regice ex | Holo</li>
+					<li>049/217 | N's Vanillite | Standard</li>
+					<li>049/217 | N's Vanillite | Energy Reverse Holo</li>
+					<li>049/217 | N's Vanillite | Poké Ball Reverse Holo</li>
+					<li>050/217 | N's Vanillish | Standard</li>
+					<li>050/217 | N's Vanillish | Energy Reverse Holo</li>
+					<li>050/217 | N's Vanillish | Poké Ball Reverse Holo</li>
+					<li>051/217 | N's Vanilluxe | Standard</li>
+					<li>051/217 | N's Vanilluxe | Energy Reverse Holo</li>
+					<li>051/217 | N's Vanilluxe | Poké Ball Reverse Holo</li>
+					<li>052/217 | Snom | Poké Ball Reverse Holo</li>
+					<li>052/217 | Snom | Standard</li>
+					<li>052/217 | Snom | Energy Reverse Holo</li>
+					<li>053/217 | Frosmoth | Poké Ball Reverse Holo</li>
+					<li>053/217 | Frosmoth | Standard</li>
+					<li>053/217 | Frosmoth | Energy Reverse Holo</li>
+					<li>054/217 | Glastrier | Poké Ball Reverse Holo</li>
+					<li>054/217 | Glastrier | Standard</li>
+					<li>054/217 | Glastrier | Energy Reverse Holo</li>
+					<li>055/217 | Pikachu | Poké Ball Reverse Holo</li>
+					<li>055/217 | Pikachu | Standard</li>
+					<li>055/217 | Pikachu | Energy Reverse Holo</li>
+					<li>056/217 | Raichu | Poké Ball Reverse Holo</li>
+					<li>056/217 | Raichu | Standard</li>
+					<li>056/217 | Raichu | Energy Reverse Holo</li>
+					<li>057/217 | Pikachu ex | Holo</li>
+					<li>058/217 | Voltorb ex | Holo</li>
+					<li>059/217 | Tynamo | Poké Ball Reverse Holo</li>
+					<li>059/217 | Tynamo | Standard</li>
+					<li>059/217 | Tynamo | Energy Reverse Holo</li>
+					<li>060/217 | Eelektrik | Poké Ball Reverse Holo</li>
+					<li>060/217 | Eelektrik | Standard</li>
+					<li>060/217 | Eelektrik | Energy Reverse Holo</li>
+					<li>061/217 | Mega Eelektross ex | Holo</li>
+					<li>062/217 | Stunfisk | Poké Ball Reverse Holo</li>
+					<li>062/217 | Stunfisk | Standard</li>
+					<li>062/217 | Stunfisk | Energy Reverse Holo</li>
+					<li>063/217 | Helioptile | Poké Ball Reverse Holo</li>
+					<li>063/217 | Helioptile | Standard</li>
+					<li>063/217 | Helioptile | Energy Reverse Holo</li>
+					<li>064/217 | Heliolisk | Poké Ball Reverse Holo</li>
+					<li>064/217 | Heliolisk | Standard</li>
+					<li>064/217 | Heliolisk | Energy Reverse Holo</li>
+					<li>065/217 | Charjabug | Poké Ball Reverse Holo</li>
+					<li>065/217 | Charjabug | Standard</li>
+					<li>065/217 | Charjabug | Energy Reverse Holo</li>
+					<li>066/217 | Vikavolt | Poké Ball Reverse Holo</li>
+					<li>066/217 | Vikavolt | Standard</li>
+					<li>066/217 | Vikavolt | Energy Reverse Holo</li>
+					<li>067/217 | Tapu Koko | Holo</li>
+					<li>067/217 | Tapu Koko | Poké Ball Reverse Holo</li>
+					<li>067/217 | Tapu Koko | Energy Reverse Holo</li>
+					<li>068/217 | Hop's Pincurchin ex | Holo</li>
+					<li>069/217 | Iono's Tadbulb | Standard</li>
+					<li>069/217 | Iono's Tadbulb | Energy Reverse Holo</li>
+					<li>069/217 | Iono's Tadbulb | Poké Ball Reverse Holo</li>
+					<li>070/217 | Iono's Bellibolt ex | Holo</li>
+					<li>071/217 | Iono's Wattrel | Standard</li>
+					<li>071/217 | Iono's Wattrel | Energy Reverse Holo</li>
+					<li>071/217 | Iono's Wattrel | Poké Ball Reverse Holo</li>
+					<li>072/217 | Iono's Kilowattrel | Holo</li>
+					<li>072/217 | Iono's Kilowattrel | Energy Reverse Holo</li>
+					<li>072/217 | Iono's Kilowattrel | Poké Ball Reverse Holo</li>
+					<li>073/217 | Miraidon ex | Holo</li>
+					<li>074/217 | Clefairy | Poké Ball Reverse Holo</li>
+					<li>074/217 | Clefairy | Standard</li>
+					<li>074/217 | Clefairy | Energy Reverse Holo</li>
+					<li>075/217 | Clefable | Poké Ball Reverse Holo</li>
+					<li>075/217 | Clefable | Standard</li>
+					<li>075/217 | Clefable | Energy Reverse Holo</li>
+					<li>076/217 | Lillie's Clefairy ex | Holo</li>
+					<li>077/217 | Team Rocket's Exeggcute | Standard</li>
+					<li>077/217 | Team Rocket's Exeggcute | Team Rocket Reverse Holo</li>
+					<li>077/217 | Team Rocket's Exeggcute | Energy Reverse Holo</li>
+					<li>078/217 | Team Rocket's Exeggutor | Holo</li>
+					<li>078/217 | Team Rocket's Exeggutor | Team Rocket Reverse Holo</li>
+					<li>078/217 | Team Rocket's Exeggutor | Energy Reverse Holo</li>
+					<li>079/217 | Team Rocket's Mewtwo ex | Holo</li>
+					<li>080/217 | Togepi | Poké Ball Reverse Holo</li>
+					<li>080/217 | Togepi | Standard</li>
+					<li>080/217 | Togepi | Energy Reverse Holo</li>
+					<li>081/217 | Togetic | Poké Ball Reverse Holo</li>
+					<li>081/217 | Togetic | Standard</li>
+					<li>081/217 | Togetic | Energy Reverse Holo</li>
+					<li>082/217 | Togekiss | Holo</li>
+					<li>082/217 | Togekiss | Poké Ball Reverse Holo</li>
+					<li>082/217 | Togekiss | Energy Reverse Holo</li>
+					<li>083/217 | Marill | Poké Ball Reverse Holo</li>
+					<li>083/217 | Marill | Standard</li>
+					<li>083/217 | Marill | Energy Reverse Holo</li>
+					<li>084/217 | Azumarill ex | Holo</li>
+					<li>085/217 | Misdreavus | Poké Ball Reverse Holo</li>
+					<li>085/217 | Misdreavus | Standard</li>
+					<li>085/217 | Misdreavus | Energy Reverse Holo</li>
+					<li>086/217 | Mismagius | Poké Ball Reverse Holo</li>
+					<li>086/217 | Mismagius | Holo</li>
+					<li>086/217 | Mismagius | Energy Reverse Holo</li>
+					<li>087/217 | Ralts | Poké Ball Reverse Holo</li>
+					<li>087/217 | Ralts | Standard</li>
+					<li>087/217 | Ralts | Energy Reverse Holo</li>
+					<li>088/217 | Kirlia | Poké Ball Reverse Holo</li>
+					<li>088/217 | Kirlia | Standard</li>
+					<li>088/217 | Kirlia | Energy Reverse Holo</li>
+					<li>089/217 | Mega Gardevoir ex | Holo</li>
+					<li>090/217 | Shuppet | Poké Ball Reverse Holo</li>
+					<li>090/217 | Shuppet | Standard</li>
+					<li>090/217 | Shuppet | Energy Reverse Holo</li>
+					<li>091/217 | Banette | Poké Ball Reverse Holo</li>
+					<li>091/217 | Banette | Standard</li>
+					<li>091/217 | Banette | Energy Reverse Holo</li>
+					<li>092/217 | Rotom | Poké Ball Reverse Holo</li>
+					<li>092/217 | Rotom | Standard</li>
+					<li>092/217 | Rotom | Energy Reverse Holo</li>
+					<li>093/217 | Swirlix | Poké Ball Reverse Holo</li>
+					<li>093/217 | Swirlix | Standard</li>
+					<li>093/217 | Swirlix | Energy Reverse Holo</li>
+					<li>094/217 | Slurpuff | Poké Ball Reverse Holo</li>
+					<li>094/217 | Slurpuff | Standard</li>
+					<li>094/217 | Slurpuff | Energy Reverse Holo</li>
+					<li>095/217 | Hop's Phantump | Standard</li>
+					<li>095/217 | Hop's Phantump | Energy Reverse Holo</li>
+					<li>095/217 | Hop's Phantump | Poké Ball Reverse Holo</li>
+					<li>096/217 | Hop's Trevenant | Holo</li>
+					<li>096/217 | Hop's Trevenant | Energy Reverse Holo</li>
+					<li>096/217 | Hop's Trevenant | Poké Ball Reverse Holo</li>
+					<li>097/217 | Team Rocket's Mimikyu | Standard</li>
+					<li>097/217 | Team Rocket's Mimikyu | Team Rocket Reverse Holo</li>
+					<li>097/217 | Team Rocket's Mimikyu | Energy Reverse Holo</li>
+					<li>098/217 | Spectrier | Poké Ball Reverse Holo</li>
+					<li>098/217 | Spectrier | Holo</li>
+					<li>098/217 | Spectrier | Energy Reverse Holo</li>
+					<li>099/217 | Munkidori | Poké Ball Reverse Holo</li>
+					<li>099/217 | Munkidori | Holo</li>
+					<li>099/217 | Munkidori | Energy Reverse Holo</li>
+					<li>100/217 | Team Rocket's Diglett | Standard</li>
+					<li>100/217 | Team Rocket's Diglett | Team Rocket Reverse Holo</li>
+					<li>100/217 | Team Rocket's Diglett | Energy Reverse Holo</li>
+					<li>101/217 | Team Rocket's Dugtrio | Standard</li>
+					<li>101/217 | Team Rocket's Dugtrio | Team Rocket Reverse Holo</li>
+					<li>101/217 | Team Rocket's Dugtrio | Energy Reverse Holo</li>
+					<li>102/217 | Hitmontop | Poké Ball Reverse Holo</li>
+					<li>102/217 | Hitmontop | Standard</li>
+					<li>102/217 | Hitmontop | Energy Reverse Holo</li>
+					<li>103/217 | Meditite | Poké Ball Reverse Holo</li>
+					<li>103/217 | Meditite | Standard</li>
+					<li>103/217 | Meditite | Energy Reverse Holo</li>
+					<li>104/217 | Medicham | Poké Ball Reverse Holo</li>
+					<li>104/217 | Medicham | Standard</li>
+					<li>104/217 | Medicham | Energy Reverse Holo</li>
+					<li>105/217 | Lunatone | Poké Ball Reverse Holo</li>
+					<li>105/217 | Lunatone | Holo</li>
+					<li>105/217 | Lunatone | Energy Reverse Holo</li>
+					<li>106/217 | Solrock | Poké Ball Reverse Holo</li>
+					<li>106/217 | Solrock | Standard</li>
+					<li>106/217 | Solrock | Energy Reverse Holo</li>
+					<li>107/217 | Regirock ex | Holo</li>
+					<li>108/217 | Groudon | Poké Ball Reverse Holo</li>
+					<li>108/217 | Groudon | Holo</li>
+					<li>108/217 | Groudon | Energy Reverse Holo</li>
+					<li>109/217 | Cynthia's Gible | Standard</li>
+					<li>109/217 | Cynthia's Gible | Energy Reverse Holo</li>
+					<li>109/217 | Cynthia's Gible | Poké Ball Reverse Holo</li>
+					<li>110/217 | Cynthia's Gabite | Standard</li>
+					<li>110/217 | Cynthia's Gabite | Energy Reverse Holo</li>
+					<li>110/217 | Cynthia's Gabite | Poké Ball Reverse Holo</li>
+					<li>111/217 | Cynthia's Garchomp ex | Holo</li>
+					<li>112/217 | Riolu | Poké Ball Reverse Holo</li>
+					<li>112/217 | Riolu | Standard</li>
+					<li>112/217 | Riolu | Energy Reverse Holo</li>
+					<li>113/217 | Mega Lucario ex | Holo</li>
+					<li>114/217 | Stunfisk ex | Holo</li>
+					<li>115/217 | Pancham | Poké Ball Reverse Holo</li>
+					<li>115/217 | Pancham | Standard</li>
+					<li>115/217 | Pancham | Energy Reverse Holo</li>
+					<li>116/217 | Mega Hawlucha ex | Holo</li>
+					<li>117/217 | Carbink | Poké Ball Reverse Holo</li>
+					<li>117/217 | Carbink | Standard</li>
+					<li>117/217 | Carbink | Energy Reverse Holo</li>
+					<li>118/217 | Rolycoly | Poké Ball Reverse Holo</li>
+					<li>118/217 | Rolycoly | Standard</li>
+					<li>118/217 | Rolycoly | Energy Reverse Holo</li>
+					<li>119/217 | Carkol | Poké Ball Reverse Holo</li>
+					<li>119/217 | Carkol | Standard</li>
+					<li>119/217 | Carkol | Energy Reverse Holo</li>
+					<li>120/217 | Coalossal | Poké Ball Reverse Holo</li>
+					<li>120/217 | Coalossal | Holo</li>
+					<li>120/217 | Coalossal | Energy Reverse Holo</li>
+					<li>121/217 | Koraidon ex | Holo</li>
+					<li>122/217 | Okidogi | Poké Ball Reverse Holo</li>
+					<li>122/217 | Okidogi | Holo</li>
+					<li>122/217 | Okidogi | Energy Reverse Holo</li>
+					<li>123/217 | Gastly | Poké Ball Reverse Holo</li>
+					<li>123/217 | Gastly | Standard</li>
+					<li>123/217 | Gastly | Energy Reverse Holo</li>
+					<li>124/217 | Haunter | Poké Ball Reverse Holo</li>
+					<li>124/217 | Haunter | Standard</li>
+					<li>124/217 | Haunter | Energy Reverse Holo</li>
+					<li>125/217 | Mega Gengar ex | Holo</li>
+					<li>126/217 | Team Rocket's Murkrow | Standard</li>
+					<li>126/217 | Team Rocket's Murkrow | Team Rocket Reverse Holo</li>
+					<li>126/217 | Team Rocket's Murkrow | Energy Reverse Holo</li>
+					<li>127/217 | Team Rocket's Honchkrow | Holo</li>
+					<li>127/217 | Team Rocket's Honchkrow | Team Rocket Reverse Holo</li>
+					<li>127/217 | Team Rocket's Honchkrow | Energy Reverse Holo</li>
+					<li>128/217 | Poochyena | Poké Ball Reverse Holo</li>
+					<li>128/217 | Poochyena | Standard</li>
+					<li>128/217 | Poochyena | Energy Reverse Holo</li>
+					<li>129/217 | Mightyena | Poké Ball Reverse Holo</li>
+					<li>129/217 | Mightyena | Standard</li>
+					<li>129/217 | Mightyena | Energy Reverse Holo</li>
+					<li>130/217 | Galarian Zigzagoon | Poké Ball Reverse Holo</li>
+					<li>130/217 | Galarian Zigzagoon | Standard</li>
+					<li>130/217 | Galarian Zigzagoon | Energy Reverse Holo</li>
+					<li>131/217 | Galarian Linoone | Poké Ball Reverse Holo</li>
+					<li>131/217 | Galarian Linoone | Standard</li>
+					<li>131/217 | Galarian Linoone | Energy Reverse Holo</li>
+					<li>132/217 | Galarian Obstagoon | Poké Ball Reverse Holo</li>
+					<li>132/217 | Galarian Obstagoon | Standard</li>
+					<li>132/217 | Galarian Obstagoon | Energy Reverse Holo</li>
+					<li>133/217 | Cynthia's Spiritomb | Standard</li>
+					<li>133/217 | Cynthia's Spiritomb | Energy Reverse Holo</li>
+					<li>133/217 | Cynthia's Spiritomb | Poké Ball Reverse Holo</li>
+					<li>134/217 | Scraggy | Poké Ball Reverse Holo</li>
+					<li>134/217 | Scraggy | Standard</li>
+					<li>134/217 | Scraggy | Energy Reverse Holo</li>
+					<li>135/217 | Mega Scrafty ex | Holo</li>
+					<li>136/217 | N's Zorua | Standard</li>
+					<li>136/217 | N's Zorua | Energy Reverse Holo</li>
+					<li>136/217 | N's Zorua | Poké Ball Reverse Holo</li>
+					<li>137/217 | N's Zoroark ex | Holo</li>
+					<li>138/217 | Vullaby | Poké Ball Reverse Holo</li>
+					<li>138/217 | Vullaby | Standard</li>
+					<li>138/217 | Vullaby | Energy Reverse Holo</li>
+					<li>139/217 | Mandibuzz ex | Holo</li>
+					<li>140/217 | Pangoro | Poké Ball Reverse Holo</li>
+					<li>140/217 | Pangoro | Standard</li>
+					<li>140/217 | Pangoro | Energy Reverse Holo</li>
+					<li>141/217 | Hoopa | Holo</li>
+					<li>141/217 | Hoopa | Energy Reverse Holo</li>
+					<li>141/217 | Hoopa | Poké Ball Reverse Holo</li>
+					<li>142/217 | Fezandipiti ex | Holo</li>
+					<li>143/217 | Pecharunt | Holo</li>
+					<li>143/217 | Pecharunt | Energy Reverse Holo</li>
+					<li>143/217 | Pecharunt | Poké Ball Reverse Holo</li>
+					<li>144/217 | Mawile | Poké Ball Reverse Holo</li>
+					<li>144/217 | Mawile | Standard</li>
+					<li>144/217 | Mawile | Energy Reverse Holo</li>
+					<li>145/217 | Registeel ex | Holo</li>
+					<li>146/217 | Pawniard | Poké Ball Reverse Holo</li>
+					<li>146/217 | Pawniard | Standard</li>
+					<li>146/217 | Pawniard | Energy Reverse Holo</li>
+					<li>147/217 | Bisharp | Poké Ball Reverse Holo</li>
+					<li>147/217 | Bisharp | Standard</li>
+					<li>147/217 | Bisharp | Energy Reverse Holo</li>
+					<li>148/217 | Kingambit | Holo</li>
+					<li>148/217 | Kingambit | Poké Ball Reverse Holo</li>
+					<li>148/217 | Kingambit | Energy Reverse Holo</li>
+					<li>149/217 | Togedemaru ex | Holo</li>
+					<li>150/217 | Dratini | Poké Ball Reverse Holo</li>
+					<li>150/217 | Dratini | Standard</li>
+					<li>150/217 | Dratini | Energy Reverse Holo</li>
+					<li>151/217 | Dragonair | Poké Ball Reverse Holo</li>
+					<li>151/217 | Dragonair | Standard</li>
+					<li>151/217 | Dragonair | Energy Reverse Holo</li>
+					<li>152/217 | Mega Dragonite ex | Holo</li>
+					<li>153/217 | Rayquaza | Poké Ball Reverse Holo</li>
+					<li>153/217 | Rayquaza | Holo</li>
+					<li>153/217 | Rayquaza | Energy Reverse Holo</li>
+					<li>154/217 | N's Reshiram | Holo</li>
+					<li>154/217 | N's Reshiram | Energy Reverse Holo</li>
+					<li>154/217 | N's Reshiram | Poké Ball Reverse Holo</li>
+					<li>155/217 | N's Zekrom | Holo</li>
+					<li>155/217 | N's Zekrom | Energy Reverse Holo</li>
+					<li>155/217 | N's Zekrom | Poké Ball Reverse Holo</li>
+					<li>156/217 | Noibat | Poké Ball Reverse Holo</li>
+					<li>156/217 | Noibat | Standard</li>
+					<li>156/217 | Noibat | Energy Reverse Holo</li>
+					<li>157/217 | Noivern | Poké Ball Reverse Holo</li>
+					<li>157/217 | Noivern | Standard</li>
+					<li>157/217 | Noivern | Energy Reverse Holo</li>
+					<li>158/217 | Dreepy | Poké Ball Reverse Holo</li>
+					<li>158/217 | Dreepy | Standard</li>
+					<li>158/217 | Dreepy | Energy Reverse Holo</li>
+					<li>159/217 | Drakloak | Poké Ball Reverse Holo</li>
+					<li>159/217 | Drakloak | Standard</li>
+					<li>159/217 | Drakloak | Energy Reverse Holo</li>
+					<li>160/217 | Dragapult ex | Holo</li>
+					<li>161/217 | Team Rocket's Meowth | Standard</li>
+					<li>161/217 | Team Rocket's Meowth | Team Rocket Reverse Holo</li>
+					<li>161/217 | Team Rocket's Meowth | Energy Reverse Holo</li>
+					<li>162/217 | Team Rocket's Kangaskhan ex | Holo</li>
+					<li>163/217 | Larry's Dunsparce | Standard</li>
+					<li>163/217 | Larry's Dunsparce | Energy Reverse Holo</li>
+					<li>163/217 | Larry's Dunsparce | Poké Ball Reverse Holo</li>
+					<li>164/217 | Larry's Dudunsparce ex | Holo</li>
+					<li>165/217 | Skitty | Poké Ball Reverse Holo</li>
+					<li>165/217 | Skitty | Standard</li>
+					<li>165/217 | Skitty | Energy Reverse Holo</li>
+					<li>166/217 | Delcatty | Poké Ball Reverse Holo</li>
+					<li>166/217 | Delcatty | Standard</li>
+					<li>166/217 | Delcatty | Energy Reverse Holo</li>
+					<li>167/217 | Zangoose ex | Holo</li>
+					<li>168/217 | Larry's Starly | Standard</li>
+					<li>168/217 | Larry's Starly | Energy Reverse Holo</li>
+					<li>168/217 | Larry's Starly | Poké Ball Reverse Holo</li>
+					<li>169/217 | Larry's Staravia | Standard</li>
+					<li>169/217 | Larry's Staravia | Energy Reverse Holo</li>
+					<li>169/217 | Larry's Staravia | Poké Ball Reverse Holo</li>
+					<li>170/217 | Larry's Staraptor | Holo</li>
+					<li>170/217 | Larry's Staraptor | Energy Reverse Holo</li>
+					<li>170/217 | Larry's Staraptor | Poké Ball Reverse Holo</li>
+					<li>171/217 | Fan Rotom | Poké Ball Reverse Holo</li>
+					<li>171/217 | Fan Rotom | Standard</li>
+					<li>171/217 | Fan Rotom | Energy Reverse Holo</li>
+					<li>172/217 | Mega Audino ex | Holo</li>
+					<li>173/217 | Larry's Rufflet | Standard</li>
+					<li>173/217 | Larry's Rufflet | Energy Reverse Holo</li>
+					<li>173/217 | Larry's Rufflet | Poké Ball Reverse Holo</li>
+					<li>174/217 | Larry's Braviary | Standard</li>
+					<li>174/217 | Larry's Braviary | Energy Reverse Holo</li>
+					<li>174/217 | Larry's Braviary | Poké Ball Reverse Holo</li>
+					<li>175/217 | Larry's Komala | Standard</li>
+					<li>175/217 | Larry's Komala | Energy Reverse Holo</li>
+					<li>175/217 | Larry's Komala | Poké Ball Reverse Holo</li>
+					<li>176/217 | Drampa | Poké Ball Reverse Holo</li>
+					<li>176/217 | Drampa | Standard</li>
+					<li>176/217 | Drampa | Energy Reverse Holo</li>
+					<li>177/217 | Hop's Cramorant | Standard</li>
+					<li>177/217 | Hop's Cramorant | Energy Reverse Holo</li>
+					<li>177/217 | Hop's Cramorant | Poké Ball Reverse Holo</li>
+					<li>178/217 | Terapagos | Holo</li>
+					<li>178/217 | Terapagos | Poké Ball Reverse Holo</li>
+					<li>178/217 | Terapagos | Energy Reverse Holo</li>
+					<li>179/217 | Terapagos ex | Holo</li>
+					<li>180/217 | Acerola's Mischief | Standard</li>
+					<li>180/217 | Acerola's Mischief | Reverse Holo</li>
+					<li>181/217 | Air Balloon | Standard</li>
+					<li>181/217 | Air Balloon | Reverse Holo</li>
+					<li>182/217 | Anthea & Concordia | Standard</li>
+					<li>182/217 | Anthea & Concordia | Reverse Holo</li>
+					<li>183/217 | Boss's Orders (Corbeau) | Standard</li>
+					<li>183/217 | Boss's Orders (Corbeau) | Reverse Holo</li>
+					<li>184/217 | Buddy-Buddy Poffin | Standard</li>
+					<li>184/217 | Buddy-Buddy Poffin | Reverse Holo</li>
+					<li>185/217 | Canari | Standard</li>
+					<li>185/217 | Canari | Reverse Holo</li>
+					<li>186/217 | Counter Gain | Standard</li>
+					<li>186/217 | Counter Gain | Reverse Holo</li>
+					<li>187/217 | Fighting Gong | Standard</li>
+					<li>187/217 | Fighting Gong | Reverse Holo</li>
+					<li>188/217 | Forest of Vitality | Standard</li>
+					<li>188/217 | Forest of Vitality | Reverse Holo</li>
+					<li>189/217 | Glass Trumpet | Standard</li>
+					<li>189/217 | Glass Trumpet | Reverse Holo</li>
+					<li>190/217 | Iris's Fighting Spirit | Standard</li>
+					<li>190/217 | Iris's Fighting Spirit | Reverse Holo</li>
+					<li>191/217 | Light Ball | Standard</li>
+					<li>191/217 | Light Ball | Reverse Holo</li>
+					<li>192/217 | Lillie's Determination | Standard</li>
+					<li>192/217 | Lillie's Determination | Reverse Holo</li>
+					<li>193/217 | Mega Signal | Standard</li>
+					<li>193/217 | Mega Signal | Reverse Holo</li>
+					<li>194/217 | Mystery Garden | Standard</li>
+					<li>194/217 | Mystery Garden | Reverse Holo</li>
+					<li>195/217 | N's PP Up | Standard</li>
+					<li>195/217 | N's PP Up | Reverse Holo</li>
+					<li>196/217 | Night Stretcher | Standard</li>
+					<li>196/217 | Night Stretcher | Reverse Holo</li>
+					<li>197/217 | Nighttime Mine | Standard</li>
+					<li>197/217 | Nighttime Mine | Reverse Holo</li>
+					<li>198/217 | Poké Pad | Standard</li>
+					<li>198/217 | Poké Pad | Reverse Holo</li>
+					<li>199/217 | Premium Power Pro | Standard</li>
+					<li>199/217 | Premium Power Pro | Reverse Holo</li>
+					<li>200/217 | Surfer | Standard</li>
+					<li>200/217 | Surfer | Reverse Holo</li>
+					<li>201/217 | Team Rocket's Archer | Standard</li>
+					<li>201/217 | Team Rocket's Archer | Reverse Holo</li>
+					<li>202/217 | Team Rocket's Ariana | Standard</li>
+					<li>202/217 | Team Rocket's Ariana | Reverse Holo</li>
+					<li>203/217 | Team Rocket's Factory | Standard</li>
+					<li>203/217 | Team Rocket's Factory | Reverse Holo</li>
+					<li>204/217 | Team Rocket's Giovanni | Standard</li>
+					<li>204/217 | Team Rocket's Giovanni | Reverse Holo</li>
+					<li>205/217 | Team Rocket's Great Ball | Standard</li>
+					<li>205/217 | Team Rocket's Great Ball | Reverse Holo</li>
+					<li>206/217 | Team Rocket's Hypnotizer | Standard</li>
+					<li>206/217 | Team Rocket's Hypnotizer | Reverse Holo</li>
+					<li>207/217 | Team Rocket's Petrel | Standard</li>
+					<li>207/217 | Team Rocket's Petrel | Reverse Holo</li>
+					<li>208/217 | Team Rocket's Proton | Standard</li>
+					<li>208/217 | Team Rocket's Proton | Reverse Holo</li>
+					<li>209/217 | Team Rocket's Transceiver | Standard</li>
+					<li>209/217 | Team Rocket's Transceiver | Reverse Holo</li>
+					<li>210/217 | Team Rocket's Watchtower | Standard</li>
+					<li>210/217 | Team Rocket's Watchtower | Reverse Holo</li>
+					<li>211/217 | Thick Scale | Standard</li>
+					<li>211/217 | Thick Scale | Reverse Holo</li>
+					<li>212/217 | Tool Scrapper | Standard</li>
+					<li>212/217 | Tool Scrapper | Reverse Holo</li>
+					<li>213/217 | Ultra Ball | Standard</li>
+					<li>213/217 | Ultra Ball | Reverse Holo</li>
+					<li>214/217 | Urbain | Standard</li>
+					<li>214/217 | Urbain | Reverse Holo</li>
+					<li>215/217 | Waitress | Standard</li>
+					<li>215/217 | Waitress | Reverse Holo</li>
+					<li>216/217 | Prism Energy | Standard</li>
+					<li>216/217 | Prism Energy | Reverse Holo</li>
+					<li>217/217 | Team Rocket's Energy | Standard</li>
+					<li>217/217 | Team Rocket's Energy | Reverse Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="secret-cards">
+				<h2>Secret rares</h2>
+				<p>Cards numbered past the end of the set, like illustration rares and ultra rares.</p>
+
+				<ul class="card-grid">
+					<li>265/217 | Mega Froslass ex | Holo</li>
+					<li>266/217 | Mega Eelektross ex | Holo</li>
+					<li>267/217 | Mega Diancie ex | Holo</li>
+					<li>268/217 | Mega Hawlucha ex | Holo</li>
+					<li>269/217 | Mega Gengar ex | Holo</li>
+					<li>270/217 | Mega Scrafty ex | Holo</li>
+					<li>271/217 | Mega Dragonite ex | Holo</li>
+					<li>218/217 | Erika's Tangela | Holo</li>
+					<li>219/217 | Beautifly | Holo</li>
+					<li>220/217 | Dustox | Holo</li>
+					<li>221/217 | Budew | Holo</li>
+					<li>222/217 | Ethan's Magcargo | Holo</li>
+					<li>223/217 | Numel | Holo</li>
+					<li>224/217 | Salazzle | Holo</li>
+					<li>225/217 | Scorbunny | Holo</li>
+					<li>226/217 | Psyduck | Holo</li>
+					<li>227/217 | Snorunt | Holo</li>
+					<li>228/217 | Weavile | Holo</li>
+					<li>229/217 | Heliolisk | Holo</li>
+					<li>230/217 | Vikavolt | Holo</li>
+					<li>231/217 | Iono's Wattrel | Holo</li>
+					<li>232/217 | Marill | Holo</li>
+					<li>233/217 | Misdreavus | Holo</li>
+					<li>234/217 | Banette | Holo</li>
+					<li>235/217 | Togekiss | Holo</li>
+					<li>236/217 | Slurpuff | Holo</li>
+					<li>237/217 | Hop's Trevenant | Holo</li>
+					<li>238/217 | Team Rocket's Mimikyu | Holo</li>
+					<li>239/217 | Team Rocket's Dugtrio | Holo</li>
+					<li>240/217 | Hitmontop | Holo</li>
+					<li>241/217 | Medicham | Holo</li>
+					<li>242/217 | Carbink | Holo</li>
+					<li>243/217 | Mightyena | Holo</li>
+					<li>244/217 | Cynthia's Spiritomb | Holo</li>
+					<li>245/217 | Galarian Obstagoon | Holo</li>
+					<li>246/217 | Mawile | Holo</li>
+					<li>247/217 | Dreepy | Holo</li>
+					<li>248/217 | Drakloak | Holo</li>
+					<li>249/217 | Larry's Staraptor | Holo</li>
+					<li>250/217 | Fan Rotom | Holo</li>
+					<li>251/217 | Sprigatito ex | Holo</li>
+					<li>252/217 | Stunfisk ex | Holo</li>
+					<li>253/217 | Mega Audino ex | Holo</li>
+					<li>254/217 | Anthea & Concordia | Holo</li>
+					<li>255/217 | Black Belt's Training | Holo</li>
+					<li>256/217 | Boss's Orders (Corbeau) | Holo</li>
+					<li>257/217 | Canari | Holo</li>
+					<li>258/217 | Cheren | Holo</li>
+					<li>259/217 | Counter Gain | Holo</li>
+					<li>260/217 | Glass Trumpet | Holo</li>
+					<li>261/217 | Jamming Tower | Holo</li>
+					<li>262/217 | N's PP Up | Holo</li>
+					<li>263/217 | Team Rocket's Transceiver | Holo</li>
+					<li>264/217 | Ultra Ball | Holo</li>
+					<li>272/217 | Mega Meganium ex | Holo</li>
+					<li>273/217 | Mega Emboar ex | Holo</li>
+					<li>274/217 | Mega Feraligatr ex | Holo</li>
+					<li>275/217 | Mega Froslass ex | Holo</li>
+					<li>276/217 | Pikachu ex | Holo</li>
+					<li>277/217 | Pikachu ex | Holo</li>
+					<li>278/217 | Mega Eelektross ex | Holo</li>
+					<li>279/217 | Iono's Bellibolt ex | Holo</li>
+					<li>280/217 | Lillie's Clefairy ex | Holo</li>
+					<li>281/217 | Team Rocket's Mewtwo ex | Holo</li>
+					<li>282/217 | Mega Diancie ex | Holo</li>
+					<li>283/217 | Mega Hawlucha ex | Holo</li>
+					<li>284/217 | Mega Gengar ex | Holo</li>
+					<li>285/217 | Mega Scrafty ex | Holo</li>
+					<li>286/217 | N's Zoroark ex | Holo</li>
+					<li>287/217 | Marnie's Grimmsnarl ex | Holo</li>
+					<li>288/217 | Fezandipiti ex | Holo</li>
+					<li>289/217 | Steven's Metagross ex | Holo</li>
+					<li>290/217 | Mega Dragonite ex | Holo</li>
+					<li>291/217 | Canari | Holo</li>
+					<li>292/217 | Iris's Fighting Spirit | Holo</li>
+					<li>293/217 | Surfer | Holo</li>
+					<li>294/217 | Mega Charizard Y ex | Holo</li>
+					<li>295/217 | Mega Dragonite ex | Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="promos-cards">
+				<h2>Promos</h2>
+				<p>Black Star promo cards from boxes, blisters, and decks.</p>
+
+				<ul class="card-grid">
+					<li>MEP 030 | Mega Charizard Y ex | Mega Charizard Y ex Collection</li>
+					<li>MEP 031 | N's Zekrom | ETB Promo</li>
+					<li>MEP 031 | N's Zekrom | Pokémon Center ETB Promo</li>
+					<li>MEP 032 | Mega Gardevoir ex | Mega Gardevoir Poster Collection</li>
+					<li>MEP 033 | Mega Lucario ex | Mega Lucario Poster Collection</li>
+					<li>MEP 034 | Mega Meganium ex | Mega Meganium ex Box</li>
+					<li>MEP 035 | Mega Emboar ex | Mega Emboar ex Box</li>
+					<li>MEP 036 | Mega Feraligatr ex | Mega Feraligatr ex Box</li>
+					<li>MEP 073 | Mega Gengar ex | Holo</li>
+					<li>MEP 091 | Mega Dragonite ex | Mega Forces Tins</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="variants-cards">
+				<h2>Special variants</h2>
+				<p>Stamped cards, deck versions, holo basic Energy, and other versions sold in products.</p>
+
+				<ul class="card-grid">
+					<li>007/217 | Erika's Tangela | Cosmos Holo</li>
+					<li>008/217 | Chikorita | Cosmos Holo</li>
+					<li>020/217 | Charmander | Cosmos Holo</li>
+					<li>022/217 | Mega Charizard Y ex | Play! Pokémon</li>
+					<li>029/217 | Tepig | Cosmos Holo</li>
+					<li>039/217 | Psyduck | Play! Pokémon (Cosmos Holo)</li>
+					<li>039/217 | Psyduck | Play! Pokémon</li>
+					<li>041/217 | Totodile | Cosmos Holo</li>
+					<li>061/217 | Mega Eelektross ex | Play! Pokémon</li>
+					<li>086/217 | Mismagius | Play! Pokémon</li>
+					<li>097/217 | Team Rocket's Mimikyu | Cosmos Holo</li>
+					<li>123/217 | Gastly | Cosmos Holo</li>
+					<li>150/217 | Dratini | Play! Pokémon</li>
+					<li>151/217 | Dragonair | Play! Pokémon</li>
+					<li>152/217 | Mega Dragonite ex | Play! Pokémon</li>
+					<li>153/217 | Rayquaza | PXP Stamp</li>
+					<li>155/217 | N's Zekrom | Play! Pokémon (Cosmos Holo)</li>
+					<li>155/217 | N's Zekrom | Play! Pokémon</li>
+					<li>175/217 | Larry's Komala | Cosmos Holo</li>
+					<li>183/217 | Boss's Orders (Corbeau) | Play! Pokémon (Cosmos Holo)</li>
+					<li>183/217 | Boss's Orders (Corbeau) | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>183/217 | Boss's Orders (Corbeau) | Play! Pokémon</li>
+					<li>183/217 | Boss's Orders (Corbeau) | Ultra Ball League</li>
+					<li>184/217 | Buddy-Buddy Poffin | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>185/217 | Canari | Play! Pokémon (Cosmos Holo)</li>
+					<li>196/217 | Night Stretcher | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>198/217 | Poké Pad | Master Ball League 2025-26 (Cosmos Holo)</li>
+					<li>198/217 | Poké Pad | Master Ball League 2025-26 Judge (Cosmos Holo)</li>
+					<li>MEE 001 | Basic Grass Energy | Holo</li>
+					<li>MEE 002 | Basic Fire Energy | Holo</li>
+					<li>MEE 003 | Basic Water Energy | Holo</li>
+					<li>MEE 004 | Basic Lightning Energy | Holo</li>
+					<li>MEE 005 | Basic Psychic Energy | Holo</li>
+					<li>MEE 006 | Basic Fighting Energy | Holo</li>
+					<li>MEE 007 | Basic Darkness Energy | Holo</li>
+					<li>MEE 008 | Basic Metal Energy | Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+			<p class="empty-note" hidden>No cards match this filter.</p>
 		</main>
 
 		<footer class="site-footer"></footer>

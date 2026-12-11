@@ -4,14 +4,16 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The Phantasmal Flames card checklist is coming soon to PBTracker.">
+		<meta name="description" content="Master set checklist for Phantasmal Flames in the Mega Evolution series. Track every card you own with PBTracker.">
 		<title>Phantasmal Flames - PBTracker</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<link rel="stylesheet" href="../../css/set.css">
 		<script src="../../js/layout.js" defer></script>
+		<script src="../../js/set.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
@@ -23,14 +25,365 @@
 			</noscript>
 		</header>
 
-		<main id="content" tabindex="-1">
+		<main id="content" tabindex="-1" data-set="me2">
 			<h1>Phantasmal Flames</h1>
 
-			<section class="intro" aria-label="About this page">
-				<p>Phantasmal Flames is a set in the Mega Evolution series, released November 14, 2025. I am still working on the card checklist for this set.</p>
-				<p>Until then, you can track every card in <a href="pitch-black.html">Pitch Black</a>, <a href="30th-celebration.html">30th Celebration</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
+			<section class="intro" aria-label="About this set">
+				<p>Phantasmal Flames is a set in the Mega Evolution series, released November 14, 2025. This checklist covers the whole master set: <span class="total-count">287</span> cards, counting every version of each card.</p>
+				<p>Use the plus and minus buttons to change how many copies of each card you own. Cards you own get a colored outline.</p>
+				<p class="source-note">Card list from the PokeCottage master set binder placeholders.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
+
+			<div class="tracker-tools" hidden>
+				<p class="progress-text">You own <output class="owned-count">0</output> of <span class="total-count">287</span> cards (<output class="owned-percent">0%</output>).</p>
+				<progress class="set-progress" max="287" value="0" aria-label="Phantasmal Flames progress"></progress>
+
+				<div class="filter-bar">
+					<label for="show">Show</label>
+					<select id="show">
+						<option value="all">All cards</option>
+						<option value="need">Cards I still need</option>
+						<option value="own">Cards I own</option>
+					</select>
+				</div>
+			</div>
+
+			<noscript>
+				<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+			</noscript>
+
+			<nav class="section-links" aria-label="Parts of this set">
+				<ul class="nav-group"></ul>
+			</nav>
+
+			<section class="tracker-section" id="main-cards">
+				<h2>Main set</h2>
+				<p>Every card numbered inside the set, with each version (standard, reverse holo, or holo) listed on its own.</p>
+
+				<ul class="card-grid">
+					<li>001/094 | Oddish | Standard</li>
+					<li>001/094 | Oddish | Reverse Holo</li>
+					<li>002/094 | Gloom | Standard</li>
+					<li>002/094 | Gloom | Reverse Holo</li>
+					<li>003/094 | Vileplume | Holo</li>
+					<li>003/094 | Vileplume | Reverse Holo</li>
+					<li>004/094 | Mega Heracross ex | Holo</li>
+					<li>005/094 | Lotad | Standard</li>
+					<li>005/094 | Lotad | Reverse Holo</li>
+					<li>006/094 | Lombre | Standard</li>
+					<li>006/094 | Lombre | Reverse Holo</li>
+					<li>007/094 | Ludicolo | Standard</li>
+					<li>007/094 | Ludicolo | Reverse Holo</li>
+					<li>008/094 | Genesect | Holo</li>
+					<li>008/094 | Genesect | Reverse Holo</li>
+					<li>009/094 | Nymble | Standard</li>
+					<li>009/094 | Nymble | Reverse Holo</li>
+					<li>010/094 | Lokix | Standard</li>
+					<li>010/094 | Lokix | Reverse Holo</li>
+					<li>011/094 | Charmander | Standard</li>
+					<li>011/094 | Charmander | Reverse Holo</li>
+					<li>012/094 | Charmeleon | Standard</li>
+					<li>012/094 | Charmeleon | Reverse Holo</li>
+					<li>013/094 | Mega Charizard X ex | Holo</li>
+					<li>014/094 | Moltres | Holo</li>
+					<li>014/094 | Moltres | Reverse Holo</li>
+					<li>015/094 | Darumaka | Standard</li>
+					<li>015/094 | Darumaka | Reverse Holo</li>
+					<li>016/094 | Darmanitan | Standard</li>
+					<li>016/094 | Darmanitan | Reverse Holo</li>
+					<li>017/094 | Reshiram | Holo</li>
+					<li>017/094 | Reshiram | Reverse Holo</li>
+					<li>018/094 | Oricorio ex | Holo</li>
+					<li>019/094 | Charcadet | Standard</li>
+					<li>019/094 | Charcadet | Reverse Holo</li>
+					<li>020/094 | Ceruledge | Standard</li>
+					<li>020/094 | Ceruledge | Reverse Holo</li>
+					<li>021/094 | Seel | Standard</li>
+					<li>021/094 | Seel | Reverse Holo</li>
+					<li>022/094 | Dewgong | Standard</li>
+					<li>022/094 | Dewgong | Reverse Holo</li>
+					<li>023/094 | Swinub | Standard</li>
+					<li>023/094 | Swinub | Reverse Holo</li>
+					<li>024/094 | Piloswine | Standard</li>
+					<li>024/094 | Piloswine | Reverse Holo</li>
+					<li>025/094 | Mamoswine | Standard</li>
+					<li>025/094 | Mamoswine | Reverse Holo</li>
+					<li>026/094 | Suicune | Holo</li>
+					<li>026/094 | Suicune | Reverse Holo</li>
+					<li>027/094 | Piplup | Standard</li>
+					<li>027/094 | Piplup | Reverse Holo</li>
+					<li>028/094 | Prinplup | Standard</li>
+					<li>028/094 | Prinplup | Reverse Holo</li>
+					<li>029/094 | Rotom ex | Holo</li>
+					<li>030/094 | Yamper | Standard</li>
+					<li>030/094 | Yamper | Reverse Holo</li>
+					<li>031/094 | Boltund | Standard</li>
+					<li>031/094 | Boltund | Reverse Holo</li>
+					<li>032/094 | Pawmi | Standard</li>
+					<li>032/094 | Pawmi | Reverse Holo</li>
+					<li>033/094 | Pawmo | Standard</li>
+					<li>033/094 | Pawmo | Reverse Holo</li>
+					<li>034/094 | Pawmot | Holo</li>
+					<li>034/094 | Pawmot | Reverse Holo</li>
+					<li>035/094 | Misdreavus | Standard</li>
+					<li>035/094 | Misdreavus | Reverse Holo</li>
+					<li>036/094 | Mismagius ex | Holo</li>
+					<li>037/094 | Snubbull | Standard</li>
+					<li>037/094 | Snubbull | Reverse Holo</li>
+					<li>038/094 | Granbull | Standard</li>
+					<li>038/094 | Granbull | Reverse Holo</li>
+					<li>039/094 | Cresselia | Standard</li>
+					<li>039/094 | Cresselia | Reverse Holo</li>
+					<li>040/094 | Meloetta | Standard</li>
+					<li>040/094 | Meloetta | Reverse Holo</li>
+					<li>041/094 | Mega Diancie ex | Holo</li>
+					<li>042/094 | Mimikyu | Standard</li>
+					<li>042/094 | Mimikyu | Reverse Holo</li>
+					<li>043/094 | Milcery | Standard</li>
+					<li>043/094 | Milcery | Reverse Holo</li>
+					<li>044/094 | Alcremie | Standard</li>
+					<li>044/094 | Alcremie | Reverse Holo</li>
+					<li>045/094 | Zacian | Holo</li>
+					<li>045/094 | Zacian | Reverse Holo</li>
+					<li>046/094 | Bramblin | Standard</li>
+					<li>046/094 | Bramblin | Reverse Holo</li>
+					<li>047/094 | Brambleghast | Standard</li>
+					<li>047/094 | Brambleghast | Reverse Holo</li>
+					<li>048/094 | Paldean Tauros | Standard</li>
+					<li>048/094 | Paldean Tauros | Reverse Holo</li>
+					<li>049/094 | Gligar | Standard</li>
+					<li>049/094 | Gligar | Reverse Holo</li>
+					<li>050/094 | Gliscor | Standard</li>
+					<li>050/094 | Gliscor | Reverse Holo</li>
+					<li>051/094 | Trapinch | Standard</li>
+					<li>051/094 | Trapinch | Reverse Holo</li>
+					<li>052/094 | Vibrava | Standard</li>
+					<li>052/094 | Vibrava | Reverse Holo</li>
+					<li>053/094 | Flygon | Holo</li>
+					<li>053/094 | Flygon | Reverse Holo</li>
+					<li>054/094 | Gastly | Standard</li>
+					<li>054/094 | Gastly | Reverse Holo</li>
+					<li>055/094 | Haunter | Standard</li>
+					<li>055/094 | Haunter | Reverse Holo</li>
+					<li>056/094 | Mega Gengar ex | Holo</li>
+					<li>057/094 | Murkrow | Standard</li>
+					<li>057/094 | Murkrow | Reverse Holo</li>
+					<li>058/094 | Honchkrow | Standard</li>
+					<li>058/094 | Honchkrow | Reverse Holo</li>
+					<li>059/094 | Sableye | Standard</li>
+					<li>059/094 | Sableye | Reverse Holo</li>
+					<li>060/094 | Carvanha | Standard</li>
+					<li>060/094 | Carvanha | Reverse Holo</li>
+					<li>061/094 | Mega Sharpedo ex | Holo</li>
+					<li>062/094 | Seviper | Standard</li>
+					<li>062/094 | Seviper | Reverse Holo</li>
+					<li>063/094 | Absol | Standard</li>
+					<li>063/094 | Absol | Reverse Holo</li>
+					<li>064/094 | Sandile | Standard</li>
+					<li>064/094 | Sandile | Reverse Holo</li>
+					<li>065/094 | Krokorok | Standard</li>
+					<li>065/094 | Krokorok | Reverse Holo</li>
+					<li>066/094 | Krookodile | Standard</li>
+					<li>066/094 | Krookodile | Reverse Holo</li>
+					<li>067/094 | Toxel | Standard</li>
+					<li>067/094 | Toxel | Reverse Holo</li>
+					<li>068/094 | Toxtricity | Holo</li>
+					<li>068/094 | Toxtricity | Reverse Holo</li>
+					<li>069/094 | Eternatus | Standard</li>
+					<li>069/094 | Eternatus | Reverse Holo</li>
+					<li>070/094 | Empoleon ex | Holo</li>
+					<li>071/094 | Bronzor | Standard</li>
+					<li>071/094 | Bronzor | Reverse Holo</li>
+					<li>072/094 | Bronzong | Standard</li>
+					<li>072/094 | Bronzong | Reverse Holo</li>
+					<li>073/094 | Togedemaru | Standard</li>
+					<li>073/094 | Togedemaru | Reverse Holo</li>
+					<li>074/094 | Duraludon | Standard</li>
+					<li>074/094 | Duraludon | Reverse Holo</li>
+					<li>075/094 | Archaludon | Standard</li>
+					<li>075/094 | Archaludon | Reverse Holo</li>
+					<li>076/094 | Jigglypuff | Standard</li>
+					<li>076/094 | Jigglypuff | Reverse Holo</li>
+					<li>077/094 | Wigglytuff | Standard</li>
+					<li>077/094 | Wigglytuff | Reverse Holo</li>
+					<li>078/094 | Aipom | Standard</li>
+					<li>078/094 | Aipom | Reverse Holo</li>
+					<li>079/094 | Ambipom | Holo</li>
+					<li>079/094 | Ambipom | Reverse Holo</li>
+					<li>080/094 | Smeargle | Standard</li>
+					<li>080/094 | Smeargle | Reverse Holo</li>
+					<li>081/094 | Zigzagoon | Standard</li>
+					<li>081/094 | Zigzagoon | Reverse Holo</li>
+					<li>082/094 | Linoone | Standard</li>
+					<li>082/094 | Linoone | Reverse Holo</li>
+					<li>083/094 | Buneary | Standard</li>
+					<li>083/094 | Buneary | Reverse Holo</li>
+					<li>084/094 | Mega Lopunny ex | Holo</li>
+					<li>085/094 | Battle Cage | Standard</li>
+					<li>085/094 | Battle Cage | Reverse Holo</li>
+					<li>086/094 | Blowtorch | Standard</li>
+					<li>086/094 | Blowtorch | Reverse Holo</li>
+					<li>087/094 | Dawn | Standard</li>
+					<li>087/094 | Dawn | Reverse Holo</li>
+					<li>088/094 | Dizzying Valley | Standard</li>
+					<li>088/094 | Dizzying Valley | Reverse Holo</li>
+					<li>089/094 | Firebreather | Standard</li>
+					<li>089/094 | Firebreather | Reverse Holo</li>
+					<li>090/094 | Grimsley's Move | Standard</li>
+					<li>090/094 | Grimsley's Move | Reverse Holo</li>
+					<li>091/094 | Jumbo Ice Cream | Standard</li>
+					<li>091/094 | Jumbo Ice Cream | Reverse Holo</li>
+					<li>092/094 | Punk Helmet | Standard</li>
+					<li>092/094 | Punk Helmet | Reverse Holo</li>
+					<li>093/094 | Sacred Charm | Standard</li>
+					<li>093/094 | Sacred Charm | Reverse Holo</li>
+					<li>094/094 | Wondrous Patch | Standard</li>
+					<li>094/094 | Wondrous Patch | Reverse Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="secret-cards">
+				<h2>Secret rares</h2>
+				<p>Cards numbered past the end of the set, like illustration rares and ultra rares.</p>
+
+				<ul class="card-grid">
+					<li>095/094 | Ludicolo | Illustration Rare</li>
+					<li>096/094 | Nymble | Illustration Rare</li>
+					<li>097/094 | Dewgong | Illustration Rare</li>
+					<li>098/094 | Piplup | Illustration Rare</li>
+					<li>099/094 | Yamper | Illustration Rare</li>
+					<li>100/094 | Zacian | Illustration Rare</li>
+					<li>101/094 | Flygon | Illustration Rare</li>
+					<li>102/094 | Paldean Wooper | Illustration Rare</li>
+					<li>103/094 | Toxtricity | Illustration Rare</li>
+					<li>104/094 | Togedemaru | Illustration Rare</li>
+					<li>105/094 | Wigglytuff | Illustration Rare</li>
+					<li>106/094 | Meowth | Illustration Rare</li>
+					<li>107/094 | Ambipom | Illustration Rare</li>
+					<li>108/094 | Mega Heracross ex | Ultra Rare</li>
+					<li>109/094 | Mega Charizard X ex | Ultra Rare</li>
+					<li>110/094 | Oricorio ex | Ultra Rare</li>
+					<li>111/094 | Rotom ex | Ultra Rare</li>
+					<li>112/094 | Mismagius ex | Ultra Rare</li>
+					<li>113/094 | Mega Sharpedo ex | Ultra Rare</li>
+					<li>114/094 | Empoleon ex | Ultra Rare</li>
+					<li>115/094 | Mega Lopunny ex | Ultra Rare</li>
+					<li>116/094 | Battle Cage | Ultra Rare</li>
+					<li>117/094 | Blowtorch | Ultra Rare</li>
+					<li>118/094 | Dawn | Ultra Rare</li>
+					<li>119/094 | Firebreather | Ultra Rare</li>
+					<li>120/094 | Grimsley's Move | Ultra Rare</li>
+					<li>121/094 | Punk Helmet | Ultra Rare</li>
+					<li>122/094 | Sacred Charm | Ultra Rare</li>
+					<li>123/094 | Switch | Ultra Rare</li>
+					<li>124/094 | Ignition Energy | Ultra Rare</li>
+					<li>125/094 | Mega Charizard X ex | Special Illustration Rare</li>
+					<li>126/094 | Rotom ex | Special Illustration Rare</li>
+					<li>127/094 | Mega Sharpedo ex | Special Illustration Rare</li>
+					<li>128/094 | Mega Lopunny ex | Special Illustration Rare</li>
+					<li>129/094 | Dawn | Special Illustration Rare</li>
+					<li>130/094 | Mega Charizard X ex | Mega Hyper Rare</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="promos-cards">
+				<h2>Promos</h2>
+				<p>Black Star promo cards from boxes, blisters, and decks.</p>
+
+				<ul class="card-grid">
+					<li>MEP 014 | Ceruledge | Build & Battle Deck Promo</li>
+					<li>MEP 014 | Ceruledge | Staff Stamped</li>
+					<li>MEP 015 | Zacian | Build & Battle Deck Promo</li>
+					<li>MEP 015 | Zacian | Staff Stamped</li>
+					<li>MEP 016 | Flygon | Build & Battle Deck Promo</li>
+					<li>MEP 016 | Flygon | Staff Stamped</li>
+					<li>MEP 017 | Toxtricity | Build & Battle Deck Promo</li>
+					<li>MEP 017 | Toxtricity | Staff Stamped</li>
+					<li>MEP 018 | Cottonee | Blister + Coin</li>
+					<li>MEP 019 | Whimsicott | Blister + Coin</li>
+					<li>MEP 020 | Sneasel | 3-Pack Blister - Sneasel</li>
+					<li>MEP 021 | Weavile | 3-Pack Blister - Weavile</li>
+					<li>MEP 022 | Charcadet | ETB Promo</li>
+					<li>MEP 022 | Charcadet | Pokémon Center ETB Promo</li>
+					<li>MEP 023 | Mega Charizard X ex | Charizard UPC</li>
+					<li>MEP 024 | Oricorio ex | Charizard UPC</li>
+					<li>MEP 026 | Meloetta | Holo</li>
+					<li>MEP 027 | Haunter | Holo</li>
+					<li>MEP 029 | Mega Charizard X ex | Mega Charizard X ex Collection</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="variants-cards">
+				<h2>Special variants</h2>
+				<p>Stamped cards, deck versions, and other versions sold in products.</p>
+
+				<ul class="card-grid">
+					<li>001/094 | Oddish | Cosmos Holo</li>
+					<li>002/094 | Gloom | Cosmos Holo</li>
+					<li>003/094 | Vileplume | Cosmos Holo</li>
+					<li>008/094 | Genesect | Asia Promo Stamp (Cosmos Holo)</li>
+					<li>008/094 | Genesect | Phantasmal Flames Stamp (Cosmos Holo)</li>
+					<li>011/094 | Charmander | Play! Pokémon (Cosmos Holo)</li>
+					<li>011/094 | Charmander | Play! Pokémon</li>
+					<li>012/094 | Charmeleon | Play! Pokémon (Cosmos Holo)</li>
+					<li>012/094 | Charmeleon | Play! Pokémon</li>
+					<li>013/094 | Mega Charizard X ex | Play! Pokémon</li>
+					<li>014/094 | Moltres | Non-Holo (Phantasmal Flames Build & Battle Box)</li>
+					<li>014/094 | Moltres | Play! Pokémon (Cosmos Holo)</li>
+					<li>014/094 | Moltres | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>014/094 | Moltres | Play! Pokémon</li>
+					<li>017/094 | Reshiram | Asia Promo Stamp (Cosmos Holo)</li>
+					<li>017/094 | Reshiram | Cosmos Holo</li>
+					<li>017/094 | Reshiram | Phantasmal Flames Stamp (Cosmos Holo)</li>
+					<li>017/094 | Reshiram | Play! Pokémon</li>
+					<li>018/094 | Oricorio ex | Great Ball League</li>
+					<li>018/094 | Oricorio ex | Play! Pokémon</li>
+					<li>026/094 | Suicune | Asia Promo Stamp (Cosmos Holo)</li>
+					<li>026/094 | Suicune | Cosmos Holo</li>
+					<li>026/094 | Suicune | EB Games Stamp (Cosmos Holo)</li>
+					<li>026/094 | Suicune | GameStop Stamp (Cosmos Holo)</li>
+					<li>034/094 | Pawmot | Cosmos Holo</li>
+					<li>036/094 | Mismagius ex | Play! Pokémon</li>
+					<li>045/094 | Zacian | Cosmos Holo</li>
+					<li>045/094 | Zacian | Non-Holo (Mega Diancie ex Mega Battle Deck)</li>
+					<li>045/094 | Zacian | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>053/094 | Flygon | Cosmos Holo</li>
+					<li>053/094 | Flygon | Non-Holo (Phantasmal Flames Build & Battle Box)</li>
+					<li>056/094 | Mega Gengar ex | Play! Pokémon</li>
+					<li>061/094 | Mega Sharpedo ex | Play! Pokémon</li>
+					<li>067/094 | Toxel | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>068/094 | Toxtricity | Non-Holo (Mega Gengar ex Mega Battle Deck)</li>
+					<li>068/094 | Toxtricity | Play! Pokémon (Cosmos Holo)</li>
+					<li>068/094 | Toxtricity | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>068/094 | Toxtricity | Play! Pokémon</li>
+					<li>085/094 | Battle Cage | Play! Pokémon</li>
+					<li>086/094 | Blowtorch | Play! Pokémon</li>
+					<li>087/094 | Dawn | Play! Pokémon (Cosmos Holo)</li>
+					<li>087/094 | Dawn | 2025-26 Regionals (Mirror Reverse Holo)</li>
+					<li>087/094 | Dawn | 2025-26 Regionals Staff (Mirror Reverse Holo)</li>
+					<li>087/094 | Dawn | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>087/094 | Dawn | Play! Pokémon</li>
+					<li>087/094 | Dawn | Ultra Ball League 2025-26 Season 3 (Cosmos Holo)</li>
+					<li>089/094 | Firebreather | Play! Pokémon (Cosmos Holo)</li>
+					<li>089/094 | Firebreather | Play! Pokémon</li>
+					<li>090/094 | Grimsley's Move | Play! Pokémon (Cosmos Holo)</li>
+					<li>090/094 | Grimsley's Move | Play! Pokémon</li>
+					<li>091/094 | Jumbo Ice Cream | Great Ball League</li>
+					<li>092/094 | Punk Helmet | Play! Pokémon</li>
+					<li>094/094 | Wondrous Patch | Play! Pokémon (Cosmos Holo)</li>
+					<li>094/094 | Wondrous Patch | Play! Pokémon</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+			<p class="empty-note" hidden>No cards match this filter.</p>
 		</main>
 
 		<footer class="site-footer"></footer>

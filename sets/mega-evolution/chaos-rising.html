@@ -4,14 +4,16 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The Chaos Rising card checklist is coming soon to PBTracker.">
+		<meta name="description" content="Master set checklist for Chaos Rising in the Mega Evolution series. Track every card you own with PBTracker.">
 		<title>Chaos Rising - PBTracker</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<link rel="stylesheet" href="../../css/set.css">
 		<script src="../../js/layout.js" defer></script>
+		<script src="../../js/set.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
@@ -23,14 +25,312 @@
 			</noscript>
 		</header>
 
-		<main id="content" tabindex="-1">
+		<main id="content" tabindex="-1" data-set="me4">
 			<h1>Chaos Rising</h1>
 
-			<section class="intro" aria-label="About this page">
-				<p>Chaos Rising is a set in the Mega Evolution series, released May 22, 2026. I am still working on the card checklist for this set.</p>
-				<p>Until then, you can track every card in <a href="pitch-black.html">Pitch Black</a>, <a href="30th-celebration.html">30th Celebration</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
+			<section class="intro" aria-label="About this set">
+				<p>Chaos Rising is a set in the Mega Evolution series, released May 22, 2026. This checklist covers the whole master set: <span class="total-count">234</span> cards, counting every version of each card.</p>
+				<p>Use the plus and minus buttons to change how many copies of each card you own. Cards you own get a colored outline.</p>
+				<p class="source-note">Card list from the PokeCottage master set binder placeholders.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
+
+			<div class="tracker-tools" hidden>
+				<p class="progress-text">You own <output class="owned-count">0</output> of <span class="total-count">234</span> cards (<output class="owned-percent">0%</output>).</p>
+				<progress class="set-progress" max="234" value="0" aria-label="Chaos Rising progress"></progress>
+
+				<div class="filter-bar">
+					<label for="show">Show</label>
+					<select id="show">
+						<option value="all">All cards</option>
+						<option value="need">Cards I still need</option>
+						<option value="own">Cards I own</option>
+					</select>
+				</div>
+			</div>
+
+			<noscript>
+				<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+			</noscript>
+
+			<nav class="section-links" aria-label="Parts of this set">
+				<ul class="nav-group"></ul>
+			</nav>
+
+			<section class="tracker-section" id="main-cards">
+				<h2>Main set</h2>
+				<p>Every card numbered inside the set, with each version (standard, reverse holo, or holo) listed on its own.</p>
+
+				<ul class="card-grid">
+					<li>001/086 | Weedle | Standard</li>
+					<li>001/086 | Weedle | Reverse Holo</li>
+					<li>002/086 | Kakuna | Standard</li>
+					<li>002/086 | Kakuna | Reverse Holo</li>
+					<li>003/086 | Beedrill ex | Holo</li>
+					<li>004/086 | Carnivine | Standard</li>
+					<li>004/086 | Carnivine | Reverse Holo</li>
+					<li>005/086 | Chespin | Standard</li>
+					<li>005/086 | Chespin | Reverse Holo</li>
+					<li>006/086 | Quilladin | Standard</li>
+					<li>006/086 | Quilladin | Reverse Holo</li>
+					<li>007/086 | Chesnaught | Holo</li>
+					<li>007/086 | Chesnaught | Reverse Holo</li>
+					<li>008/086 | Vulpix | Standard</li>
+					<li>008/086 | Vulpix | Reverse Holo</li>
+					<li>009/086 | Ninetales | Standard</li>
+					<li>009/086 | Ninetales | Reverse Holo</li>
+					<li>010/086 | Ho-Oh | Holo</li>
+					<li>010/086 | Ho-Oh | Reverse Holo</li>
+					<li>011/086 | Fennekin | Standard</li>
+					<li>011/086 | Fennekin | Reverse Holo</li>
+					<li>012/086 | Braixen | Standard</li>
+					<li>012/086 | Braixen | Reverse Holo</li>
+					<li>013/086 | Delphox | Holo</li>
+					<li>013/086 | Delphox | Reverse Holo</li>
+					<li>014/086 | Litleo | Standard</li>
+					<li>014/086 | Litleo | Reverse Holo</li>
+					<li>015/086 | Mega Pyroar ex | Holo</li>
+					<li>016/086 | Remoraid | Standard</li>
+					<li>016/086 | Remoraid | Reverse Holo</li>
+					<li>017/086 | Octillery | Standard</li>
+					<li>017/086 | Octillery | Reverse Holo</li>
+					<li>018/086 | Delibird | Standard</li>
+					<li>018/086 | Delibird | Reverse Holo</li>
+					<li>019/086 | Keldeo | Holo</li>
+					<li>019/086 | Keldeo | Reverse Holo</li>
+					<li>020/086 | Froakie | Standard</li>
+					<li>020/086 | Froakie | Reverse Holo</li>
+					<li>021/086 | Frogadier | Standard</li>
+					<li>021/086 | Frogadier | Reverse Holo</li>
+					<li>022/086 | Mega Greninja ex | Holo</li>
+					<li>023/086 | Bergmite | Standard</li>
+					<li>023/086 | Bergmite | Reverse Holo</li>
+					<li>024/086 | Avalugg | Standard</li>
+					<li>024/086 | Avalugg | Reverse Holo</li>
+					<li>025/086 | Wimpod | Standard</li>
+					<li>025/086 | Wimpod | Reverse Holo</li>
+					<li>026/086 | Golisopod | Standard</li>
+					<li>026/086 | Golisopod | Reverse Holo</li>
+					<li>027/086 | Mareep | Standard</li>
+					<li>027/086 | Mareep | Reverse Holo</li>
+					<li>028/086 | Flaaffy | Standard</li>
+					<li>028/086 | Flaaffy | Reverse Holo</li>
+					<li>029/086 | Ampharos | Holo</li>
+					<li>029/086 | Ampharos | Reverse Holo</li>
+					<li>030/086 | Emolga | Standard</li>
+					<li>030/086 | Emolga | Reverse Holo</li>
+					<li>031/086 | Deoxys | Standard</li>
+					<li>031/086 | Deoxys | Reverse Holo</li>
+					<li>032/086 | Deoxys | Standard</li>
+					<li>032/086 | Deoxys | Reverse Holo</li>
+					<li>033/086 | Deoxys | Standard</li>
+					<li>033/086 | Deoxys | Reverse Holo</li>
+					<li>034/086 | Deoxys | Standard</li>
+					<li>034/086 | Deoxys | Reverse Holo</li>
+					<li>035/086 | Mega Floette ex | Holo</li>
+					<li>036/086 | Espurr | Standard</li>
+					<li>036/086 | Espurr | Reverse Holo</li>
+					<li>037/086 | Meowstic | Standard</li>
+					<li>037/086 | Meowstic | Reverse Holo</li>
+					<li>038/086 | Phantump | Standard</li>
+					<li>038/086 | Phantump | Reverse Holo</li>
+					<li>039/086 | Trevenant | Holo</li>
+					<li>039/086 | Trevenant | Reverse Holo</li>
+					<li>040/086 | Pumpkaboo | Standard</li>
+					<li>040/086 | Pumpkaboo | Reverse Holo</li>
+					<li>041/086 | Gourgeist ex | Holo</li>
+					<li>042/086 | Xerneas | Holo</li>
+					<li>042/086 | Xerneas | Reverse Holo</li>
+					<li>043/086 | Sudowoodo | Standard</li>
+					<li>043/086 | Sudowoodo | Reverse Holo</li>
+					<li>044/086 | Phanpy | Standard</li>
+					<li>044/086 | Phanpy | Reverse Holo</li>
+					<li>045/086 | Donphan | Standard</li>
+					<li>045/086 | Donphan | Reverse Holo</li>
+					<li>046/086 | Baltoy | Standard</li>
+					<li>046/086 | Baltoy | Reverse Holo</li>
+					<li>047/086 | Claydol | Standard</li>
+					<li>047/086 | Claydol | Reverse Holo</li>
+					<li>048/086 | Mega Gallade ex | Holo</li>
+					<li>049/086 | Zubat | Standard</li>
+					<li>049/086 | Zubat | Reverse Holo</li>
+					<li>050/086 | Golbat | Standard</li>
+					<li>050/086 | Golbat | Reverse Holo</li>
+					<li>051/086 | Crobat | Holo</li>
+					<li>051/086 | Crobat | Reverse Holo</li>
+					<li>052/086 | Qwilfish | Standard</li>
+					<li>052/086 | Qwilfish | Reverse Holo</li>
+					<li>053/086 | Stunky | Standard</li>
+					<li>053/086 | Stunky | Reverse Holo</li>
+					<li>054/086 | Skuntank | Standard</li>
+					<li>054/086 | Skuntank | Reverse Holo</li>
+					<li>055/086 | Krookodile ex | Holo</li>
+					<li>056/086 | Trubbish | Standard</li>
+					<li>056/086 | Trubbish | Reverse Holo</li>
+					<li>057/086 | Garbodor | Standard</li>
+					<li>057/086 | Garbodor | Reverse Holo</li>
+					<li>058/086 | Skrelp | Standard</li>
+					<li>058/086 | Skrelp | Reverse Holo</li>
+					<li>059/086 | Beldum | Standard</li>
+					<li>059/086 | Beldum | Reverse Holo</li>
+					<li>060/086 | Metang | Standard</li>
+					<li>060/086 | Metang | Reverse Holo</li>
+					<li>061/086 | Metagross | Standard</li>
+					<li>061/086 | Metagross | Reverse Holo</li>
+					<li>062/086 | Ferroseed | Standard</li>
+					<li>062/086 | Ferroseed | Reverse Holo</li>
+					<li>063/086 | Ferrothorn | Standard</li>
+					<li>063/086 | Ferrothorn | Reverse Holo</li>
+					<li>064/086 | Cobalion ex | Holo</li>
+					<li>065/086 | Mega Dragalge ex | Holo</li>
+					<li>066/086 | Goomy | Standard</li>
+					<li>066/086 | Goomy | Reverse Holo</li>
+					<li>067/086 | Sliggoo | Standard</li>
+					<li>067/086 | Sliggoo | Reverse Holo</li>
+					<li>068/086 | Goodra | Holo</li>
+					<li>068/086 | Goodra | Reverse Holo</li>
+					<li>069/086 | Tauros | Standard</li>
+					<li>069/086 | Tauros | Reverse Holo</li>
+					<li>070/086 | Patrat | Standard</li>
+					<li>070/086 | Patrat | Reverse Holo</li>
+					<li>071/086 | Watchog | Standard</li>
+					<li>071/086 | Watchog | Reverse Holo</li>
+					<li>072/086 | Minccino | Standard</li>
+					<li>072/086 | Minccino | Reverse Holo</li>
+					<li>073/086 | Cinccino ex | Holo</li>
+					<li>074/086 | Adversity Policy | Standard</li>
+					<li>074/086 | Adversity Policy | Reverse Holo</li>
+					<li>075/086 | Ange Floette | Standard</li>
+					<li>075/086 | Ange Floette | Reverse Holo</li>
+					<li>076/086 | AZ's Tranquility | Standard</li>
+					<li>076/086 | AZ's Tranquility | Reverse Holo</li>
+					<li>077/086 | Emma | Standard</li>
+					<li>077/086 | Emma | Reverse Holo</li>
+					<li>078/086 | Great Haul Net | Standard</li>
+					<li>078/086 | Great Haul Net | Reverse Holo</li>
+					<li>079/086 | Philippe | Standard</li>
+					<li>079/086 | Philippe | Reverse Holo</li>
+					<li>080/086 | Prism Tower | Standard</li>
+					<li>080/086 | Prism Tower | Reverse Holo</li>
+					<li>081/086 | Roxie's Performance | Standard</li>
+					<li>081/086 | Roxie's Performance | Reverse Holo</li>
+					<li>082/086 | Special Red Card | Standard</li>
+					<li>082/086 | Special Red Card | Reverse Holo</li>
+					<li>083/086 | Transformation Tome | Standard</li>
+					<li>083/086 | Transformation Tome | Reverse Holo</li>
+					<li>084/086 | Bubbly Water Energy | Holo</li>
+					<li>084/086 | Bubbly Water Energy | Reverse Holo</li>
+					<li>085/086 | Magnetic Metal Energy | Holo</li>
+					<li>085/086 | Magnetic Metal Energy | Reverse Holo</li>
+					<li>086/086 | Nitro Fire Energy | Holo</li>
+					<li>086/086 | Nitro Fire Energy | Reverse Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="secret-cards">
+				<h2>Secret rares</h2>
+				<p>Cards numbered past the end of the set, like illustration rares and ultra rares.</p>
+
+				<ul class="card-grid">
+					<li>087/086 | Chespin | Illustration Rare</li>
+					<li>088/086 | Froakie | Illustration Rare</li>
+					<li>089/086 | Frogadier | Illustration Rare</li>
+					<li>090/086 | Ampharos | Illustration Rare</li>
+					<li>091/086 | Xerneas | Illustration Rare</li>
+					<li>092/086 | Claydol | Illustration Rare</li>
+					<li>093/086 | Crobat | Illustration Rare</li>
+					<li>094/086 | Metang | Illustration Rare</li>
+					<li>095/086 | Sliggoo | Illustration Rare</li>
+					<li>096/086 | Tauros | Illustration Rare</li>
+					<li>097/086 | Watchog | Illustration Rare</li>
+					<li>098/086 | Beedrill ex | Ultra Rare</li>
+					<li>099/086 | Mega Pyroar ex | Ultra Rare</li>
+					<li>100/086 | Mega Greninja ex | Ultra Rare</li>
+					<li>101/086 | Mega Floette ex | Ultra Rare</li>
+					<li>102/086 | Gourgeist ex | Ultra Rare</li>
+					<li>103/086 | Cobalion ex | Ultra Rare</li>
+					<li>104/086 | Mega Dragalge ex | Ultra Rare</li>
+					<li>105/086 | Cinccino ex | Ultra Rare</li>
+					<li>106/086 | AZ's Tranquility | Ultra Rare</li>
+					<li>107/086 | Emma | Ultra Rare</li>
+					<li>108/086 | Energy Retrieval | Ultra Rare</li>
+					<li>109/086 | Jumbo Ice Cream | Ultra Rare</li>
+					<li>110/086 | Philippe | Ultra Rare</li>
+					<li>111/086 | Prism Tower | Ultra Rare</li>
+					<li>112/086 | Roxie's Performance | Ultra Rare</li>
+					<li>113/086 | Special Red Card | Ultra Rare</li>
+					<li>114/086 | Surfing Beach | Ultra Rare</li>
+					<li>115/086 | Tool Scrapper | Ultra Rare</li>
+					<li>116/086 | Mega Greninja ex | Special Illustration Rare</li>
+					<li>117/086 | Mega Floette ex | Special Illustration Rare</li>
+					<li>118/086 | Mega Dragalge ex | Special Illustration Rare</li>
+					<li>119/086 | Cinccino ex | Special Illustration Rare</li>
+					<li>120/086 | AZ's Tranquility | Special Illustration Rare</li>
+					<li>121/086 | Roxie's Performance | Special Illustration Rare</li>
+					<li>122/086 | Mega Greninja ex | Mega Hyper Rare</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="promos-cards">
+				<h2>Promos</h2>
+				<p>Black Star promo cards from boxes, blisters, and decks.</p>
+
+				<ul class="card-grid">
+					<li>MEP 074 | Delphox | Build & Battle Exclusive</li>
+					<li>MEP 074 | Delphox | Prerelease Staff Stamp</li>
+					<li>MEP 075 | Ampharos | Build & Battle Exclusive</li>
+					<li>MEP 075 | Ampharos | Prerelease Staff Stamp</li>
+					<li>MEP 076 | Crobat | Build & Battle Exclusive</li>
+					<li>MEP 076 | Crobat | Prerelease Staff Stamp</li>
+					<li>MEP 077 | Goodra | Build & Battle Exclusive</li>
+					<li>MEP 077 | Goodra | Prerelease Staff Stamp</li>
+					<li>MEP 078 | Toxel | Checklane Blister</li>
+					<li>MEP 079 | Charmeleon | 3 Pack Blister</li>
+					<li>MEP 080 | Fennekin | Elite Trainer Box Promo</li>
+					<li>MEP 080 | Fennekin | Pokémon Center ETB Promo</li>
+					<li>MEP 081 | Mega Greninja ex | Mega Greninja ex Promo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="variants-cards">
+				<h2>Special variants</h2>
+				<p>Stamped cards, deck versions, and other versions sold in products.</p>
+
+				<ul class="card-grid">
+					<li>010/086 | Ho-Oh | EB Games Stamp (Cosmos Holo)</li>
+					<li>010/086 | Ho-Oh | GameStop Stamp (Cosmos Holo)</li>
+					<li>011/086 | Fennekin | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>012/086 | Braixen | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>013/086 | Delphox | Chaos Rising Stamp (Cosmos Holo)</li>
+					<li>013/086 | Delphox | Cosmos Holo (Delta Reign Premium Checklane Blister)</li>
+					<li>013/086 | Delphox | Non-Holo (Chaos Rising Build & Battle Box)</li>
+					<li>013/086 | Delphox | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>019/086 | Keldeo | Chaos Rising Stamp (Cosmos Holo)</li>
+					<li>019/086 | Keldeo | Cosmos Holo (Delta Reign Premium Checklane Blister)</li>
+					<li>022/086 | Mega Greninja ex | Premier Ball League</li>
+					<li>029/086 | Ampharos | Cosmos Holo (Delta Reign Premium Checklane Blister)</li>
+					<li>029/086 | Ampharos | Non-Holo (Chaos Rising Build & Battle Box)</li>
+					<li>030/086 | Emolga | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>042/086 | Xerneas | Cosmos Holo (Delta Reign Premium Checklane Blister)</li>
+					<li>049/086 | Zubat | Pokéween 2026 Stamp (Holo)</li>
+					<li>050/086 | Golbat | Pokéween 2026 Stamp (Holo)</li>
+					<li>051/086 | Crobat | Non-Holo (Chaos Rising Build & Battle Box)</li>
+					<li>051/086 | Crobat | Pokéween 2026 Stamp (Holo)</li>
+					<li>068/086 | Goodra | Non-Holo (Chaos Rising Build & Battle Box)</li>
+					<li>076/086 | AZ's Tranquility | 2027 Regional Championships Promo</li>
+					<li>076/086 | AZ's Tranquility | 2027 Regional Championships Staff Promo</li>
+					<li>085/086 | Magnetic Metal Energy | Non-Holo (Pitch Black Build & Battle Box)</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+			<p class="empty-note" hidden>No cards match this filter.</p>
 		</main>
 
 		<footer class="site-footer"></footer>

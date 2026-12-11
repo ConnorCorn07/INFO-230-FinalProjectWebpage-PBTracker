@@ -4,14 +4,16 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The Mega Evolution card checklist is coming soon to PBTracker.">
+		<meta name="description" content="Master set checklist for Mega Evolution in the Mega Evolution series. Track every card you own with PBTracker.">
 		<title>Mega Evolution - PBTracker</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<link rel="stylesheet" href="../../css/set.css">
 		<script src="../../js/layout.js" defer></script>
+		<script src="../../js/set.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
@@ -23,14 +25,507 @@
 			</noscript>
 		</header>
 
-		<main id="content" tabindex="-1">
+		<main id="content" tabindex="-1" data-set="me1">
 			<h1>Mega Evolution</h1>
 
-			<section class="intro" aria-label="About this page">
-				<p>Mega Evolution is a set in the Mega Evolution series, released September 26, 2025. I am still working on the card checklist for this set.</p>
-				<p>Until then, you can track every card in <a href="pitch-black.html">Pitch Black</a>, <a href="30th-celebration.html">30th Celebration</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
+			<section class="intro" aria-label="About this set">
+				<p>Mega Evolution is a set in the Mega Evolution series, released September 26, 2025. This checklist covers the whole master set: <span class="total-count">429</span> cards, counting every version of each card.</p>
+				<p>Use the plus and minus buttons to change how many copies of each card you own. Cards you own get a colored outline.</p>
+				<p class="source-note">Card list from the PokeCottage master set binder placeholders.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
+
+			<div class="tracker-tools" hidden>
+				<p class="progress-text">You own <output class="owned-count">0</output> of <span class="total-count">429</span> cards (<output class="owned-percent">0%</output>).</p>
+				<progress class="set-progress" max="429" value="0" aria-label="Mega Evolution progress"></progress>
+
+				<div class="filter-bar">
+					<label for="show">Show</label>
+					<select id="show">
+						<option value="all">All cards</option>
+						<option value="need">Cards I still need</option>
+						<option value="own">Cards I own</option>
+					</select>
+				</div>
+			</div>
+
+			<noscript>
+				<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+			</noscript>
+
+			<nav class="section-links" aria-label="Parts of this set">
+				<ul class="nav-group"></ul>
+			</nav>
+
+			<section class="tracker-section" id="main-cards">
+				<h2>Main set</h2>
+				<p>Every card numbered inside the set, with each version (standard, reverse holo, or holo) listed on its own.</p>
+
+				<ul class="card-grid">
+					<li>001/132 | Bulbasaur | Standard</li>
+					<li>001/132 | Bulbasaur | Reverse Holo</li>
+					<li>002/132 | Ivysaur | Standard</li>
+					<li>002/132 | Ivysaur | Reverse Holo</li>
+					<li>003/132 | Mega Venusaur ex | Holo</li>
+					<li>004/132 | Exeggcute | Standard</li>
+					<li>004/132 | Exeggcute | Reverse Holo</li>
+					<li>005/132 | Exeggutor | Standard</li>
+					<li>005/132 | Exeggutor | Reverse Holo</li>
+					<li>006/132 | Tangela | Standard</li>
+					<li>006/132 | Tangela | Reverse Holo</li>
+					<li>007/132 | Tangrowth | Standard</li>
+					<li>007/132 | Tangrowth | Reverse Holo</li>
+					<li>008/132 | Chikorita | Standard</li>
+					<li>008/132 | Chikorita | Reverse Holo</li>
+					<li>009/132 | Bayleef | Standard</li>
+					<li>009/132 | Bayleef | Reverse Holo</li>
+					<li>010/132 | Meganium | Holo</li>
+					<li>010/132 | Meganium | Reverse Holo</li>
+					<li>011/132 | Shuckle | Standard</li>
+					<li>011/132 | Shuckle | Reverse Holo</li>
+					<li>012/132 | Celebi | Standard</li>
+					<li>012/132 | Celebi | Reverse Holo</li>
+					<li>013/132 | Seedot | Standard</li>
+					<li>013/132 | Seedot | Reverse Holo</li>
+					<li>014/132 | Nuzleaf | Standard</li>
+					<li>014/132 | Nuzleaf | Reverse Holo</li>
+					<li>015/132 | Shiftry | Standard</li>
+					<li>015/132 | Shiftry | Reverse Holo</li>
+					<li>016/132 | Nincada | Standard</li>
+					<li>016/132 | Nincada | Reverse Holo</li>
+					<li>017/132 | Ninjask | Standard</li>
+					<li>017/132 | Ninjask | Reverse Holo</li>
+					<li>018/132 | Dhelmise | Standard</li>
+					<li>018/132 | Dhelmise | Reverse Holo</li>
+					<li>019/132 | Vulpix | Standard</li>
+					<li>019/132 | Vulpix | Reverse Holo</li>
+					<li>020/132 | Ninetales | Standard</li>
+					<li>020/132 | Ninetales | Reverse Holo</li>
+					<li>021/132 | Numel | Standard</li>
+					<li>021/132 | Numel | Reverse Holo</li>
+					<li>022/132 | Mega Camerupt ex | Holo</li>
+					<li>023/132 | Litleo | Standard</li>
+					<li>023/132 | Litleo | Reverse Holo</li>
+					<li>024/132 | Pyroar | Standard</li>
+					<li>024/132 | Pyroar | Reverse Holo</li>
+					<li>025/132 | Volcanion | Standard</li>
+					<li>025/132 | Volcanion | Reverse Holo</li>
+					<li>026/132 | Scorbunny | Standard</li>
+					<li>026/132 | Scorbunny | Reverse Holo</li>
+					<li>027/132 | Raboot | Standard</li>
+					<li>027/132 | Raboot | Reverse Holo</li>
+					<li>028/132 | Cinderace | Holo</li>
+					<li>028/132 | Cinderace | Reverse Holo</li>
+					<li>029/132 | Sizzlipede | Standard</li>
+					<li>029/132 | Sizzlipede | Reverse Holo</li>
+					<li>030/132 | Centiskorch | Standard</li>
+					<li>030/132 | Centiskorch | Reverse Holo</li>
+					<li>031/132 | Chi-Yu | Standard</li>
+					<li>031/132 | Chi-Yu | Reverse Holo</li>
+					<li>032/132 | Mantine | Standard</li>
+					<li>032/132 | Mantine | Reverse Holo</li>
+					<li>033/132 | Corphish | Standard</li>
+					<li>033/132 | Corphish | Reverse Holo</li>
+					<li>034/132 | Kyogre | Holo</li>
+					<li>034/132 | Kyogre | Reverse Holo</li>
+					<li>035/132 | Snover | Standard</li>
+					<li>035/132 | Snover | Reverse Holo</li>
+					<li>036/132 | Mega Abomasnow ex | Holo</li>
+					<li>037/132 | Clauncher | Standard</li>
+					<li>037/132 | Clauncher | Reverse Holo</li>
+					<li>038/132 | Clawitzer | Holo</li>
+					<li>038/132 | Clawitzer | Reverse Holo</li>
+					<li>039/132 | Sobble | Standard</li>
+					<li>039/132 | Sobble | Reverse Holo</li>
+					<li>040/132 | Drizzile | Standard</li>
+					<li>040/132 | Drizzile | Reverse Holo</li>
+					<li>041/132 | Inteleon | Standard</li>
+					<li>041/132 | Inteleon | Reverse Holo</li>
+					<li>042/132 | Snom | Standard</li>
+					<li>042/132 | Snom | Reverse Holo</li>
+					<li>043/132 | Frosmoth | Standard</li>
+					<li>043/132 | Frosmoth | Reverse Holo</li>
+					<li>044/132 | Eiscue | Standard</li>
+					<li>044/132 | Eiscue | Reverse Holo</li>
+					<li>045/132 | Magnemite | Standard</li>
+					<li>045/132 | Magnemite | Reverse Holo</li>
+					<li>046/132 | Magneton | Standard</li>
+					<li>046/132 | Magneton | Reverse Holo</li>
+					<li>047/132 | Magnezone | Standard</li>
+					<li>047/132 | Magnezone | Reverse Holo</li>
+					<li>048/132 | Raikou | Holo</li>
+					<li>048/132 | Raikou | Reverse Holo</li>
+					<li>049/132 | Electrike | Standard</li>
+					<li>049/132 | Electrike | Reverse Holo</li>
+					<li>050/132 | Mega Manectric ex | Holo</li>
+					<li>051/132 | Pachirisu | Standard</li>
+					<li>051/132 | Pachirisu | Reverse Holo</li>
+					<li>052/132 | Helioptile | Standard</li>
+					<li>052/132 | Helioptile | Reverse Holo</li>
+					<li>053/132 | Heliolisk | Standard</li>
+					<li>053/132 | Heliolisk | Reverse Holo</li>
+					<li>054/132 | Abra | Standard</li>
+					<li>054/132 | Abra | Reverse Holo</li>
+					<li>055/132 | Kadabra | Standard</li>
+					<li>055/132 | Kadabra | Reverse Holo</li>
+					<li>056/132 | Alakazam | Holo</li>
+					<li>056/132 | Alakazam | Reverse Holo</li>
+					<li>057/132 | Jynx | Standard</li>
+					<li>057/132 | Jynx | Reverse Holo</li>
+					<li>058/132 | Ralts | Standard</li>
+					<li>058/132 | Ralts | Reverse Holo</li>
+					<li>059/132 | Kirlia | Standard</li>
+					<li>059/132 | Kirlia | Reverse Holo</li>
+					<li>060/132 | Mega Gardevoir ex | Holo</li>
+					<li>061/132 | Shedinja | Standard</li>
+					<li>061/132 | Shedinja | Reverse Holo</li>
+					<li>062/132 | Spoink | Standard</li>
+					<li>062/132 | Spoink | Reverse Holo</li>
+					<li>063/132 | Grumpig | Standard</li>
+					<li>063/132 | Grumpig | Reverse Holo</li>
+					<li>064/132 | Xerneas | Holo</li>
+					<li>064/132 | Xerneas | Reverse Holo</li>
+					<li>065/132 | Greavard | Standard</li>
+					<li>065/132 | Greavard | Reverse Holo</li>
+					<li>066/132 | Houndstone | Standard</li>
+					<li>066/132 | Houndstone | Reverse Holo</li>
+					<li>067/132 | Gimmighoul | Standard</li>
+					<li>067/132 | Gimmighoul | Reverse Holo</li>
+					<li>068/132 | Sandshrew | Standard</li>
+					<li>068/132 | Sandshrew | Reverse Holo</li>
+					<li>069/132 | Sandslash | Standard</li>
+					<li>069/132 | Sandslash | Reverse Holo</li>
+					<li>070/132 | Onix | Standard</li>
+					<li>070/132 | Onix | Reverse Holo</li>
+					<li>071/132 | Tyrogue | Standard</li>
+					<li>071/132 | Tyrogue | Reverse Holo</li>
+					<li>072/132 | Makuhita | Standard</li>
+					<li>072/132 | Makuhita | Reverse Holo</li>
+					<li>073/132 | Hariyama | Holo</li>
+					<li>073/132 | Hariyama | Reverse Holo</li>
+					<li>074/132 | Lunatone | Holo</li>
+					<li>074/132 | Lunatone | Reverse Holo</li>
+					<li>075/132 | Solrock | Standard</li>
+					<li>075/132 | Solrock | Reverse Holo</li>
+					<li>076/132 | Riolu | Standard</li>
+					<li>076/132 | Riolu | Reverse Holo</li>
+					<li>077/132 | Mega Lucario ex | Holo</li>
+					<li>078/132 | Croagunk | Standard</li>
+					<li>078/132 | Croagunk | Reverse Holo</li>
+					<li>079/132 | Toxicroak | Standard</li>
+					<li>079/132 | Toxicroak | Reverse Holo</li>
+					<li>080/132 | Marshadow | Standard</li>
+					<li>080/132 | Marshadow | Reverse Holo</li>
+					<li>081/132 | Stonjourner | Standard</li>
+					<li>081/132 | Stonjourner | Reverse Holo</li>
+					<li>082/132 | Nacli | Standard</li>
+					<li>082/132 | Nacli | Reverse Holo</li>
+					<li>083/132 | Naclstack | Standard</li>
+					<li>083/132 | Naclstack | Reverse Holo</li>
+					<li>084/132 | Garganacl | Standard</li>
+					<li>084/132 | Garganacl | Reverse Holo</li>
+					<li>085/132 | Crawdaunt | Standard</li>
+					<li>085/132 | Crawdaunt | Reverse Holo</li>
+					<li>086/132 | Mega Absol ex | Holo</li>
+					<li>087/132 | Spiritomb | Standard</li>
+					<li>087/132 | Spiritomb | Reverse Holo</li>
+					<li>088/132 | Yveltal | Holo</li>
+					<li>088/132 | Yveltal | Reverse Holo</li>
+					<li>089/132 | Nickit | Standard</li>
+					<li>089/132 | Nickit | Reverse Holo</li>
+					<li>090/132 | Thievul | Standard</li>
+					<li>090/132 | Thievul | Reverse Holo</li>
+					<li>091/132 | Shroodle | Standard</li>
+					<li>091/132 | Shroodle | Reverse Holo</li>
+					<li>092/132 | Grafaiai | Standard</li>
+					<li>092/132 | Grafaiai | Reverse Holo</li>
+					<li>093/132 | Steelix | Holo</li>
+					<li>093/132 | Steelix | Reverse Holo</li>
+					<li>094/132 | Mega Mawile ex | Holo</li>
+					<li>095/132 | Dialga | Holo</li>
+					<li>095/132 | Dialga | Reverse Holo</li>
+					<li>096/132 | Tinkatink | Standard</li>
+					<li>096/132 | Tinkatink | Reverse Holo</li>
+					<li>097/132 | Tinkatuff | Standard</li>
+					<li>097/132 | Tinkatuff | Reverse Holo</li>
+					<li>098/132 | Tinkaton | Standard</li>
+					<li>098/132 | Tinkaton | Reverse Holo</li>
+					<li>099/132 | Gholdengo | Standard</li>
+					<li>099/132 | Gholdengo | Reverse Holo</li>
+					<li>100/132 | Mega Latias ex | Holo</li>
+					<li>101/132 | Latios | Standard</li>
+					<li>101/132 | Latios | Reverse Holo</li>
+					<li>102/132 | Spearow | Standard</li>
+					<li>102/132 | Spearow | Reverse Holo</li>
+					<li>103/132 | Fearow | Standard</li>
+					<li>103/132 | Fearow | Reverse Holo</li>
+					<li>104/132 | Mega Kangaskhan ex | Holo</li>
+					<li>105/132 | Delibird | Standard</li>
+					<li>105/132 | Delibird | Reverse Holo</li>
+					<li>106/132 | Miltank | Standard</li>
+					<li>106/132 | Miltank | Reverse Holo</li>
+					<li>107/132 | Buneary | Standard</li>
+					<li>107/132 | Buneary | Reverse Holo</li>
+					<li>108/132 | Lopunny | Standard</li>
+					<li>108/132 | Lopunny | Reverse Holo</li>
+					<li>109/132 | Yungoos | Standard</li>
+					<li>109/132 | Yungoos | Reverse Holo</li>
+					<li>110/132 | Gumshoos | Standard</li>
+					<li>110/132 | Gumshoos | Reverse Holo</li>
+					<li>111/132 | Stufful | Standard</li>
+					<li>111/132 | Stufful | Reverse Holo</li>
+					<li>112/132 | Bewear | Standard</li>
+					<li>112/132 | Bewear | Reverse Holo</li>
+					<li>113/132 | Acerola's Mischief | Standard</li>
+					<li>113/132 | Acerola's Mischief | Reverse Holo</li>
+					<li>114/132 | Boss's Orders (Ghetsis) | Standard</li>
+					<li>114/132 | Boss's Orders (Ghetsis) | Reverse Holo</li>
+					<li>115/132 | Energy Switch | Standard</li>
+					<li>115/132 | Energy Switch | Reverse Holo</li>
+					<li>116/132 | Fighting Gong | Standard</li>
+					<li>116/132 | Fighting Gong | Reverse Holo</li>
+					<li>117/132 | Forest of Vitality | Standard</li>
+					<li>117/132 | Forest of Vitality | Reverse Holo</li>
+					<li>118/132 | Iron Defender | Standard</li>
+					<li>118/132 | Iron Defender | Reverse Holo</li>
+					<li>119/132 | Lillie's Determination | Standard</li>
+					<li>119/132 | Lillie's Determination | Reverse Holo</li>
+					<li>120/132 | Lt. Surge's Bargain | Standard</li>
+					<li>120/132 | Lt. Surge's Bargain | Reverse Holo</li>
+					<li>121/132 | Mega Signal | Standard</li>
+					<li>121/132 | Mega Signal | Reverse Holo</li>
+					<li>122/132 | Mystery Garden | Standard</li>
+					<li>122/132 | Mystery Garden | Reverse Holo</li>
+					<li>123/132 | Pokémon Center Lady | Standard</li>
+					<li>123/132 | Pokémon Center Lady | Reverse Holo</li>
+					<li>124/132 | Premium Power Pro | Standard</li>
+					<li>124/132 | Premium Power Pro | Reverse Holo</li>
+					<li>125/132 | Rare Candy | Standard</li>
+					<li>125/132 | Rare Candy | Reverse Holo</li>
+					<li>126/132 | Repel | Standard</li>
+					<li>126/132 | Repel | Reverse Holo</li>
+					<li>127/132 | Risky Ruins | Standard</li>
+					<li>127/132 | Risky Ruins | Reverse Holo</li>
+					<li>128/132 | Strange Timepiece | Standard</li>
+					<li>128/132 | Strange Timepiece | Reverse Holo</li>
+					<li>129/132 | Surfing Beach | Standard</li>
+					<li>129/132 | Surfing Beach | Reverse Holo</li>
+					<li>130/132 | Switch | Standard</li>
+					<li>130/132 | Switch | Reverse Holo</li>
+					<li>131/132 | Ultra Ball | Standard</li>
+					<li>131/132 | Ultra Ball | Reverse Holo</li>
+					<li>132/132 | Wally's Compassion | Standard</li>
+					<li>132/132 | Wally's Compassion | Reverse Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="secret-cards">
+				<h2>Secret rares</h2>
+				<p>Cards numbered past the end of the set, like illustration rares and ultra rares.</p>
+
+				<ul class="card-grid">
+					<li>133/132 | Bulbasaur | Illustration Rare</li>
+					<li>134/132 | Ivysaur | Illustration Rare</li>
+					<li>135/132 | Exeggutor | Illustration Rare</li>
+					<li>136/132 | Shuckle | Illustration Rare</li>
+					<li>137/132 | Ninjask | Illustration Rare</li>
+					<li>138/132 | Vulpix | Illustration Rare</li>
+					<li>139/132 | Litleo | Illustration Rare</li>
+					<li>140/132 | Snover | Illustration Rare</li>
+					<li>141/132 | Clawitzer | Illustration Rare</li>
+					<li>142/132 | Inteleon | Illustration Rare</li>
+					<li>143/132 | Helioptile | Illustration Rare</li>
+					<li>144/132 | Shedinja | Illustration Rare</li>
+					<li>145/132 | Houndstone | Illustration Rare</li>
+					<li>146/132 | Marshadow | Illustration Rare</li>
+					<li>147/132 | Garganacl | Illustration Rare</li>
+					<li>148/132 | Spiritomb | Illustration Rare</li>
+					<li>149/132 | Shroodle | Illustration Rare</li>
+					<li>150/132 | Steelix | Illustration Rare</li>
+					<li>151/132 | Spearow | Illustration Rare</li>
+					<li>152/132 | Delibird | Illustration Rare</li>
+					<li>153/132 | Gumshoos | Illustration Rare</li>
+					<li>154/132 | Stufful | Illustration Rare</li>
+					<li>155/132 | Mega Venusaur ex | Ultra Rare</li>
+					<li>156/132 | Mega Camerupt ex | Ultra Rare</li>
+					<li>157/132 | Mega Abomasnow ex | Ultra Rare</li>
+					<li>158/132 | Mega Manectric ex | Ultra Rare</li>
+					<li>159/132 | Mega Gardevoir ex | Ultra Rare</li>
+					<li>160/132 | Mega Lucario ex | Ultra Rare</li>
+					<li>161/132 | Mega Absol ex | Ultra Rare</li>
+					<li>162/132 | Mega Mawile ex | Ultra Rare</li>
+					<li>163/132 | Mega Latias ex | Ultra Rare</li>
+					<li>164/132 | Mega Kangaskhan ex | Ultra Rare</li>
+					<li>165/132 | Acerola's Mischief | Ultra Rare</li>
+					<li>166/132 | Air Balloon | Ultra Rare</li>
+					<li>167/132 | Buddy-Buddy Poffin | Ultra Rare</li>
+					<li>168/132 | Fighting Gong | Ultra Rare</li>
+					<li>169/132 | Lillie's Determination | Ultra Rare</li>
+					<li>170/132 | Lt. Surge's Bargain | Ultra Rare</li>
+					<li>171/132 | Mega Signal | Ultra Rare</li>
+					<li>172/132 | Mystery Garden | Ultra Rare</li>
+					<li>173/132 | Night Stretcher | Ultra Rare</li>
+					<li>174/132 | Premium Power Pro | Ultra Rare</li>
+					<li>175/132 | Rare Candy | Ultra Rare</li>
+					<li>176/132 | Wally's Compassion | Ultra Rare</li>
+					<li>177/132 | Mega Venusaur ex | Special Illustration Rare</li>
+					<li>178/132 | Mega Gardevoir ex | Special Illustration Rare</li>
+					<li>179/132 | Mega Lucario ex | Special Illustration Rare</li>
+					<li>180/132 | Mega Absol ex | Special Illustration Rare</li>
+					<li>181/132 | Mega Latias ex | Special Illustration Rare</li>
+					<li>182/132 | Mega Kangaskhan ex | Special Illustration Rare</li>
+					<li>183/132 | Acerola's Mischief | Special Illustration Rare</li>
+					<li>184/132 | Lillie's Determination | Special Illustration Rare</li>
+					<li>185/132 | Lt. Surge's Bargain | Special Illustration Rare</li>
+					<li>186/132 | Wally's Compassion | Special Illustration Rare</li>
+					<li>187/132 | Mega Gardevoir ex | Mega Hyper Rare</li>
+					<li>188/132 | Mega Lucario ex | Mega Hyper Rare</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="promos-cards">
+				<h2>Promos</h2>
+				<p>Black Star promo cards from boxes, blisters, and decks.</p>
+
+				<ul class="card-grid">
+					<li>MEP 001 | Meganium | Build & Battle Deck Promo</li>
+					<li>MEP 001 | Meganium | Staff Stamped</li>
+					<li>MEP 002 | Inteleon | Build & Battle Deck Promo</li>
+					<li>MEP 002 | Inteleon | Staff Stamped</li>
+					<li>MEP 003 | Alakazam | Build & Battle Deck Promo</li>
+					<li>MEP 003 | Alakazam | Staff Stamped</li>
+					<li>MEP 004 | Lunatone | Build & Battle Deck Promo</li>
+					<li>MEP 004 | Lunatone | Staff Stamped</li>
+					<li>MEP 005 | Drifloon | Single Pack Blister</li>
+					<li>MEP 006 | Drifblim | Single Pack Blister</li>
+					<li>MEP 007 | Psyduck | 3-Blister Pack</li>
+					<li>MEP 008 | Golduck | 3-Blister Pack</li>
+					<li>MEP 009 | Alakazam | ETB Promo (Mega Gardevoir)</li>
+					<li>MEP 009 | Alakazam | Pokémon Center ETB Promo</li>
+					<li>MEP 010 | Riolu | ETB Promo (Mega Lucario)</li>
+					<li>MEP 010 | Riolu | Pokémon Center ETB Promo</li>
+					<li>MEP 011 | Mega Latias ex | Mega Latias ex Box</li>
+					<li>MEP 012 | Mega Lucario ex | Mega Lucario ex Figure Collection</li>
+					<li>MEP 013 | Mega Venusaur ex | Mega Venusaur ex Premium Collection</li>
+					<li>MEP 025 | Mega Kangaskhan ex | Mega Kangaskhan ex Box</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="variants-cards">
+				<h2>Special variants</h2>
+				<p>Stamped cards, deck versions, and other versions sold in products.</p>
+
+				<ul class="card-grid">
+					<li>001/132 | Bulbasaur | Pokémon Day 2026 Logo</li>
+					<li>003/132 | Mega Venusaur ex | Play! Pokémon</li>
+					<li>010/132 | Meganium | Non-Holo (Mega Evolution Build & Battle Box)</li>
+					<li>010/132 | Meganium | Play! Pokémon (Cosmos Holo)</li>
+					<li>010/132 | Meganium | Play! Pokémon</li>
+					<li>022/132 | Mega Camerupt ex | Play! Pokémon</li>
+					<li>028/132 | Cinderace | Play! Pokémon (Cosmos Holo)</li>
+					<li>028/132 | Cinderace | Play! Pokémon</li>
+					<li>028/132 | Cinderace | Player Rewards Stamp</li>
+					<li>028/132 | Cinderace | Pokémon TCG Gym Stamp</li>
+					<li>034/132 | Kyogre | Cosmos Holo</li>
+					<li>036/132 | Mega Abomasnow ex | Play! Pokémon</li>
+					<li>038/132 | Clawitzer | Cosmos Holo</li>
+					<li>048/132 | Raikou | Cosmos Holo</li>
+					<li>050/132 | Mega Manectric ex | Play! Pokémon</li>
+					<li>058/132 | Ralts | Cosmos Holo</li>
+					<li>058/132 | Ralts | Play! Pokémon</li>
+					<li>059/132 | Kirlia | Cosmos Holo</li>
+					<li>059/132 | Kirlia | Play! Pokémon</li>
+					<li>060/132 | Mega Gardevoir ex | Play! Pokémon</li>
+					<li>064/132 | Xerneas | Mega Evolution Stamp (Cosmos Holo)</li>
+					<li>064/132 | Xerneas | Non-Holo (Mega Evolution Build & Battle Box)</li>
+					<li>064/132 | Xerneas | Asia Promo</li>
+					<li>073/132 | Hariyama | Non-Holo (Mega Evolution Build & Battle Box)</li>
+					<li>073/132 | Hariyama | Play! Pokémon</li>
+					<li>073/132 | Hariyama | Pokémon TCG Gym Stamp</li>
+					<li>074/132 | Lunatone | Non-Holo (Mega Lucario ex League Battle Deck)</li>
+					<li>074/132 | Lunatone | Play! Pokémon (Cosmos Holo)</li>
+					<li>074/132 | Lunatone | Play! Pokémon</li>
+					<li>074/132 | Lunatone | Player Rewards Stamp</li>
+					<li>074/132 | Lunatone | Pokémon TCG Gym Stamp</li>
+					<li>075/132 | Solrock | Play! Pokémon (Cosmos Holo)</li>
+					<li>075/132 | Solrock | Play! Pokémon</li>
+					<li>075/132 | Solrock | Pokémon TCG Gym Stamp</li>
+					<li>076/132 | Riolu | Cosmos Holo</li>
+					<li>076/132 | Riolu | Play! Pokémon (Cosmos Holo)</li>
+					<li>077/132 | Mega Lucario ex | Master Ball League</li>
+					<li>077/132 | Mega Lucario ex | Play! Pokémon</li>
+					<li>086/132 | Mega Absol ex | Play! Pokémon</li>
+					<li>087/132 | Spiritomb | Pokéween 2025 / Play! Pokémon Stamps (Reverse Mirror Holo)</li>
+					<li>088/132 | Yveltal | EB Games Stamp (Cosmos Holo)</li>
+					<li>088/132 | Yveltal | GameStop Stamp (Cosmos Holo)</li>
+					<li>088/132 | Yveltal | Mega Evolution Stamp (Cosmos Holo)</li>
+					<li>088/132 | Yveltal | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>093/132 | Steelix | Cosmos Holo</li>
+					<li>094/132 | Mega Mawile ex | Play! Pokémon</li>
+					<li>100/132 | Mega Latias ex | Play! Pokémon</li>
+					<li>101/132 | Latios | Play! Pokémon (Cosmos Holo)</li>
+					<li>104/132 | Mega Kangaskhan ex | Play! Pokémon</li>
+					<li>113/132 | Acerola's Mischief | Play! Pokémon</li>
+					<li>114/132 | Boss's Orders (Ghetsis) | Play! Pokémon (Cosmos Holo)</li>
+					<li>114/132 | Boss's Orders (Ghetsis) | Pokémon TCG Gym Stamp</li>
+					<li>116/132 | Fighting Gong | Play! Pokémon (Cosmos Holo)</li>
+					<li>116/132 | Fighting Gong | Play! Pokémon</li>
+					<li>116/132 | Fighting Gong | Pokémon TCG Gym Stamp</li>
+					<li>117/132 | Forest of Vitality | Play! Pokémon (Cosmos Holo)</li>
+					<li>117/132 | Forest of Vitality | Play! Pokémon</li>
+					<li>117/132 | Forest of Vitality | Pokémon TCG Gym Stamp</li>
+					<li>118/132 | Iron Defender | Play! Pokémon (Cosmos Holo)</li>
+					<li>118/132 | Iron Defender | Play! Pokémon</li>
+					<li>118/132 | Iron Defender | Pokémon TCG Gym Stamp</li>
+					<li>119/132 | Lillie's Determination | Play! Pokémon (Cosmos Holo)</li>
+					<li>119/132 | Lillie's Determination | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>119/132 | Lillie's Determination | Play! Pokémon</li>
+					<li>119/132 | Lillie's Determination | Pokémon TCG Gym Stamp</li>
+					<li>119/132 | Lillie's Determination | 2026 Regional Championships Promo</li>
+					<li>119/132 | Lillie's Determination | 2026 Regional Championships Staff Promo</li>
+					<li>119/132 | Lillie's Determination | Ultra Ball League 2025-26 Season 2 (Cosmos Holo)</li>
+					<li>121/132 | Mega Signal | Great Ball League 2025-26 Season 2 (Cosmos Holo)</li>
+					<li>121/132 | Mega Signal | Play! Pokémon (Cosmos Holo)</li>
+					<li>121/132 | Mega Signal | Play! Pokémon</li>
+					<li>121/132 | Mega Signal | Player Rewards Stamp</li>
+					<li>121/132 | Mega Signal | Pokémon TCG Gym Stamp</li>
+					<li>122/132 | Mystery Garden | Play! Pokémon (Cosmos Holo)</li>
+					<li>122/132 | Mystery Garden | Play! Pokémon</li>
+					<li>122/132 | Mystery Garden | Pokémon TCG Gym Stamp</li>
+					<li>124/132 | Premium Power Pro | Play! Pokémon (Cosmos Holo)</li>
+					<li>124/132 | Premium Power Pro | Play! Pokémon</li>
+					<li>124/132 | Premium Power Pro | Pokémon TCG Gym Stamp</li>
+					<li>125/132 | Rare Candy | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>127/132 | Risky Ruins | Play! Pokémon</li>
+					<li>128/132 | Strange Timepiece | Play! Pokémon</li>
+					<li>128/132 | Strange Timepiece | Pokémon TCG Gym Stamp</li>
+					<li>129/132 | Surfing Beach | Play! Pokémon</li>
+					<li>129/132 | Surfing Beach | Pokémon TCG Gym Stamp</li>
+					<li>131/132 | Ultra Ball | Play! Pokémon (Cosmos Holo)</li>
+					<li>131/132 | Ultra Ball | Europe Internationals 2026 Promo</li>
+					<li>131/132 | Ultra Ball | Latin America Internationals 2026 Promo (Brazilian Portuguese)</li>
+					<li>131/132 | Ultra Ball | North America Internationals 2026 Promo</li>
+					<li>131/132 | Ultra Ball | Play! Pokémon</li>
+					<li>131/132 | Ultra Ball | Europe Championships (Staff)</li>
+					<li>131/132 | Ultra Ball | Europe Championships (Top 8)</li>
+					<li>131/132 | Ultra Ball | Europe Championships (Champion)</li>
+					<li>131/132 | Ultra Ball | North America Championships (Staff)</li>
+					<li>131/132 | Ultra Ball | North America Championships (Champion)</li>
+					<li>132/132 | Wally's Compassion | Play! Pokémon (Cosmos Holo)</li>
+					<li>132/132 | Wally's Compassion | Pokémon TCG Gym Stamp</li>
+					<li>132/132 | Wally's Compassion | Ultra Ball League 2025-26 Season 1 (Cosmos Holo)</li>
+					<li>133/132 | Bulbasaur | Mega Evolution Stamp</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+			<p class="empty-note" hidden>No cards match this filter.</p>
 		</main>
 
 		<footer class="site-footer"></footer>

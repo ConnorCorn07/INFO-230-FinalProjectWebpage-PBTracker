@@ -4,14 +4,16 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The Perfect Order card checklist is coming soon to PBTracker.">
+		<meta name="description" content="Master set checklist for Perfect Order in the Mega Evolution series. Track every card you own with PBTracker.">
 		<title>Perfect Order - PBTracker</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<link rel="stylesheet" href="../../css/set.css">
 		<script src="../../js/layout.js" defer></script>
+		<script src="../../js/set.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
@@ -23,14 +25,341 @@
 			</noscript>
 		</header>
 
-		<main id="content" tabindex="-1">
+		<main id="content" tabindex="-1" data-set="me3">
 			<h1>Perfect Order</h1>
 
-			<section class="intro" aria-label="About this page">
-				<p>Perfect Order is a set in the Mega Evolution series, released March 27, 2026. I am still working on the card checklist for this set.</p>
-				<p>Until then, you can track every card in <a href="pitch-black.html">Pitch Black</a>, <a href="30th-celebration.html">30th Celebration</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
+			<section class="intro" aria-label="About this set">
+				<p>Perfect Order is a set in the Mega Evolution series, released March 27, 2026. This checklist covers the whole master set: <span class="total-count">263</span> cards, counting every version of each card.</p>
+				<p>Use the plus and minus buttons to change how many copies of each card you own. Cards you own get a colored outline.</p>
+				<p class="source-note">Card list from the PokeCottage master set binder placeholders.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
+
+			<div class="tracker-tools" hidden>
+				<p class="progress-text">You own <output class="owned-count">0</output> of <span class="total-count">263</span> cards (<output class="owned-percent">0%</output>).</p>
+				<progress class="set-progress" max="263" value="0" aria-label="Perfect Order progress"></progress>
+
+				<div class="filter-bar">
+					<label for="show">Show</label>
+					<select id="show">
+						<option value="all">All cards</option>
+						<option value="need">Cards I still need</option>
+						<option value="own">Cards I own</option>
+					</select>
+				</div>
+			</div>
+
+			<noscript>
+				<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+			</noscript>
+
+			<nav class="section-links" aria-label="Parts of this set">
+				<ul class="nav-group"></ul>
+			</nav>
+
+			<section class="tracker-section" id="main-cards">
+				<h2>Main set</h2>
+				<p>Every card numbered inside the set, with each version (standard, reverse holo, or holo) listed on its own.</p>
+
+				<ul class="card-grid">
+					<li>001/088 | Spinarak | Standard</li>
+					<li>001/088 | Spinarak | Reverse Holo</li>
+					<li>002/088 | Ariados | Standard</li>
+					<li>002/088 | Ariados | Reverse Holo</li>
+					<li>003/088 | Shaymin | Standard</li>
+					<li>003/088 | Shaymin | Reverse Holo</li>
+					<li>004/088 | Snivy | Standard</li>
+					<li>004/088 | Snivy | Reverse Holo</li>
+					<li>005/088 | Servine | Standard</li>
+					<li>005/088 | Servine | Reverse Holo</li>
+					<li>006/088 | Serperior | Holo</li>
+					<li>006/088 | Serperior | Reverse Holo</li>
+					<li>007/088 | Scatterbug | Standard</li>
+					<li>007/088 | Scatterbug | Reverse Holo</li>
+					<li>008/088 | Spewpa | Standard</li>
+					<li>008/088 | Spewpa | Reverse Holo</li>
+					<li>009/088 | Vivillon | Standard</li>
+					<li>009/088 | Vivillon | Reverse Holo</li>
+					<li>010/088 | Rowlet | Standard</li>
+					<li>010/088 | Rowlet | Reverse Holo</li>
+					<li>011/088 | Dartrix | Standard</li>
+					<li>011/088 | Dartrix | Reverse Holo</li>
+					<li>012/088 | Decidueye ex | Holo</li>
+					<li>013/088 | Fletchinder | Standard</li>
+					<li>013/088 | Fletchinder | Reverse Holo</li>
+					<li>014/088 | Talonflame | Standard</li>
+					<li>014/088 | Talonflame | Reverse Holo</li>
+					<li>015/088 | Salandit | Standard</li>
+					<li>015/088 | Salandit | Reverse Holo</li>
+					<li>016/088 | Salazzle ex | Holo</li>
+					<li>017/088 | Turtonator | Standard</li>
+					<li>017/088 | Turtonator | Reverse Holo</li>
+					<li>018/088 | Seel | Standard</li>
+					<li>018/088 | Seel | Reverse Holo</li>
+					<li>019/088 | Dewgong | Holo</li>
+					<li>019/088 | Dewgong | Reverse Holo</li>
+					<li>020/088 | Staryu | Standard</li>
+					<li>020/088 | Staryu | Reverse Holo</li>
+					<li>021/088 | Mega Starmie ex | Holo</li>
+					<li>022/088 | Lapras ex | Holo</li>
+					<li>023/088 | Amaura | Standard</li>
+					<li>023/088 | Amaura | Reverse Holo</li>
+					<li>024/088 | Aurorus | Holo</li>
+					<li>024/088 | Aurorus | Reverse Holo</li>
+					<li>025/088 | Volcanion | Standard</li>
+					<li>025/088 | Volcanion | Reverse Holo</li>
+					<li>026/088 | Shinx | Standard</li>
+					<li>026/088 | Shinx | Reverse Holo</li>
+					<li>027/088 | Luxio | Standard</li>
+					<li>027/088 | Luxio | Reverse Holo</li>
+					<li>028/088 | Luxray | Holo</li>
+					<li>028/088 | Luxray | Reverse Holo</li>
+					<li>029/088 | Dedenne | Standard</li>
+					<li>029/088 | Dedenne | Reverse Holo</li>
+					<li>030/088 | Clefairy | Standard</li>
+					<li>030/088 | Clefairy | Reverse Holo</li>
+					<li>031/088 | Mega Clefable ex | Holo</li>
+					<li>032/088 | Mawile | Standard</li>
+					<li>032/088 | Mawile | Reverse Holo</li>
+					<li>033/088 | Espurr | Standard</li>
+					<li>033/088 | Espurr | Reverse Holo</li>
+					<li>034/088 | Meowstic | Standard</li>
+					<li>034/088 | Meowstic | Reverse Holo</li>
+					<li>035/088 | Spritzee | Standard</li>
+					<li>035/088 | Spritzee | Reverse Holo</li>
+					<li>036/088 | Aromatisse | Standard</li>
+					<li>036/088 | Aromatisse | Reverse Holo</li>
+					<li>037/088 | Nosepass | Standard</li>
+					<li>037/088 | Nosepass | Reverse Holo</li>
+					<li>038/088 | Probopass | Standard</li>
+					<li>038/088 | Probopass | Reverse Holo</li>
+					<li>039/088 | Hippopotas | Standard</li>
+					<li>039/088 | Hippopotas | Reverse Holo</li>
+					<li>040/088 | Hippowdon | Standard</li>
+					<li>040/088 | Hippowdon | Reverse Holo</li>
+					<li>041/088 | Landorus | Holo</li>
+					<li>041/088 | Landorus | Reverse Holo</li>
+					<li>042/088 | Binacle | Standard</li>
+					<li>042/088 | Binacle | Reverse Holo</li>
+					<li>043/088 | Barbaracle | Standard</li>
+					<li>043/088 | Barbaracle | Reverse Holo</li>
+					<li>044/088 | Tyrunt | Standard</li>
+					<li>044/088 | Tyrunt | Reverse Holo</li>
+					<li>045/088 | Tyrantrum | Holo</li>
+					<li>045/088 | Tyrantrum | Reverse Holo</li>
+					<li>046/088 | Hawlucha | Standard</li>
+					<li>046/088 | Hawlucha | Reverse Holo</li>
+					<li>047/088 | Mega Zygarde ex | Holo</li>
+					<li>048/088 | Gastly | Standard</li>
+					<li>048/088 | Gastly | Reverse Holo</li>
+					<li>049/088 | Haunter | Standard</li>
+					<li>049/088 | Haunter | Reverse Holo</li>
+					<li>050/088 | Gengar | Holo</li>
+					<li>050/088 | Gengar | Reverse Holo</li>
+					<li>051/088 | Skorupi | Standard</li>
+					<li>051/088 | Skorupi | Reverse Holo</li>
+					<li>052/088 | Drapion | Standard</li>
+					<li>052/088 | Drapion | Reverse Holo</li>
+					<li>053/088 | Yveltal ex | Holo</li>
+					<li>054/088 | Chien-Pao | Holo</li>
+					<li>054/088 | Chien-Pao | Reverse Holo</li>
+					<li>055/088 | Mega Skarmory ex | Holo</li>
+					<li>056/088 | Honedge | Standard</li>
+					<li>056/088 | Honedge | Reverse Holo</li>
+					<li>057/088 | Doublade | Standard</li>
+					<li>057/088 | Doublade | Reverse Holo</li>
+					<li>058/088 | Aegislash | Standard</li>
+					<li>058/088 | Aegislash | Reverse Holo</li>
+					<li>059/088 | Klefki | Standard</li>
+					<li>059/088 | Klefki | Reverse Holo</li>
+					<li>060/088 | Rattata | Standard</li>
+					<li>060/088 | Rattata | Reverse Holo</li>
+					<li>061/088 | Raticate | Standard</li>
+					<li>061/088 | Raticate | Reverse Holo</li>
+					<li>062/088 | Meowth ex | Holo</li>
+					<li>063/088 | Snorlax | Standard</li>
+					<li>063/088 | Snorlax | Reverse Holo</li>
+					<li>064/088 | Bunnelby | Standard</li>
+					<li>064/088 | Bunnelby | Reverse Holo</li>
+					<li>065/088 | Diggersby | Standard</li>
+					<li>065/088 | Diggersby | Reverse Holo</li>
+					<li>066/088 | Fletchling | Standard</li>
+					<li>066/088 | Fletchling | Reverse Holo</li>
+					<li>067/088 | Furfrou | Standard</li>
+					<li>067/088 | Furfrou | Reverse Holo</li>
+					<li>068/088 | Antique Jaw Fossil | Standard</li>
+					<li>068/088 | Antique Jaw Fossil | Reverse Holo</li>
+					<li>069/088 | Antique Sail Fossil | Standard</li>
+					<li>069/088 | Antique Sail Fossil | Reverse Holo</li>
+					<li>070/088 | Core Memory | Standard</li>
+					<li>070/088 | Core Memory | Reverse Holo</li>
+					<li>071/088 | Crushing Hammer | Standard</li>
+					<li>071/088 | Crushing Hammer | Reverse Holo</li>
+					<li>072/088 | Energy Search | Standard</li>
+					<li>072/088 | Energy Search | Reverse Holo</li>
+					<li>073/088 | Energy Swatter | Standard</li>
+					<li>073/088 | Energy Swatter | Reverse Holo</li>
+					<li>074/088 | Hole-Digging Shovel | Standard</li>
+					<li>074/088 | Hole-Digging Shovel | Reverse Holo</li>
+					<li>075/088 | Jacinthe | Standard</li>
+					<li>075/088 | Jacinthe | Reverse Holo</li>
+					<li>076/088 | Judge | Standard</li>
+					<li>076/088 | Judge | Reverse Holo</li>
+					<li>077/088 | Lumiose City | Standard</li>
+					<li>077/088 | Lumiose City | Reverse Holo</li>
+					<li>078/088 | Lumiose Galette | Standard</li>
+					<li>078/088 | Lumiose Galette | Reverse Holo</li>
+					<li>079/088 | Naveen | Standard</li>
+					<li>079/088 | Naveen | Reverse Holo</li>
+					<li>080/088 | Poké Ball | Standard</li>
+					<li>080/088 | Poké Ball | Reverse Holo</li>
+					<li>081/088 | Poké Pad | Standard</li>
+					<li>081/088 | Poké Pad | Reverse Holo</li>
+					<li>082/088 | Pokémon Catcher | Standard</li>
+					<li>082/088 | Pokémon Catcher | Reverse Holo</li>
+					<li>083/088 | Potion | Standard</li>
+					<li>083/088 | Potion | Reverse Holo</li>
+					<li>084/088 | Rosa's Encouragement | Standard</li>
+					<li>084/088 | Rosa's Encouragement | Reverse Holo</li>
+					<li>085/088 | Tarragon | Standard</li>
+					<li>085/088 | Tarragon | Reverse Holo</li>
+					<li>086/088 | Growing Grass Energy | Holo</li>
+					<li>086/088 | Growing Grass Energy | Reverse Holo</li>
+					<li>087/088 | Rocky Fighting Energy | Holo</li>
+					<li>087/088 | Rocky Fighting Energy | Reverse Holo</li>
+					<li>088/088 | Telepathic Psychic Energy | Holo</li>
+					<li>088/088 | Telepathic Psychic Energy | Reverse Holo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="secret-cards">
+				<h2>Secret rares</h2>
+				<p>Cards numbered past the end of the set, like illustration rares and ultra rares.</p>
+
+				<ul class="card-grid">
+					<li>089/088 | Spewpa | Illustration Rare</li>
+					<li>090/088 | Rowlet | Illustration Rare</li>
+					<li>091/088 | Talonflame | Illustration Rare</li>
+					<li>092/088 | Aurorus | Illustration Rare</li>
+					<li>093/088 | Dedenne | Illustration Rare</li>
+					<li>094/088 | Clefairy | Illustration Rare</li>
+					<li>095/088 | Espurr | Illustration Rare</li>
+					<li>096/088 | Probopass | Illustration Rare</li>
+					<li>097/088 | Drapion | Illustration Rare</li>
+					<li>098/088 | Doublade | Illustration Rare</li>
+					<li>099/088 | Raticate | Illustration Rare</li>
+					<li>100/088 | Decidueye ex | Ultra Rare</li>
+					<li>101/088 | Salazzle ex | Ultra Rare</li>
+					<li>102/088 | Mega Starmie ex | Ultra Rare</li>
+					<li>103/088 | Mega Clefable ex | Ultra Rare</li>
+					<li>104/088 | Mega Zygarde ex | Ultra Rare</li>
+					<li>105/088 | Yveltal ex | Ultra Rare</li>
+					<li>106/088 | Mega Skarmory ex | Ultra Rare</li>
+					<li>107/088 | Meowth ex | Ultra Rare</li>
+					<li>108/088 | Energy Recycler | Ultra Rare</li>
+					<li>109/088 | Forest of Vitality | Ultra Rare</li>
+					<li>110/088 | Jacinthe | Ultra Rare</li>
+					<li>111/088 | Lumiose City | Ultra Rare</li>
+					<li>112/088 | Naveen | Ultra Rare</li>
+					<li>113/088 | Poké Pad | Ultra Rare</li>
+					<li>114/088 | Rosa's Encouragement | Ultra Rare</li>
+					<li>115/088 | Sacred Ash | Ultra Rare</li>
+					<li>116/088 | Tarragon | Ultra Rare</li>
+					<li>117/088 | Wondrous Patch | Ultra Rare</li>
+					<li>118/088 | Mega Starmie ex | Special Illustration Rare</li>
+					<li>119/088 | Mega Clefable ex | Special Illustration Rare</li>
+					<li>120/088 | Mega Zygarde ex | Special Illustration Rare</li>
+					<li>121/088 | Meowth ex | Special Illustration Rare</li>
+					<li>122/088 | Jacinthe | Special Illustration Rare</li>
+					<li>123/088 | Rosa's Encouragement | Special Illustration Rare</li>
+					<li>124/088 | Mega Zygarde ex | Mega Hyper Rare</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="promos-cards">
+				<h2>Promos</h2>
+				<p>Black Star promo cards from boxes, blisters, and decks.</p>
+
+				<ul class="card-grid">
+					<li>MEP 064 | Serperior | Build & Battle Deck Promo</li>
+					<li>MEP 064 | Serperior | Staff Stamped</li>
+					<li>MEP 065 | Barbaracle | Build & Battle Deck Promo</li>
+					<li>MEP 065 | Barbaracle | Staff Stamped</li>
+					<li>MEP 066 | Tyrantrum | Build & Battle Deck Promo</li>
+					<li>MEP 066 | Tyrantrum | Staff Stamped</li>
+					<li>MEP 067 | Doublade | Build & Battle Deck Promo</li>
+					<li>MEP 067 | Doublade | Staff Stamped</li>
+					<li>MEP 068 | Makuhita | Single Blister Pack</li>
+					<li>MEP 069 | Chikorita | 3-Blister Pack</li>
+					<li>MEP 070 | Tyrunt | Elite Trainer Box Promo</li>
+					<li>MEP 070 | Tyrunt | Pokémon Center ETB Promo</li>
+					<li>MEP 071 | Mega Zygarde ex | Mega Zygarde ex Premium Collection Box</li>
+					<li>MEP 072 | Mega Clefable ex | Mega Moonlit Tins</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+
+			<section class="tracker-section" id="variants-cards">
+				<h2>Special variants</h2>
+				<p>Stamped cards, deck versions, and other versions sold in products.</p>
+
+				<ul class="card-grid">
+					<li>006/088 | Serperior | Non-Holo (Perfect Order Build & Battle Box)</li>
+					<li>012/088 | Decidueye ex | Play! Pokémon</li>
+					<li>019/088 | Dewgong | Play! Pokémon</li>
+					<li>021/088 | Mega Starmie ex | Play! Pokémon</li>
+					<li>024/088 | Aurorus | Asia Promo Stamp (Cosmos Holo)</li>
+					<li>024/088 | Aurorus | Cosmos Holo</li>
+					<li>024/088 | Aurorus | Perfect Order Stamp (Cosmos Holo)</li>
+					<li>028/088 | Luxray | Asia Promo Stamp (Cosmos Holo)</li>
+					<li>028/088 | Luxray | Cosmos Holo</li>
+					<li>028/088 | Luxray | Perfect Order Stamp (Cosmos Holo)</li>
+					<li>041/088 | Landorus | Non-Holo (Perfect Order Build & Battle Box)</li>
+					<li>045/088 | Tyrantrum | Cosmos Holo</li>
+					<li>045/088 | Tyrantrum | Non-Holo (Perfect Order Build & Battle Box)</li>
+					<li>047/088 | Mega Zygarde ex | Play! Pokémon</li>
+					<li>048/088 | Gastly | Play! Pokémon</li>
+					<li>049/088 | Haunter | Play! Pokémon</li>
+					<li>050/088 | Gengar | Asia Promo Stamp (Cosmos Holo)</li>
+					<li>050/088 | Gengar | Cosmos Holo</li>
+					<li>050/088 | Gengar | EB Games Stamp (Cosmos Holo)</li>
+					<li>050/088 | Gengar | GameStop Stamp (Cosmos Holo)</li>
+					<li>050/088 | Gengar | Play! Pokémon</li>
+					<li>053/088 | Yveltal ex | Play! Pokémon</li>
+					<li>055/088 | Mega Skarmory ex | Play! Pokémon</li>
+					<li>062/088 | Meowth ex | Play! Pokémon</li>
+					<li>062/088 | Meowth ex | Ultra Ball League</li>
+					<li>070/088 | Core Memory | Play! Pokémon (Cosmos Holo)</li>
+					<li>076/088 | Judge | Regional Championships</li>
+					<li>076/088 | Judge | Regional Championships (Staff)</li>
+					<li>081/088 | Poké Pad | Play! Pokémon (Cosmos Holo)</li>
+					<li>081/088 | Poké Pad | Latin America Internationals 2027 (Reverse Holo, Brazilian Portuguese)</li>
+					<li>084/088 | Rosa's Encouragement | Play! Pokémon (Cosmos Holo)</li>
+					<li>084/088 | Rosa's Encouragement | 30th Celebration Stamp (Espeon & Umbreon ex Battle Decks)</li>
+					<li>084/088 | Rosa's Encouragement | Professor Program - Champion</li>
+					<li>084/088 | Rosa's Encouragement | Professor Program - Finalist</li>
+					<li>084/088 | Rosa's Encouragement | Professor Program - Top 4</li>
+					<li>084/088 | Rosa's Encouragement | Professor Program - Top 8</li>
+					<li>084/088 | Rosa's Encouragement | Professor Program Stamp</li>
+					<li>086/088 | Growing Grass Energy | Non-Holo (Perfect Order Build & Battle Box)</li>
+					<li>086/088 | Growing Grass Energy | Play! Pokémon (Cosmos Holo)</li>
+					<li>086/088 | Growing Grass Energy | Play! Pokémon</li>
+					<li>087/088 | Rocky Fighting Energy | Non-Holo (Perfect Order Build & Battle Box)</li>
+					<li>087/088 | Rocky Fighting Energy | Play! Pokémon (Cosmos Holo)</li>
+					<li>087/088 | Rocky Fighting Energy | Play! Pokémon</li>
+					<li>088/088 | Telepathic Psychic Energy | Non-Holo (Pitch Black Build & Battle Box)</li>
+					<li>088/088 | Telepathic Psychic Energy | Play! Pokémon (Cosmos Holo)</li>
+					<li>088/088 | Telepathic Psychic Energy | Play! Pokémon</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+			<p class="empty-note" hidden>No cards match this filter.</p>
 		</main>
 
 		<footer class="site-footer"></footer>
