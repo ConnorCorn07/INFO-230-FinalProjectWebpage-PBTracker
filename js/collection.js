@@ -21,6 +21,7 @@ const seriesList = document.querySelector(".series-list");
 	const list = series.querySelector(".card-grid");
 	const pages = list.dataset.pages; // folder with one checklist page per set
 	const comingSoon = list.dataset.page; // or one "coming soon" page for the whole series
+	const logos = "images/series/" + fileName(series.querySelector("h2").textContent) + "/"; // like "images/series/mega-evolution/"
 
 	[...list.children].forEach((set) => {
 		const name = set.textContent.trim();
@@ -32,10 +33,10 @@ const seriesList = document.querySelector(".series-list");
 		tile.className = "set-tile";
 		if (href) tile.href = href;
 
-		// Each set's logo is named after it, like "delta-reign.webp". Sets that are still to come say "Coming" instead of "Released".
+		// Each set's logo is in its series folder and named after it, like "mega-evolution/delta-reign.webp". Sets that are still to come say "Coming" instead of "Released".
 		const date = new Date(release);
 		tile.innerHTML = `
-			<img src="images/series/set_logos/${fileName(name)}.webp" alt="" width="600" height="400" loading="lazy">
+			<img src="${logos}${fileName(name)}.webp" alt="" width="600" height="400" loading="lazy">
 			<span class="set-name"></span>
 			<span class="set-note">${date > new Date() ? "Coming" : "Released"} <time datetime="${release}">${dateFormat.format(date)}</time></span>`;
 		tile.querySelector(".set-name").textContent = name; // set as text, so names like "Sun & Moon" show exactly as typed
