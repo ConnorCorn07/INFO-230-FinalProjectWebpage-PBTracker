@@ -20,7 +20,7 @@ function save(key, value) {
 	}
 }
 
-// Card counters 
+// Card counters
 
 const counts = load(COUNTS_KEY) || {};
 const cards = document.querySelectorAll("[data-card]");
@@ -62,29 +62,25 @@ function showProgress() {
 }
 
 if (tools) {
-	const show = tools.querySelector("#show");
+	const filter = tools.querySelector("#show");
 	const sections = document.querySelectorAll(".tracker-section");
-	const emptyNote = document.querySelector(".empty-note");
 
 	// Only runs when the filter changes, so a card never vanishes right after you click it.
 	function filterCards() {
 		cards.forEach((card) => {
 			const owned = counts[card.dataset.card] > 0;
-			card.hidden = (show.value === "need" && owned) || (show.value === "own" && !owned);
+			card.hidden = (filter.value === "need" && owned) || (filter.value === "own" && !owned);
 		});
 
-		// Hide a whole section when none of its cards are showing.
-		let anyShowing = false;
+		// Hide a whole section, and its link at the top, when none of its cards are showing.
 		sections.forEach((section) => {
-			const showing = section.querySelector("[data-card]:not([hidden])") !== null;
-			section.hidden = !showing;
-			document.querySelector(`a[href="#${section.id}"]`).parentElement.hidden = !showing;
-			anyShowing = anyShowing || showing;
+			section.hidden = !section.querySelector("[data-card]:not([hidden])");
+			document.querySelector(`a[href="#${section.id}"]`).parentElement.hidden = section.hidden;
 		});
-		emptyNote.hidden = anyShowing;
+		document.querySelector(".empty-note").hidden = [...sections].some((section) => !section.hidden);
 	}
 
-	show.addEventListener("change", filterCards);
+	filter.addEventListener("change", filterCards);
 	showProgress();
 	tools.hidden = false; // only show progress and the filter when JavaScript works
 }
