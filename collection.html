@@ -28,10 +28,6 @@
 		<main id="content" class="wide" tabindex="-1">
 			<h1>Your Collection</h1>
 
-			<section class="intro" aria-label="Introduction">
-				<p>I have finished card checklists for Mega Evolution, Phantasmal Flames, Ascended Heroes, Perfect Order, Chaos Rising, Pitch Black, 30th Celebration, and Delta Reign: pick one of those sets to track every card in it. I am still working on lists for the other sets.</p>
-			</section>
-
 			<div class="sort-bar" hidden>
 				<label for="sort">Sort by</label>
 				<select id="sort">
@@ -43,7 +39,7 @@
 			</div>
 
 			<!-- Each set is one line: its release date and its name. The page builds the tiles and sorts them, so new sets can go anywhere in their series. -->
-			<!-- data-pages is the folder of checklist pages for a series. data-page links every tile in a series to one "coming soon" page. Leave both off for tiles without links. -->
+			<!-- data-pages is the folder of checklist pages for a series. data-page links every tile in a series to one "coming soon" page. Leave both off for tiles without links. A set with its own data-page links there instead, for sets that are done in a series that is not. -->
 			<div class="series-list">
 				<section class="series">
 					<h2><img src="images/series/mega-evolution/mega-evolution.webp" alt="" width="400" height="81"><span class="visually-hidden">Mega Evolution</span></h2>
@@ -84,8 +80,8 @@
 						<li data-release="2023-08-23">McDonald's 2023</li>
 						<li data-release="2023-08-11">Obsidian Flames</li>
 						<li data-release="2023-06-09">Paldea Evolved</li>
-						<li data-release="2023-03-31">Scarlet & Violet</li>
-						<li data-release="2023-01-06">SV Black Star Promos</li>
+						<li data-release="2023-03-31" data-page="sets/scarlet-violet/scarlet-violet.html">Scarlet & Violet</li>
+						<li data-release="2023-01-06" data-page="sets/scarlet-violet/sv-black-star-promos.html">SV Black Star Promos</li>
 					</ul>
 				</section>
 

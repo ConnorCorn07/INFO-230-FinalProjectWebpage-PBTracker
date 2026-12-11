@@ -28,7 +28,8 @@ const seriesList = document.querySelector(".series-list");
 		const release = set.dataset.release;
 
 		// Sets with a page become links. The rest are plain tiles.
-		const href = pages ? pages + fileName(name) + ".html" : comingSoon;
+		// A set with its own data-page links there, even in a series that still uses one "coming soon" page.
+		const href = set.dataset.page || (pages ? pages + fileName(name) + ".html" : comingSoon);
 		const tile = document.createElement(href ? "a" : "div");
 		tile.className = "set-tile";
 		if (href) tile.href = href;

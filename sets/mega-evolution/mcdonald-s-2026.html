@@ -4,14 +4,16 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta name="description" content="The McDonald's 2026 card checklist is coming soon to PBTracker.">
+		<meta name="description" content="Checklist for the McDonald's 2026 promo set in the Mega Evolution series. Track every card you own with PBTracker.">
 		<title>McDonald's 2026 - PBTracker</title>
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="../../style.css">
+		<link rel="stylesheet" href="../../css/set.css">
 		<script src="../../js/layout.js" defer></script>
+		<script src="../../js/set.js" defer></script>
 		<script src="../../script.js" defer></script>
 	</head>
 
@@ -23,14 +25,63 @@
 			</noscript>
 		</header>
 
-		<main id="content" tabindex="-1">
+		<main id="content" tabindex="-1" data-set="mcd26">
 			<h1>McDonald's 2026</h1>
 
-			<section class="intro" aria-label="About this page">
-				<p>McDonald's 2026 is a promo set in the Mega Evolution series, released November 10, 2026. I am still working on the card checklist for this set.</p>
-				<p>Until then, you can track every card in the main sets of this series, like <a href="mega-evolution.html">Mega Evolution</a>, <a href="chaos-rising.html">Chaos Rising</a>, or <a href="delta-reign.html">Delta Reign</a>.</p>
+			<section class="intro" aria-label="About this set">
+				<p>McDonald's 2026 is a promo set in the Mega Evolution series, released November 10, 2026. The cards came in McDonald's Happy Meals. This checklist covers the whole set: <span class="total-count">15</span> cards.</p>
+				<p>Use the plus and minus buttons to change how many copies of each card you own. Cards you own get a colored outline.</p>
+				<p class="source-note">Card list from Pokellector.</p>
 				<p><a href="../../collection.html">Back to your collection</a></p>
 			</section>
+
+			<div class="tracker-tools" hidden>
+				<p class="progress-text">You own <output class="owned-count">0</output> of <span class="total-count">15</span> cards (<output class="owned-percent">0%</output>).</p>
+				<progress class="set-progress" max="15" value="0" aria-label="McDonald's 2026 progress"></progress>
+
+				<div class="filter-bar">
+					<label for="show">Show</label>
+					<select id="show">
+						<option value="all">All cards</option>
+						<option value="need">Cards I still need</option>
+						<option value="own">Cards I own</option>
+					</select>
+				</div>
+			</div>
+
+			<noscript>
+				<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
+			</noscript>
+
+			<nav class="section-links" aria-label="Parts of this set">
+				<ul class="nav-group"></ul>
+			</nav>
+
+			<section class="tracker-section" id="main-cards">
+				<h2>Cards</h2>
+				<p>Every card in the set.</p>
+
+				<ul class="card-grid">
+					<li>001/015 | Decidueye | Promo</li>
+					<li>002/015 | Chandelure | Promo</li>
+					<li>003/015 | Palafin | Promo</li>
+					<li>004/015 | Pikachu | Promo</li>
+					<li>005/015 | Mimikyu | Promo</li>
+					<li>006/015 | Lucario | Promo</li>
+					<li>007/015 | Hawlucha | Promo</li>
+					<li>008/015 | Tyranitar | Promo</li>
+					<li>009/015 | Absol | Promo</li>
+					<li>010/015 | Zoroark | Promo</li>
+					<li>011/015 | Metagross | Promo</li>
+					<li>012/015 | Jirachi | Promo</li>
+					<li>013/015 | Eevee | Promo</li>
+					<li>014/015 | Snorlax | Promo</li>
+					<li>015/015 | Wooloo | Promo</li>
+				</ul>
+
+				<p class="to-top"><a href="#content">Back to the top</a></p>
+			</section>
+			<p class="empty-note" hidden>No cards match this filter.</p>
 		</main>
 
 		<footer class="site-footer"></footer>
