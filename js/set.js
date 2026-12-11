@@ -8,7 +8,7 @@
 // Changing how this is made would lose saved counts, so leave it as is.
 function idPart(text) {
 	return text.replace(/&/g, " and ").replace(/♀/g, " f").replace(/♂/g, " m")
-		.normalize("NFD").replace(/[̀-ͯ]/g, "")
+		.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
 		.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 

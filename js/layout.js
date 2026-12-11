@@ -1,5 +1,7 @@
 "use strict";
-// so "../../layout.js" gives "../../" and "layout.js" gives "".
+
+// Path back to the site root, worked out from this script's src.
+// So "../../js/layout.js" gives "../../" and "js/layout.js" gives "".
 const ROOT = document.currentScript.getAttribute("src").replace("js/layout.js", "");
 
 const GITHUB_URL = "https://github.com/ConnorCorn07/INFO-230-FinalProjectWebpage-PBTracker";
@@ -19,14 +21,8 @@ const NAV_RIGHT = [
 	{ text: "Contact Me", href: "contact.html" },
 ];
 
-// Footer menu
-const NAV_FOOTER = [
-	{ text: "Collection", href: "collection.html" },
-	{ text: "About", href: "about.html" },
-	{ text: "FAQs", href: "faqs.html" },
-	{ text: "Contact Me", href: "contact.html" },
-	{ text: "GitHub", href: GITHUB_URL, label: "PBTracker on GitHub" },
-];
+// Footer menu: the header links without the logo and Donate, with GitHub moved to the end
+const NAV_FOOTER = [NAV_LEFT[1], ...NAV_RIGHT.slice(1), NAV_RIGHT[0]];
 
 const FOOTER_TEXT = `
 	<p>© 2026 Corn Systems. PBTracker is free and open source under the MIT License.</p>

@@ -7,7 +7,7 @@ const SORT_KEY = "pbtracker-sort";
 
 // Turns "Delta Reign" into "delta-reign" and "Pokémon GO" into "pokemon-go", to match the page file names.
 function fileName(name) {
-	return name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+	return name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
 // "2026-11-06" becomes "Nov 6, 2026". UTC keeps the date from slipping a day in other time zones.
@@ -19,22 +19,30 @@ const seriesList = document.querySelector(".series-list");
 
 [...seriesList.children].forEach((series) => {
 	const list = series.querySelector(".card-grid");
-	const pages = list.dataset.pages; // only series with checklist pages have this
+	const pages = list.dataset.pages; // folder with one checklist page per set
+	const comingSoon = list.dataset.page; // or one "coming soon" page for the whole series
 
 	[...list.children].forEach((set) => {
 		const name = set.textContent.trim();
 		const release = set.dataset.release;
 
-		// Sets with a checklist page become links. The rest are plain tiles.
-		const tile = document.createElement(pages ? "a" : "div");
+		// Sets with a page become links. The rest are plain tiles.
+		const href = pages ? pages + fileName(name) + ".html" : comingSoon;
+		const tile = document.createElement(href ? "a" : "div");
 		tile.className = "set-tile";
-		if (pages) tile.href = pages + fileName(name) + ".html";
+		if (href) tile.href = href;
 
+		// Each set's logo is named after it, like "delta-reign.webp". Sets that are still to come say "Coming" instead of "Released".
+		const date = new Date(release);
 		tile.innerHTML = `
-			<img src="images/set-placeholder.webp" alt="" width="600" height="400">
+			<img src="images/series/set_logos/${fileName(name)}.webp" alt="" width="600" height="400" loading="lazy">
 			<span class="set-name"></span>
-			<span class="set-note">Released <time datetime="${release}">${dateFormat.format(new Date(release))}</time></span>`;
+			<span class="set-note">${date > new Date() ? "Coming" : "Released"} <time datetime="${release}">${dateFormat.format(date)}</time></span>`;
 		tile.querySelector(".set-name").textContent = name; // set as text, so names like "Sun & Moon" show exactly as typed
+
+		// Sets without a logo yet show the placeholder.
+		const logo = tile.querySelector("img");
+		logo.addEventListener("error", () => (logo.src = "images/set-placeholder.webp"), { once: true });
 
 		set.dataset.name = name;
 		set.replaceChildren(tile);

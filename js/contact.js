@@ -1,11 +1,12 @@
 "use strict";
 
 const contactForm = document.querySelector(".contact-form");
+const field = (id) => contactForm.querySelector("#" + id);
 
-const topic = contactForm.querySelector("#topic");
-const setField = contactForm.querySelector("#set-field");
-const message = contactForm.querySelector("#message");
-const charCount = contactForm.querySelector("#message-count");
+const topic = field("topic");
+const setField = field("set-field");
+const message = field("message");
+const charCount = field("message-count");
 const errorSummary = contactForm.querySelector(".error-summary");
 const success = document.querySelector(".form-success");
 
@@ -39,30 +40,28 @@ const checks = {
 	},
 };
 
+const FIELDS = Object.keys(checks);
+
 // Show or clear the error under one field. Returns true when it is valid.
 function checkField(id) {
-	const input = contactForm.querySelector("#" + id);
-	const error = contactForm.querySelector("#" + id + "-error");
-	const problem = checks[id](input.value.trim());
+	const problem = checks[id](field(id).value.trim());
+	const error = field(id + "-error");
 
 	error.textContent = problem;
 	error.hidden = problem === "";
-	input.setAttribute("aria-invalid", problem !== "");
+	field(id).setAttribute("aria-invalid", problem !== "");
 	return problem === "";
 }
+
+// Clicking Send or Clear makes the field lose focus first. Skipping that check stops
+// a new error message from pushing the button down before the click lands.
 let pressingButton = false;
-contactForm.querySelector(".form-buttons").addEventListener("pointerdown", () => {
-	pressingButton = true;
-});
-document.addEventListener("pointerup", () => {
-	setTimeout(() => {
-		pressingButton = false;
-	});
-});
+contactForm.querySelector(".form-buttons").addEventListener("pointerdown", () => (pressingButton = true));
+document.addEventListener("pointerup", () => setTimeout(() => (pressingButton = false)));
 
 // Errors show up once you leave a field, then update as you fix it.
-Object.keys(checks).forEach((id) => {
-	const input = contactForm.querySelector("#" + id);
+FIELDS.forEach((id) => {
+	const input = field(id);
 	input.addEventListener("blur", () => {
 		if (!pressingButton && input.value.trim() !== "") checkField(id);
 	});
@@ -89,44 +88,41 @@ message.addEventListener("input", updateCount);
 contactForm.addEventListener("submit", (event) => {
 	event.preventDefault(); // there is no server yet, so the page handles it
 
-	const bad = Object.keys(checks).filter((id) => !checkField(id));
+	const bad = FIELDS.filter((id) => !checkField(id));
+	errorSummary.hidden = bad.length === 0;
 
-	if (bad.length > 0) {
-		// list every problem at the top, each one linking to its field.
-		const list = errorSummary.querySelector("ul");
-		list.replaceChildren();
-		bad.forEach((id) => {
-			const item = document.createElement("li");
-			const link = document.createElement("a");
-			link.href = "#" + id;
-			link.textContent = contactForm.querySelector("#" + id + "-error").textContent;
-			link.addEventListener("click", (clickEvent) => {
-				clickEvent.preventDefault();
-				contactForm.querySelector("#" + id).focus();
-			});
-			item.append(link);
-			list.append(item);
-		});
-		errorSummary.hidden = false;
-		errorSummary.focus();
+	if (bad.length === 0) {
+		showSuccess();
 		return;
 	}
 
-	errorSummary.hidden = true;
-	showSuccess();
+	// list every problem at the top, each one linking to its field.
+	const items = bad.map((id) => {
+		const item = document.createElement("li");
+		const link = document.createElement("a");
+		link.href = "#" + id;
+		link.textContent = field(id + "-error").textContent;
+		link.addEventListener("click", (clickEvent) => {
+			clickEvent.preventDefault();
+			field(id).focus();
+		});
+		item.append(link);
+		return item;
+	});
+	errorSummary.querySelector("ul").replaceChildren(...items);
+	errorSummary.focus();
 });
 
 // wwap the form for a thank you note that repeats back what was written.
 function showSuccess() {
-	const topicText = topic.options[topic.selectedIndex].text;
 	const rows = [
-		["Name", contactForm.querySelector("#name").value.trim()],
-		["Email", contactForm.querySelector("#email").value.trim()],
-		["Topic", topicText],
+		["Name", field("name").value.trim()],
+		["Email", field("email").value.trim()],
+		["Topic", topic.options[topic.selectedIndex].text],
 	];
-	if (topic.value === "set") rows.push(["Set", contactForm.querySelector("#set-name").value.trim()]);
+	if (topic.value === "set") rows.push(["Set", field("set-name").value.trim()]);
 	rows.push(["Message", message.value.trim()]);
-	rows.push(["Set updates", contactForm.querySelector("#updates").checked ? "Yes, please" : "No thanks"]);
+	rows.push(["Set updates", field("updates").checked ? "Yes, please" : "No thanks"]);
 
 	// textContent keeps anything typd  from being read as HTML.
 	const summary = success.querySelector(".success-summary");
@@ -146,11 +142,12 @@ function showSuccess() {
 }
 
 // Clearing the form also clears every error and the counter.
+// It waits a moment because the fields are only emptied after this event runs.
 contactForm.addEventListener("reset", () => {
 	setTimeout(() => {
-		Object.keys(checks).forEach((id) => {
-			contactForm.querySelector("#" + id).removeAttribute("aria-invalid");
-			contactForm.querySelector("#" + id + "-error").hidden = true;
+		FIELDS.forEach((id) => {
+			field(id).removeAttribute("aria-invalid");
+			field(id + "-error").hidden = true;
 		});
 		errorSummary.hidden = true;
 		setField.hidden = true;
@@ -162,7 +159,7 @@ success.querySelector(".send-another").addEventListener("click", () => {
 	contactForm.reset();
 	success.hidden = true;
 	contactForm.hidden = false;
-	contactForm.querySelector("#name").focus();
+	field("name").focus();
 });
 
 updateCount();
