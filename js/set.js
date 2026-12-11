@@ -9,6 +9,9 @@ function idPart(text) {
 }
 
 const setCode = document.querySelector("main").dataset.set;
+// A page with data-images has a folder of card pictures, each named after its card number, like "001-015.webp". Pages without it show the placeholder.
+const imageFolder = document.querySelector("main").dataset.images;
+const placeholder = "../../images/card-placeholder.webp";
 const sectionLinks = document.querySelector(".section-links .nav-group");
 let total = 0;
 
@@ -19,11 +22,13 @@ document.querySelectorAll(".tracker-section").forEach((section) => {
 		const [number, name, version] = card.textContent.split("|").map((part) => part.trim());
 		const label = `${name}, ${number}, ${version}`;
 
+		const picture = imageFolder ? imageFolder + idPart(number) + ".webp" : placeholder;
+
 		card.className = "card";
 		card.dataset.card = [setCode, number, name, version].map(idPart).join("-");
 		card.innerHTML = `
 			<figure>
-				<img src="../../images/card-placeholder.webp" alt="" width="630" height="880" loading="lazy">
+				<img src="${picture}" alt="" width="630" height="880" loading="lazy">
 				<figcaption></figcaption>
 			</figure>
 			<p class="card-info">
@@ -38,6 +43,8 @@ document.querySelectorAll(".tracker-section").forEach((section) => {
 
 		// Text is filled in separately, so names like "Tate & Liza's Training" show exactly as typed.
 		card.querySelector("figcaption").textContent = name;
+		const img = card.querySelector("img");
+		img.addEventListener("error", () => (img.src = placeholder), { once: true }); // missing picture: show the placeholder
 		card.querySelector(".card-number").textContent = number;
 		card.querySelector(".card-variant").textContent = version;
 		card.querySelector(".plus").setAttribute("aria-label", "Add one " + label);
