@@ -1,7 +1,7 @@
 /* Set checklist pages: progress, filter, and card details */
 
 .progress-text { margin: 0 0 0.5rem; }
-.set-progress { display: block; width: 100%; max-width: 30rem; margin-bottom: 1.25rem; accent-color: var(--owned); }
+.set-progress { display: block; width: 100%; max-width: 30rem; margin-bottom: 1.25rem; accent-color: var(--progress); }
 .section-links { margin-bottom: 2.5rem; }
 .tracker-section .card-grid { margin-top: 1.5rem; }
 .source-note { font-style: italic; }

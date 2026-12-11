@@ -42,6 +42,11 @@
 .error-summary-title { margin: 0 0 0.5rem; }
 .error-summary ul { margin: 0; }
 
+/* dark mode alerts are crimson; crimson text is too dark to read on the panel, so errors sit on a crimson tag */
+[data-theme="dark"] .field-error { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 0.4rem; color: var(--cream); background-color: var(--crimson); }
+[data-theme="dark"] .error-summary-title { color: var(--cream); }
+[data-theme="dark"] .required-star { color: var(--lavender); }
+
 /* label on the left, answer on the right */
 .success-summary { display: grid; grid-template-columns: max-content 1fr; gap: 0.4rem 1rem; }
 .success-summary dt { font-weight: 700; }

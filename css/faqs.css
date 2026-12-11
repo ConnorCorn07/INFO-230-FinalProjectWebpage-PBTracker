@@ -21,6 +21,7 @@
 .faq summary::after { content: "+"; font: 700 1.4rem/1 var(--font-ui); }
 .faq[open] summary::after { content: "\2212"; }
 .faq summary:hover { color: var(--black); background-color: var(--lavender); border-radius: 0.6rem; }
+[data-theme="dark"] .faq summary:hover { color: var(--cream); background-color: var(--violet); }
 .faq[open] summary { border-bottom: 2px solid var(--line); border-radius: 0.6rem 0.6rem 0 0; }
 .faq-answer { padding: 0.9rem 1.1rem 0.25rem; }
 .faq-answer p { margin: 0 0 0.75rem; }

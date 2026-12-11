@@ -21,6 +21,7 @@
 	--link: var(--purple);
 	--link-hover: var(--crimson);
 	--owned: var(--purple);
+	--progress: var(--owned);
 	--focus: var(--purple);
 	--glow: var(--lavender);
 	--warn: var(--deep-red);
@@ -34,17 +35,18 @@
 	--bg: #5E1F16;
 	--text: var(--cream);
 	--panel: #3A130D;
-	--nav: #26100B;
-	--footer: #26100B;
+	--nav: var(--midnight);
+	--footer: var(--black);
 	--box: #26100B;
 	--box-text: var(--cream);
 	--line: var(--lavender);
 	--link: var(--lavender);
 	--link-hover: #fff;
 	--owned: var(--sun);
+	--progress: var(--lavender);
 	--focus: var(--cream);
 	--glow: var(--purple);
-	--warn: var(--sun);
+	--warn: var(--crimson);
 }
 
 /* Base */
@@ -157,6 +159,7 @@ main {
 }
 
 .pill:hover { color: var(--black); background-color: var(--lavender); }
+[data-theme="dark"] .pill:hover { color: #fff; background-color: var(--violet); }
 .pill[aria-current="page"] { background-color: var(--deep-red); border-color: var(--crimson); text-decoration: underline; }
 .pill-logo { background-color: var(--black); letter-spacing: 0.08em; }
 
@@ -167,6 +170,8 @@ main {
 	color: var(--black);
 	background-color: var(--lavender);
 }
+
+[data-theme="dark"] .pill-count { color: #fff; background-color: var(--deep-red); }
 
 /* Sun and moon switch, just right of the nav (above it on smaller screens) */
 
@@ -252,6 +257,7 @@ main {
 
 .qty .minus { background-color: var(--deep-red); }
 .qty button:hover { background-color: var(--crimson); }
+[data-theme="dark"] .qty button:hover { background-color: var(--violet); }
 .count { min-width: 2ch; font: 700 1.25rem/1.5 var(--font-ui); }
 
 /* Sort and filter menus (collection and set pages) */
