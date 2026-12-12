@@ -1,32 +1,96 @@
-/* Collection page: set tiles */
+/* Collection page: one row per set, logo on the left and its details on the right */
 
-.set-tile {
-	display: block;
-	height: 100%;
-	padding: 0.75rem;
-	border: 3px solid var(--line);
-	border-radius: var(--radius);
-	color: var(--box-text);
-	background-color: var(--box);
-	text-align: center;
-	text-decoration: none;
-	transition: transform 0.2s;
+/* title on the left, Sort by and Favorites on the right */
+.collection-head {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	margin-bottom: 2rem;
 }
 
-/* set tiles lift up when hovered or focused */
-.set-tile:hover, .set-tile:focus-visible { color: var(--box-text); transform: translateY(-0.3rem); }
+.collection-head h1 { margin: 0; }
+.collection-head .sort-bar { margin: 0; }
 
-/* logos keep their shape inside the tile */
-.set-tile img { aspect-ratio: 3 / 2; object-fit: contain; }
+/* Favorites button looks pressed while only favorites are showing */
+.favorites-filter[aria-pressed="true"] { border-color: var(--sun); background-color: var(--deep-red); }
+
+.empty-note { font-family: var(--font-ui); font-weight: 700; }
 
 /* series logo in place of the heading text */
 .series h2 img { width: auto; max-width: 100%; height: 4.5rem; }
 
-.set-name { display: block; margin-top: 0.5rem; font-family: var(--font-ui); font-size: 1.1rem; font-weight: 700; }
-.set-note { display: block; font-size: 0.95rem; }
+.set-list {
+	display: grid;
+	gap: 1.25rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
 
-/* the page gets wider on big screens so more sets fit in a row */
-@media (width > 48rem) {
-	.wide { max-width: 120rem; }
-	.wide .card-grid { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1.25rem; }
+/* the star sits in the row's top right corner */
+.set-list > li { position: relative; }
+
+.set-tile {
+	display: grid;
+	grid-template-columns: 15rem 1fr;
+	align-items: center;
+	gap: 1.5rem;
+	padding: 1rem 4.5rem 1rem 1rem;
+	border: 3px solid var(--line);
+	border-radius: var(--radius);
+	color: var(--box-text);
+	background-color: var(--box);
+	text-decoration: none;
+	transition: transform 0.2s;
+}
+
+/* rows lift up when hovered or focused */
+.set-tile:hover, .set-tile:focus-visible { color: var(--box-text); transform: translateY(-0.2rem); }
+
+/* the logo gets its own box, with a line between it and the details */
+.set-logo {
+	display: block;
+	padding-right: 1.5rem;
+	border-right: 2px solid var(--line);
+}
+
+/* logos keep their shape inside the box */
+.set-logo img { aspect-ratio: 3 / 2; object-fit: contain; }
+
+.set-info { display: flex; flex-direction: column; gap: 0.35rem; }
+.set-name { font-family: var(--font-ui); font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
+.set-note { font-family: var(--font-ui); font-size: 1rem; font-weight: 600; color: var(--link); }
+.set-about { max-width: 60ch; }
+
+.favorite-button {
+	position: absolute;
+	top: 0.75rem;
+	right: 0.75rem;
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	padding: 0;
+	border: 2px solid var(--line);
+	border-radius: 50%;
+	color: var(--line);
+	background-color: var(--panel);
+	cursor: pointer;
+}
+
+.favorite-button svg { width: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.favorite-button:hover { border-color: var(--sun); color: var(--sun); }
+
+/* favorite sets get a filled gold star */
+.favorite-button[aria-pressed="true"] { border-color: var(--sun); color: var(--sun); }
+.favorite-button[aria-pressed="true"] svg { fill: currentColor; }
+
+/* smaller screens: the logo sits above the details */
+@media (max-width: 40rem) {
+	.set-tile { grid-template-columns: 1fr; gap: 1rem; padding: 1rem; }
+	.set-logo { max-width: 16rem; margin: 0 auto; padding: 0 0 1rem; border-right: none; border-bottom: 2px solid var(--line); }
+	.set-info { padding-right: 0; text-align: center; align-items: center; }
+	.set-name { padding: 0 2.5rem; }
 }

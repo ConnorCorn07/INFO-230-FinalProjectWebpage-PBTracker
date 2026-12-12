@@ -25,135 +25,140 @@
 			</noscript>
 		</header>
 
-		<main id="content" class="wide" tabindex="-1">
-			<h1>Your Collection</h1>
+		<main id="content" tabindex="-1">
+			<div class="collection-head">
+				<h1>Your Collection</h1>
 
-			<div class="sort-bar" hidden>
-				<label for="sort">Sort by</label>
-				<select id="sort">
-					<option value="release-desc">Release date (newest first)</option>
-					<option value="release-asc">Release date (oldest first)</option>
-					<option value="name-asc">Name (A to Z)</option>
-					<option value="name-desc">Name (Z to A)</option>
-				</select>
+				<div class="sort-bar" hidden>
+					<label for="sort">Sort by</label>
+					<select id="sort">
+						<option value="release-desc">Release date (newest first)</option>
+						<option value="release-asc">Release date (oldest first)</option>
+						<option value="name-asc">Name (A to Z)</option>
+						<option value="name-desc">Name (Z to A)</option>
+					</select>
+					<button type="button" class="pill favorites-filter" aria-pressed="false">Favorites</button>
+				</div>
 			</div>
 
-			<!-- Each set is one line: its release date and its name. The page builds the tiles and sorts them, so new sets can go anywhere in their series. -->
+			<p class="empty-note" hidden>No favorite sets yet. Press the star on a set to add it to your favorites.</p>
+
+			<!-- Each set is one line: its release date, a one sentence backstory (data-about), and its name. The page builds the rows and sorts them, so new sets can go anywhere in their series. -->
 			<!-- data-pages is the folder of checklist pages for a series. data-page links every tile in a series to one "coming soon" page. Leave both off for tiles without links. A set with its own data-page links there instead, for sets that are done in a series that is not. -->
 			<div class="series-list">
 				<section class="series">
 					<h2><img src="images/series/mega-evolution/mega-evolution.webp" alt="" width="400" height="81"><span class="visually-hidden">Mega Evolution</span></h2>
-					<ul class="card-grid" data-pages="sets/mega-evolution/">
-						<li data-release="2027-02-06">Flowing Fists</li>
-						<li data-release="2026-11-10">McDonald's 2026</li>
-						<li data-release="2026-11-06">Delta Reign</li>
-						<li data-release="2026-09-16">30th Celebration</li>
-						<li data-release="2026-07-17">Pitch Black</li>
-						<li data-release="2026-05-22">Chaos Rising</li>
-						<li data-release="2026-03-27">Perfect Order</li>
-						<li data-release="2026-01-30">Ascended Heroes</li>
-						<li data-release="2025-11-14">Phantasmal Flames</li>
-						<li data-release="2025-09-26">Mega Evolution</li>
-						<li data-release="2025-09-26">Mega Evolution Black Star Promos</li>
+					<ul class="set-list" data-pages="sets/mega-evolution/">
+						<li data-release="2027-02-06" data-about="This set debuts Z Mega Evolutions, led by Mega Lucario Z.">Flowing Fists</li>
+						<li data-release="2026-11-10" data-about="A 15-card promo set handed out two cards at a time in McDonald's Happy Meals.">McDonald's 2026</li>
+						<li data-release="2026-11-06" data-about="This set is based around Mega Rayquaza.">Delta Reign</li>
+						<li data-release="2026-09-16" data-about="This all-holo set celebrates 30 years of Pokémon, with reprints of 30 classic cards.">30th Celebration</li>
+						<li data-release="2026-07-17" data-about="This set is based around Mega Darkrai, with Mega Zeraora as its rival.">Pitch Black</li>
+						<li data-release="2026-05-22" data-about="This set is based around Mega Greninja and Mega Floette causing chaos in Lumiose City.">Chaos Rising</li>
+						<li data-release="2026-03-27" data-about="This set is based around Mega Zygarde keeping the peace in Lumiose City.">Perfect Order</li>
+						<li data-release="2026-01-30" data-about="This huge special set celebrates the stars of Scarlet &amp; Violet alongside new Megas like Mega Dragonite.">Ascended Heroes</li>
+						<li data-release="2025-11-14" data-about="This set is based around Mega Charizard X.">Phantasmal Flames</li>
+						<li data-release="2025-09-26" data-about="The first set of the series, based around Mega Lucario and Mega Gardevoir.">Mega Evolution</li>
+						<li data-release="2025-09-26" data-about="Promo cards from boxes, events, and other Mega Evolution products.">Mega Evolution Black Star Promos</li>
 					</ul>
 				</section>
 
 				<section class="series">
 					<h2><img src="images/series/scarlet-violet/scarlet-violet.webp" alt="" width="400" height="114"><span class="visually-hidden">Scarlet & Violet</span></h2>
-					<ul class="card-grid" data-page="sets/scarlet-violet/placeholder.html">
-						<li data-release="2025-07-18">White Flare</li>
-						<li data-release="2025-07-18">Black Bolt</li>
-						<li data-release="2025-05-30">Destined Rivals</li>
-						<li data-release="2025-03-28">Journey Together</li>
-						<li data-release="2025-01-21">McDonald's 2025</li>
-						<li data-release="2025-01-17">Prismatic Evolutions</li>
-						<li data-release="2024-11-08">Surging Sparks</li>
-						<li data-release="2024-09-13">Stellar Crown</li>
-						<li data-release="2024-09-06">Trick or Trade 2024</li>
-						<li data-release="2024-08-02">Shrouded Fable</li>
-						<li data-release="2024-05-24">Twilight Masquerade</li>
-						<li data-release="2024-03-22">Temporal Forces</li>
-						<li data-release="2024-01-26">Paldean Fates</li>
-						<li data-release="2023-11-03">Paradox Rift</li>
-						<li data-release="2023-09-22">151</li>
-						<li data-release="2023-09-01">Trick or Trade 2023</li>
-						<li data-release="2023-08-23">McDonald's 2023</li>
-						<li data-release="2023-08-11">Obsidian Flames</li>
-						<li data-release="2023-06-09">Paldea Evolved</li>
-						<li data-release="2023-03-31" data-page="sets/scarlet-violet/scarlet-violet.html">Scarlet & Violet</li>
-						<li data-release="2023-01-06" data-page="sets/scarlet-violet/sv-black-star-promos.html">SV Black Star Promos</li>
+					<ul class="set-list" data-page="sets/scarlet-violet/placeholder.html">
+						<li data-release="2025-07-18" data-about="This set is based around Reshiram and the Pokémon of Unova.">White Flare</li>
+						<li data-release="2025-07-18" data-about="This set is based around Zekrom and the Pokémon of Unova.">Black Bolt</li>
+						<li data-release="2025-05-30" data-about="This set brings back Team Rocket's Pokémon, led by Team Rocket's Mewtwo.">Destined Rivals</li>
+						<li data-release="2025-03-28" data-about="This set brings back Trainer's Pokémon, like N's Zoroark and Lillie's Clefairy.">Journey Together</li>
+						<li data-release="2025-01-21" data-about="A small Happy Meal promo set built around Dragon-type Pokémon.">McDonald's 2025</li>
+						<li data-release="2025-01-17" data-about="This special set is based around Eevee and its evolutions.">Prismatic Evolutions</li>
+						<li data-release="2024-11-08" data-about="This set is based around Pikachu ex and Tera Pokémon from Paldea.">Surging Sparks</li>
+						<li data-release="2024-09-13" data-about="This set is based around Terapagos and Stellar Tera Pokémon.">Stellar Crown</li>
+						<li data-release="2024-09-06" data-about="A Halloween mini set made to hand out in place of candy.">Trick or Trade 2024</li>
+						<li data-release="2024-08-02" data-about="This special set is based around Pecharunt and the Loyal Three of Kitakami.">Shrouded Fable</li>
+						<li data-release="2024-05-24" data-about="This set is based around Ogerpon and its masks from Kitakami.">Twilight Masquerade</li>
+						<li data-release="2024-03-22" data-about="This set is based around Walking Wake and Iron Leaves, and brings back ACE SPEC cards.">Temporal Forces</li>
+						<li data-release="2024-01-26" data-about="This special set is based around Shiny Pokémon from Paldea.">Paldean Fates</li>
+						<li data-release="2023-11-03" data-about="This set is based around Paradox Pokémon like Roaring Moon and Iron Valiant.">Paradox Rift</li>
+						<li data-release="2023-09-22" data-about="This special set is based around the original 151 Pokémon from Kanto.">151</li>
+						<li data-release="2023-09-01" data-about="A Halloween mini set made to hand out in place of candy.">Trick or Trade 2023</li>
+						<li data-release="2023-08-23" data-about="A small promo set that came in McDonald's Happy Meals.">McDonald's 2023</li>
+						<li data-release="2023-08-11" data-about="This set is based around a Darkness Tera Charizard ex.">Obsidian Flames</li>
+						<li data-release="2023-06-09" data-about="This set is based around Meowscarada, Skeledirge, and Quaquaval, the evolved Paldea starters.">Paldea Evolved</li>
+						<li data-release="2023-03-31" data-page="sets/scarlet-violet/scarlet-violet.html" data-about="The first set of the series, based around Koraidon and Miraidon.">Scarlet & Violet</li>
+						<li data-release="2023-01-06" data-page="sets/scarlet-violet/sv-black-star-promos.html" data-about="Promo cards from boxes, events, and other Scarlet &amp; Violet products.">SV Black Star Promos</li>
 					</ul>
 				</section>
 
 				<section class="series">
 					<h2><img src="images/series/sword-shield/sword-shield.webp" alt="" width="400" height="78"><span class="visually-hidden">Sword & Shield</span></h2>
-					<ul class="card-grid" data-page="sets/sword-shield/placeholder.html">
-						<li data-release="2023-01-20">Crown Zenith</li>
-						<li data-release="2022-11-11">Silver Tempest</li>
-						<li data-release="2022-09-09">Lost Origin</li>
-						<li data-release="2022-09-01">Trick or Trade</li>
-						<li data-release="2022-08-03">McDonald's 2022</li>
-						<li data-release="2022-07-01">Pokémon GO</li>
-						<li data-release="2022-05-27">Astral Radiance</li>
-						<li data-release="2022-02-25">Brilliant Stars</li>
-						<li data-release="2021-11-12">Fusion Strike</li>
-						<li data-release="2021-10-08">Celebrations</li>
-						<li data-release="2021-08-27">Evolving Skies</li>
-						<li data-release="2021-06-18">Chilling Reign</li>
-						<li data-release="2021-03-19">Battle Styles</li>
-						<li data-release="2021-02-19">Shining Fates</li>
-						<li data-release="2021-02-09">McDonald's 25th Anniversary</li>
-						<li data-release="2020-11-13">Vivid Voltage</li>
-						<li data-release="2020-09-25">Champion's Path</li>
-						<li data-release="2020-08-14">Darkness Ablaze</li>
-						<li data-release="2020-05-01">Rebel Clash</li>
-						<li data-release="2020-02-07">Sword & Shield</li>
-						<li data-release="2019-11-15">SWSH Black Star Promos</li>
+					<ul class="set-list" data-page="sets/sword-shield/placeholder.html">
+						<li data-release="2023-01-20" data-about="This special set closes out the series and is based around Zacian and Zamazenta.">Crown Zenith</li>
+						<li data-release="2022-11-11" data-about="This set is based around Lugia VSTAR.">Silver Tempest</li>
+						<li data-release="2022-09-09" data-about="This set is based around Giratina and the Lost Zone.">Lost Origin</li>
+						<li data-release="2022-09-01" data-about="A Halloween mini set made to hand out in place of candy.">Trick or Trade</li>
+						<li data-release="2022-08-03" data-about="A small promo set that came in McDonald's Happy Meals.">McDonald's 2022</li>
+						<li data-release="2022-07-01" data-about="This special set is based around the Pokémon GO mobile game.">Pokémon GO</li>
+						<li data-release="2022-05-27" data-about="This set is based around Origin Forme Dialga and Palkia from Hisui.">Astral Radiance</li>
+						<li data-release="2022-02-25" data-about="This set is based around Arceus and introduced VSTAR Pokémon.">Brilliant Stars</li>
+						<li data-release="2021-11-12" data-about="This set is based around Mew and Genesect and the new Fusion Strike style.">Fusion Strike</li>
+						<li data-release="2021-10-08" data-about="This special set celebrated Pokémon's 25th anniversary with reprints of classic cards.">Celebrations</li>
+						<li data-release="2021-08-27" data-about="This set is based around Rayquaza and the Eeveelutions.">Evolving Skies</li>
+						<li data-release="2021-06-18" data-about="This set is based around Calyrex and its Ice Rider and Shadow Rider forms.">Chilling Reign</li>
+						<li data-release="2021-03-19" data-about="This set is based around Urshifu and its Single Strike and Rapid Strike styles.">Battle Styles</li>
+						<li data-release="2021-02-19" data-about="This special set is based around Shiny Pokémon from Galar.">Shining Fates</li>
+						<li data-release="2021-02-09" data-about="A Happy Meal promo set with Pikachu and the starter Pokémon from every region.">McDonald's 25th Anniversary</li>
+						<li data-release="2020-11-13" data-about="This set is based around Pikachu VMAX and introduced Amazing Rare cards.">Vivid Voltage</li>
+						<li data-release="2020-09-25" data-about="This special set follows the Galar Gym Challenge, with Charizard VMAX as its star.">Champion's Path</li>
+						<li data-release="2020-08-14" data-about="This set is based around Charizard VMAX and Eternatus VMAX.">Darkness Ablaze</li>
+						<li data-release="2020-05-01" data-about="This set is based around Dragapult and Toxtricity in their Dynamax forms.">Rebel Clash</li>
+						<li data-release="2020-02-07" data-about="The first set of the series, based around Zacian and Zamazenta.">Sword & Shield</li>
+						<li data-release="2019-11-15" data-about="Promo cards from boxes, events, and other Sword &amp; Shield products.">SWSH Black Star Promos</li>
 					</ul>
 				</section>
 
 				<section class="series">
 					<h2><img src="images/series/sun-moon/sun-moon.webp" alt="" width="400" height="92"><span class="visually-hidden">Sun & Moon</span></h2>
-					<ul class="card-grid" data-page="sets/sun-moon/placeholder.html">
-						<li data-release="2019-11-01">Cosmic Eclipse</li>
-						<li data-release="2019-08-23">Hidden Fates</li>
-						<li data-release="2019-08-02">Unified Minds</li>
-						<li data-release="2019-05-03">Unbroken Bonds</li>
-						<li data-release="2019-04-05">Detective Pikachu</li>
-						<li data-release="2019-02-01">Team Up</li>
-						<li data-release="2018-11-02">Lost Thunder</li>
-						<li data-release="2018-09-07">Dragon Majesty</li>
-						<li data-release="2018-08-03">Celestial Storm</li>
-						<li data-release="2018-05-04">Forbidden Light</li>
-						<li data-release="2018-02-02">Ultra Prism</li>
-						<li data-release="2017-11-03">Crimson Invasion</li>
-						<li data-release="2017-10-06">Shining Legends</li>
-						<li data-release="2017-08-04">Burning Shadows</li>
-						<li data-release="2017-05-05">Guardians Rising</li>
-						<li data-release="2017-02-03">Sun & Moon</li>
-						<li data-release="2017-02-03">SM Black Star Promos</li>
+					<ul class="set-list" data-page="sets/sun-moon/placeholder.html">
+						<li data-release="2019-11-01" data-about="This set closes out the series with TAG TEAM Pokémon like Arceus &amp; Dialga &amp; Palkia GX.">Cosmic Eclipse</li>
+						<li data-release="2019-08-23" data-about="This special set is based around Shiny Pokémon and the Pokémon of Kanto.">Hidden Fates</li>
+						<li data-release="2019-08-02" data-about="This set is based around TAG TEAM Pokémon like Mewtwo &amp; Mew GX.">Unified Minds</li>
+						<li data-release="2019-05-03" data-about="This set is based around TAG TEAM Pokémon like Reshiram &amp; Charizard GX.">Unbroken Bonds</li>
+						<li data-release="2019-04-05" data-about="This special set is based around the Detective Pikachu movie.">Detective Pikachu</li>
+						<li data-release="2019-02-01" data-about="This set introduced TAG TEAM Pokémon like Pikachu &amp; Zekrom GX.">Team Up</li>
+						<li data-release="2018-11-02" data-about="This set is based around Lugia GX and Zeraora GX.">Lost Thunder</li>
+						<li data-release="2018-09-07" data-about="This special set is based around Dragon-type Pokémon like Rayquaza and Dragonite.">Dragon Majesty</li>
+						<li data-release="2018-08-03" data-about="This set is based around Rayquaza GX and the Pokémon of Hoenn.">Celestial Storm</li>
+						<li data-release="2018-05-04" data-about="This set is based around Ultra Necrozma and the Pokémon of Kalos.">Forbidden Light</li>
+						<li data-release="2018-02-02" data-about="This set is based around Dawn Wings and Dusk Mane Necrozma, and introduced Prism Star cards.">Ultra Prism</li>
+						<li data-release="2017-11-03" data-about="This set is based around Ultra Beasts arriving from Ultra Space.">Crimson Invasion</li>
+						<li data-release="2017-10-06" data-about="This special set is based around Shining Pokémon and Legendary Pokémon like Mewtwo.">Shining Legends</li>
+						<li data-release="2017-08-04" data-about="This set is based around Necrozma GX and Ho-Oh GX.">Burning Shadows</li>
+						<li data-release="2017-05-05" data-about="This set is based around Tapu Koko and the other island guardians of Alola.">Guardians Rising</li>
+						<li data-release="2017-02-03" data-about="The first set of the series, based around Solgaleo and Lunala.">Sun & Moon</li>
+						<li data-release="2017-02-03" data-about="Promo cards from boxes, events, and other Sun &amp; Moon products.">SM Black Star Promos</li>
 					</ul>
 				</section>
 
 				<section class="series">
 					<h2><img src="images/series/xy/xy.webp" alt="" width="400" height="100"><span class="visually-hidden">XY</span></h2>
-					<ul class="card-grid" data-page="sets/xy/placeholder.html">
-						<li data-release="2016-11-02">Evolutions</li>
-						<li data-release="2016-08-03">Steam Siege</li>
-						<li data-release="2016-05-02">Fates Collide</li>
-						<li data-release="2016-02-22">Generations</li>
-						<li data-release="2016-02-03">BREAKpoint</li>
-						<li data-release="2015-11-04">BREAKthrough</li>
-						<li data-release="2015-08-12">Ancient Origins</li>
-						<li data-release="2015-05-06">Roaring Skies</li>
-						<li data-release="2015-03-25">Double Crisis</li>
-						<li data-release="2015-02-04">Primal Clash</li>
-						<li data-release="2014-11-05">Phantom Forces</li>
-						<li data-release="2014-08-13">Furious Fists</li>
-						<li data-release="2014-05-07">Flashfire</li>
-						<li data-release="2014-02-05">XY</li>
-						<li data-release="2013-11-08">Kalos Starter Set</li>
-						<li data-release="2013-10-12">XY Black Star Promos</li>
+					<ul class="set-list" data-page="sets/xy/placeholder.html">
+						<li data-release="2016-11-02" data-about="This set remakes the original Base Set cards for Pokémon's 20th anniversary.">Evolutions</li>
+						<li data-release="2016-08-03" data-about="This set is based around Volcanion and Magearna.">Steam Siege</li>
+						<li data-release="2016-05-02" data-about="This set is based around Zygarde and its different forms.">Fates Collide</li>
+						<li data-release="2016-02-22" data-about="This special set celebrated Pokémon's 20th anniversary with a Radiant Collection.">Generations</li>
+						<li data-release="2016-02-03" data-about="This set is based around Greninja BREAK and Mega Scizor.">BREAKpoint</li>
+						<li data-release="2015-11-04" data-about="This set introduced BREAK Evolution and is based around Mega Mewtwo X and Y.">BREAKthrough</li>
+						<li data-release="2015-08-12" data-about="This set is based around Hoopa and Pokémon with Ancient Traits.">Ancient Origins</li>
+						<li data-release="2015-05-06" data-about="This set is based around Mega Rayquaza and flying Pokémon.">Roaring Skies</li>
+						<li data-release="2015-03-25" data-about="This special mini set is based around Team Magma and Team Aqua.">Double Crisis</li>
+						<li data-release="2015-02-04" data-about="This set is based around Primal Kyogre and Primal Groudon.">Primal Clash</li>
+						<li data-release="2014-11-05" data-about="This set is based around Mega Gengar and Mega Manectric.">Phantom Forces</li>
+						<li data-release="2014-08-13" data-about="This set is based around Fighting-type Pokémon like Mega Lucario and Mega Heracross.">Furious Fists</li>
+						<li data-release="2014-05-07" data-about="This set is based around Mega Charizard X and Mega Charizard Y.">Flashfire</li>
+						<li data-release="2014-02-05" data-about="The first set of the series, based around Xerneas and Yveltal.">XY</li>
+						<li data-release="2013-11-08" data-about="A starter set that teaches new players with Chespin, Fennekin, and Froakie.">Kalos Starter Set</li>
+						<li data-release="2013-10-12" data-about="Promo cards from boxes, events, and other XY products.">XY Black Star Promos</li>
 					</ul>
 				</section>
 			</div>
