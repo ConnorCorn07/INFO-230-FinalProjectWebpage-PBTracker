@@ -28,17 +28,18 @@ const seriesList = document.querySelector(".series-list");
 	const list = series.querySelector(".set-list");
 	const pages = list.dataset.pages; // folder with one checklist page per set
 	const comingSoon = list.dataset.page; // or one "coming soon" page for the whole series
-	const seriesFolder = fileName(series.querySelector("h2").textContent); // like "mega-evolution"
-	const logos = "images/series/" + seriesFolder + "/";
+	const seriesName = series.querySelector("h2").textContent;
+	const seriesFolder = fileName(seriesName); // like "mega-evolution"
 
 	[...list.children].forEach((set) => {
 		const name = set.textContent.trim();
+		const file = fileName(name); // like "delta-reign"
 		const release = set.dataset.release;
-		const id = seriesFolder + "/" + fileName(name);
+		const id = seriesFolder + "/" + file;
 
 		// Sets with a page become links. The rest are plain rows.
 		// A set with its own data-page links there, even in a series that still uses one "coming soon" page.
-		const href = set.dataset.page || (pages ? pages + fileName(name) + ".html" : comingSoon);
+		const href = set.dataset.page || (pages ? pages + file + ".html" : comingSoon);
 		const tile = document.createElement(href ? "a" : "div");
 		tile.className = "set-tile";
 		if (href) tile.href = href;
@@ -46,7 +47,7 @@ const seriesList = document.querySelector(".series-list");
 		// Logo on the left, then the name, release date, and backstory on the right. Sets that are still to come say "Coming" instead of "Released".
 		const date = new Date(release);
 		tile.innerHTML = `
-			<span class="set-logo"><img src="${logos}${fileName(name)}.webp" alt="" width="600" height="400" loading="lazy"></span>
+			<span class="set-logo"><img src="images/series/${seriesFolder}/${file}.webp" alt="" width="600" height="400" loading="lazy"></span>
 			<span class="set-info">
 				<span class="set-name"></span>
 				<span class="set-note">${date > new Date() ? "Coming" : "Released"} <time datetime="${release}">${dateFormat.format(date)}</time></span>
@@ -69,21 +70,19 @@ const seriesList = document.querySelector(".series-list");
 		star.setAttribute("aria-pressed", favorites.has(id));
 
 		star.addEventListener("click", () => {
-			const on = !favorites.has(id);
-			if (on) favorites.add(id);
-			else favorites.delete(id);
-			star.setAttribute("aria-pressed", on);
-			set.classList.toggle("favorite", on);
+			if (favorites.has(id)) favorites.delete(id);
+			else favorites.add(id);
+			star.setAttribute("aria-pressed", favorites.has(id));
 			save(FAVORITES_KEY, [...favorites]);
 		});
 
 		set.dataset.name = name;
-		set.classList.toggle("favorite", favorites.has(id));
+		set.dataset.id = id;
 		set.replaceChildren(tile, star);
 	});
 
 	// A series sorts by its name and the release date of its oldest set.
-	series.dataset.name = series.querySelector("h2").textContent;
+	series.dataset.name = seriesName;
 	series.dataset.release = [...list.children].map((set) => set.dataset.release).sort()[0];
 });
 
@@ -124,7 +123,7 @@ function filterFavorites() {
 
 	[...seriesList.children].forEach((series) => {
 		const sets = [...series.querySelector(".set-list").children];
-		sets.forEach((set) => (set.hidden = only && !set.classList.contains("favorite")));
+		sets.forEach((set) => (set.hidden = only && !favorites.has(set.dataset.id)));
 		// Hide a whole series when none of its sets are showing.
 		series.hidden = sets.every((set) => set.hidden);
 	});

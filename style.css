@@ -232,13 +232,13 @@ main {
 	/* rounded like a real card at any size: the card's corner (4.3% of its width, 3.1% of its height) plus the 3px border */
 	border-radius: calc(4.3% + 3px) / calc(3.1% + 3px);
 	background-color: var(--midnight);
+	transition: filter 0.2s ease;
 }
 
 /* cards you own get a colored outline */
 .card.owned img { border-color: var(--owned); box-shadow: 0 0 0 3px var(--owned); }
 
 /* cards you don't own yet are black and white and darker */
-.card img { transition: filter 0.2s ease; }
 .card:not(.owned) img { filter: grayscale(1) brightness(0.6); }
 
 .qty {

@@ -91,6 +91,6 @@
 @media (max-width: 40rem) {
 	.set-tile { grid-template-columns: 1fr; gap: 1rem; padding: 1rem; }
 	.set-logo { max-width: 16rem; margin: 0 auto; padding: 0 0 1rem; border-right: none; border-bottom: 2px solid var(--line); }
-	.set-info { padding-right: 0; text-align: center; align-items: center; }
+	.set-info { text-align: center; align-items: center; }
 	.set-name { padding: 0 2.5rem; }
 }

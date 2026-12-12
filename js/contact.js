@@ -111,7 +111,7 @@ contactForm.addEventListener("submit", (event) => {
 	errorSummary.focus();
 });
 
-// wwap the form for a thank you note that repeats back what was written.
+// Swap the form for a thank you note that repeats back what was written.
 function showSuccess() {
 	const rows = [
 		["Name", field("name").value.trim()],
@@ -122,7 +122,7 @@ function showSuccess() {
 	rows.push(["Message", message.value.trim()]);
 	rows.push(["Set updates", field("updates").checked ? "Yes, please" : "No thanks"]);
 
-	// textContent keeps anything typd  from being read as HTML.
+	// textContent keeps anything typed from being read as HTML.
 	const summary = success.querySelector(".success-summary");
 	summary.replaceChildren();
 	rows.forEach(([label, value]) => {
