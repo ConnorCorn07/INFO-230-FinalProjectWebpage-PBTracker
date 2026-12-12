@@ -1,0 +1,56 @@
+/* Home page: chase card gallery */
+
+.gallery { margin-top: 3rem; }
+
+/* big card on the left, thumbnails on the right */
+.gallery-stage {
+	display: grid;
+	grid-template-columns: minmax(0, 20rem) 1fr;
+	align-items: start;
+	gap: 2rem;
+}
+
+.gallery-main { margin: 0; text-align: center; }
+
+/* rounded like a real card, the same as the tracker cards */
+.gallery-main img, .gallery-thumb img {
+	aspect-ratio: 600 / 836;
+	border-radius: 4.3% / 3.1%;
+}
+
+.gallery-main img { border: 3px solid var(--line); box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.35); }
+.gallery-main figcaption { margin-top: 0.75rem; }
+.gallery-name { display: block; font-family: var(--font-ui); font-size: 1.25rem; font-weight: 700; }
+.gallery-detail { font-size: 0.95rem; }
+
+.gallery-thumbs {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 8rem));
+	gap: 1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.gallery-thumb {
+	display: block;
+	width: 100%;
+	padding: 0.3rem;
+	border: 3px solid transparent;
+	border-radius: var(--radius);
+	background: none;
+	opacity: 0.6;
+	cursor: pointer;
+	transition: opacity 0.2s, transform 0.2s;
+}
+
+/* thumbnails brighten and lift when hovered; the one on show gets an outline */
+.gallery-thumb:hover, .gallery-thumb:focus-visible { opacity: 1; transform: translateY(-0.2rem); }
+.gallery-thumb[aria-pressed="true"] { border-color: var(--line); opacity: 1; }
+
+/* smaller screens: the big card sits above the thumbnails */
+@media (max-width: 40rem) {
+	.gallery-stage { grid-template-columns: 1fr; justify-items: center; }
+	.gallery-main { max-width: 18rem; }
+	.gallery-thumbs { grid-template-columns: repeat(3, 1fr); width: 100%; }
+}

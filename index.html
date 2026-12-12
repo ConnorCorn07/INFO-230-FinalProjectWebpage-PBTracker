@@ -11,8 +11,11 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700&display=swap">
 		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="css/home.css">
 		<script src="js/layout.js" defer></script>
 		<script src="script.js" defer></script>
+		<script src="js/jquery-3.7.1.min.js" defer></script>
+		<script src="js/gallery.js" defer></script>
 	</head>
 
 	<body>
@@ -76,6 +79,28 @@
 				<noscript>
 					<p class="noscript">Turn on JavaScript to use the plus and minus buttons.</p>
 				</noscript>
+			</section>
+
+			<section class="gallery" aria-labelledby="gallery-heading">
+				<h2 id="gallery-heading">Chase Cards of the Mega Evolution Series</h2>
+				<p>The rarest cards from each set. Pick one to see it up close.</p>
+
+				<div class="gallery-stage">
+					<figure class="gallery-main">
+						<img src="images/cards/mega-evolution/delta-reign/138-103.webp" alt="Mega Rayquaza ex card" width="600" height="836">
+						<figcaption><span class="gallery-name">Mega Rayquaza ex</span> <span class="gallery-detail">Delta Reign, 138/103</span></figcaption>
+					</figure>
+
+					<!-- gallery.js shows the thumbnails and swaps the big card with jQuery -->
+					<ul class="gallery-thumbs" hidden>
+						<li><button type="button" class="gallery-thumb" aria-pressed="true" data-detail="Delta Reign, 138/103"><img src="images/cards/mega-evolution/delta-reign/138-103.webp" alt="Mega Rayquaza ex card" width="600" height="836" loading="lazy"></button></li>
+						<li><button type="button" class="gallery-thumb" aria-pressed="false" data-detail="Pitch Black, 116/084"><img src="images/cards/mega-evolution/pitch-black/116-084.webp" alt="Mega Darkrai ex card" width="600" height="836" loading="lazy"></button></li>
+						<li><button type="button" class="gallery-thumb" aria-pressed="false" data-detail="Chaos Rising, 116/086"><img src="images/cards/mega-evolution/chaos-rising/116-086.webp" alt="Mega Greninja ex card" width="600" height="836" loading="lazy"></button></li>
+						<li><button type="button" class="gallery-thumb" aria-pressed="false" data-detail="Perfect Order, 120/088"><img src="images/cards/mega-evolution/perfect-order/120-088.webp" alt="Mega Zygarde ex card" width="600" height="836" loading="lazy"></button></li>
+						<li><button type="button" class="gallery-thumb" aria-pressed="false" data-detail="Ascended Heroes, 290/217"><img src="images/cards/mega-evolution/ascended-heroes/290-217.webp" alt="Mega Dragonite ex card" width="600" height="836" loading="lazy"></button></li>
+						<li><button type="button" class="gallery-thumb" aria-pressed="false" data-detail="Phantasmal Flames, 125/094"><img src="images/cards/mega-evolution/phantasmal-flames/125-094.webp" alt="Mega Charizard X ex card" width="600" height="836" loading="lazy"></button></li>
+					</ul>
+				</div>
 			</section>
 		</main>
 

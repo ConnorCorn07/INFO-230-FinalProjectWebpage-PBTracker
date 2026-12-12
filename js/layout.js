@@ -26,6 +26,7 @@ const NAV_FOOTER = [NAV_LEFT[1], ...NAV_RIGHT.slice(1), NAV_RIGHT[0]];
 
 const FOOTER_TEXT = `
 	<p>© 2026 Corn Systems. PBTracker is free and open source under the MIT License.</p>
+	<p>Questions? Email me at <a href="mailto:theissconnor07@gmail.com">theissconnor07@gmail.com</a>.</p>
 	<p class="footer-note">Pokémon and Pokémon card images are © Nintendo, Creatures Inc., and GAME FREAK Inc. PBTracker is a fan project and is not affiliated with them.</p>
 `;
 
