@@ -28,7 +28,7 @@ const seriesList = document.querySelector(".series-list");
 	const list = series.querySelector(".set-list");
 	const pages = list.dataset.pages; // folder with one checklist page per set
 	const comingSoon = list.dataset.page; // or one "coming soon" page for the whole series
-	const seriesName = series.querySelector("h2").textContent;
+	const seriesName = series.querySelector("h2 img").alt; // the series logo's alt text, like "Mega Evolution"
 	const seriesFolder = fileName(seriesName); // like "mega-evolution"
 
 	[...list.children].forEach((set) => {
@@ -47,7 +47,7 @@ const seriesList = document.querySelector(".series-list");
 		// Logo on the left, then the name, release date, and backstory on the right. Sets that are still to come say "Coming" instead of "Released".
 		const date = new Date(release);
 		tile.innerHTML = `
-			<span class="set-logo"><img src="images/series/${seriesFolder}/${file}.webp" alt="" width="600" height="400" loading="lazy"></span>
+			<span class="set-logo"><img src="images/series/${seriesFolder}/${file}.webp" width="600" height="400" loading="lazy"></span>
 			<span class="set-info">
 				<span class="set-name"></span>
 				<span class="set-note">${date > new Date() ? "Coming" : "Released"} <time datetime="${release}">${dateFormat.format(date)}</time></span>
@@ -59,6 +59,7 @@ const seriesList = document.querySelector(".series-list");
 
 		// Sets without a logo yet show the placeholder.
 		const logo = tile.querySelector("img");
+		logo.alt = name + " logo"; // set as a property, so names with quotes or & stay exact
 		logo.addEventListener("error", () => (logo.src = "images/set-placeholder.webp"), { once: true });
 
 		// The star sits beside the link, not inside it, so pressing it never opens the set.

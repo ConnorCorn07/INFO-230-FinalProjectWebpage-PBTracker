@@ -29,7 +29,7 @@ document.querySelectorAll(".tracker-section").forEach((section) => {
 		card.dataset.card = [setCode, number, name, version].map(idPart).join("-");
 		card.innerHTML = `
 			<figure>
-				<img src="${picture}" alt="" width="630" height="880" loading="lazy">
+				<img src="${picture}" width="630" height="880" loading="lazy">
 				<figcaption></figcaption>
 			</figure>
 			<p class="card-info">
@@ -45,6 +45,7 @@ document.querySelectorAll(".tracker-section").forEach((section) => {
 		// Text is filled in separately, so names like "Tate & Liza's Training" show exactly as typed.
 		card.querySelector("figcaption").textContent = name;
 		const img = card.querySelector("img");
+		img.alt = `${name} card, ${number}, ${version}`;
 		img.addEventListener("error", () => (img.src = placeholder), { once: true }); // missing picture: show the placeholder
 		card.querySelector(".card-number").textContent = number;
 		card.querySelector(".card-variant").textContent = version;
